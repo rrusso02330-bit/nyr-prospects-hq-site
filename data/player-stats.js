@@ -3,21 +3,21 @@ window.NYR_PLAYER_STATS = {
   "metadata": {
     "status": "nhl_api_connected",
     "updateCadenceHours": 24,
-    "lastCheckedAt": "2026-11-15T19:03:05.633Z",
-    "lastUpdatedAt": "2026-11-15T19:03:05.633Z",
+    "lastCheckedAt": "2026-11-29T19:07:01.422Z",
+    "lastUpdatedAt": "2026-11-29T19:07:01.422Z",
     "note": "NHL API season totals are connected for all tracked players where available. NHL, Hartford/AHL, and OHL game windows are connected; NCAA, ECHL, and European league game-log connectors remain explicit pending sources until their feeds are added. Midseason acquisition rows are full season totals until league game-log date filtering is expanded.",
     "connectedPlayers": 47,
     "playersWithRows": 38,
-    "importedRows": 215,
+    "importedRows": 217,
     "playersWithCurrentSeasonRows": 47,
-    "currentSeasonRows": 74,
+    "currentSeasonRows": 76,
     "playersWithLastFiveGames": 32,
     "lastFiveGameRows": 123,
     "playersWithHighlightLinks": 7,
-    "highlightLinks": 12,
+    "highlightLinks": 9,
     "playersWithNextFiveGames": 20,
     "nextFiveGameRows": 100,
-    "playersWithLatestUpdateNews": 0
+    "playersWithLatestUpdateNews": 1
   },
   "players": {
     "nathan-aspinall": {
@@ -106,14 +106,14 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Hartford Wolf Pack",
           "league": "AHL",
-          "gp": 18,
+          "gp": 23,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8485039/landing"
           },
           "goals": 2,
-          "assists": 7,
-          "points": 9,
+          "assists": 10,
+          "points": 12,
           "pim": 12
         }
       ],
@@ -132,21 +132,21 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Hartford Wolf Pack",
             "league": "AHL",
-            "gp": 18,
+            "gp": 23,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8485039/landing"
             },
             "goals": 2,
-            "assists": 7,
-            "points": 9,
+            "assists": 10,
+            "points": 12,
             "pim": 12
           }
         ],
@@ -155,7 +155,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -170,8 +170,8 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029309",
-            "date": "2026-11-14",
+            "gameId": "1029392",
+            "date": "2026-11-27",
             "type": "Regular",
             "season": "2026-27",
             "team": "HFD",
@@ -182,30 +182,53 @@ window.NYR_PLAYER_STATS = {
             "highlightLinks": [],
             "source": {
               "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029309"
+              "url": "https://theahl.com/stats/game-summary/1029392"
             },
             "role": "skater",
-            "goals": 1,
-            "assists": 1,
-            "points": 2,
-            "shots": 1,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 3,
             "pim": 0,
             "toi": "0:00"
           },
           {
-            "gameId": "1029286",
-            "date": "2026-11-10",
+            "gameId": "1029385",
+            "date": "2026-11-25",
             "type": "Regular",
             "season": "2026-27",
             "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
+            "opponent": "Utica",
+            "opponentName": "Utica",
             "homeAway": "@",
             "league": "AHL",
             "highlightLinks": [],
             "source": {
               "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029286"
+              "url": "https://theahl.com/stats/game-summary/1029385"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "shots": 0,
+            "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029367",
+            "date": "2026-11-22",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029367"
             },
             "role": "skater",
             "goals": 0,
@@ -216,71 +239,48 @@ window.NYR_PLAYER_STATS = {
             "toi": "0:00"
           },
           {
-            "gameId": "1029277",
-            "date": "2026-11-07",
+            "gameId": "1029355",
+            "date": "2026-11-21",
             "type": "Regular",
             "season": "2026-27",
             "team": "HFD",
-            "opponent": "Syracuse",
-            "opponentName": "Syracuse",
-            "homeAway": "@",
+            "opponent": "Milwaukee",
+            "opponentName": "Milwaukee",
+            "homeAway": "vs",
             "league": "AHL",
             "highlightLinks": [],
             "source": {
               "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029277"
+              "url": "https://theahl.com/stats/game-summary/1029355"
             },
             "role": "skater",
             "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 2,
-            "pim": 2,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029259",
-            "date": "2026-11-06",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Rochester",
-            "opponentName": "Rochester",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029259"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
+            "assists": 1,
+            "points": 1,
             "shots": 3,
             "pim": 0,
             "toi": "0:00"
           },
           {
-            "gameId": "1029245",
-            "date": "2026-11-04",
+            "gameId": "1029332",
+            "date": "2026-11-17",
             "type": "Regular",
             "season": "2026-27",
             "team": "HFD",
-            "opponent": "Hershey",
-            "opponentName": "Hershey",
-            "homeAway": "@",
+            "opponent": "Charlotte",
+            "opponentName": "Charlotte",
+            "homeAway": "vs",
             "league": "AHL",
             "highlightLinks": [],
             "source": {
               "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029245"
+              "url": "https://theahl.com/stats/game-summary/1029332"
             },
             "role": "skater",
             "goals": 0,
             "assists": 0,
             "points": 0,
-            "shots": 3,
+            "shots": 1,
             "pim": 0,
             "toi": "0:00"
           }
@@ -310,7 +310,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -321,43 +321,27 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029332",
-            "date": "2026-11-17",
+            "gameId": "1029447",
+            "date": "2026-12-05",
             "team": "HFD",
-            "opponent": "Charlotte",
-            "opponentName": "Charlotte",
-            "homeAway": "vs",
+            "opponent": "Providence",
+            "opponentName": "Providence",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "11:00 am EST",
+            "status": "7:05 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
             }
           },
           {
-            "gameId": "1029355",
-            "date": "2026-11-21",
+            "gameId": "1029456",
+            "date": "2026-12-06",
             "team": "HFD",
-            "opponent": "Milwaukee",
-            "opponentName": "Milwaukee",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "AHL",
-            "status": "6:00 pm EST",
-            "source": {
-              "label": "AHL schedule",
-              "url": "https://theahl.com/stats/schedule/307/94"
-            }
-          },
-          {
-            "gameId": "1029367",
-            "date": "2026-11-22",
-            "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
+            "opponent": "Providence",
+            "opponentName": "Providence",
             "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
@@ -369,12 +353,28 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029385",
-            "date": "2026-11-25",
+            "gameId": "1029466",
+            "date": "2026-12-09",
             "team": "HFD",
-            "opponent": "Utica",
-            "opponentName": "Utica",
-            "homeAway": "@",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "type": "Regular",
+            "season": "2026-27",
+            "league": "AHL",
+            "status": "6:30 pm EST",
+            "source": {
+              "label": "AHL schedule",
+              "url": "https://theahl.com/stats/schedule/307/94"
+            }
+          },
+          {
+            "gameId": "1029477",
+            "date": "2026-12-11",
+            "team": "HFD",
+            "opponent": "Rochester",
+            "opponentName": "Rochester",
+            "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
@@ -385,16 +385,16 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029392",
-            "date": "2026-11-27",
+            "gameId": "1029497",
+            "date": "2026-12-12",
             "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
-            "homeAway": "vs",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "5:00 pm EST",
+            "status": "6:00 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
@@ -430,7 +430,7 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Michigan State Univ.",
           "league": "NCAA",
-          "gp": 10,
+          "gp": 11,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8485427/landing"
@@ -438,7 +438,7 @@ window.NYR_PLAYER_STATS = {
           "goals": 0,
           "assists": 1,
           "points": 1,
-          "pim": 16
+          "pim": 33
         }
       ],
       "nhlApiPlayerId": 8485427,
@@ -485,14 +485,14 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Michigan State Univ.",
             "league": "NCAA",
-            "gp": 10,
+            "gp": 11,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8485427/landing"
@@ -500,7 +500,7 @@ window.NYR_PLAYER_STATS = {
             "goals": 0,
             "assists": 1,
             "points": 1,
-            "pim": 16
+            "pim": 33
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
@@ -508,7 +508,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "manual_verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "WJSS",
         "team": "USA White",
         "sourceLinks": [
@@ -573,7 +573,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NCAA",
         "team": "Michigan State",
         "sourceLinks": [
@@ -669,15 +669,15 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Hartford Wolf Pack",
           "league": "AHL",
-          "gp": 9,
+          "gp": 14,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8484785/landing"
           },
           "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "pim": 2
+          "assists": 1,
+          "points": 1,
+          "pim": 4
         }
       ],
       "nhlApiPlayerId": 8484785,
@@ -695,22 +695,22 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Hartford Wolf Pack",
             "league": "AHL",
-            "gp": 9,
+            "gp": 14,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8484785/landing"
             },
             "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "pim": 2
+            "assists": 1,
+            "points": 1,
+            "pim": 4
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
@@ -718,7 +718,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -733,65 +733,19 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029259",
-            "date": "2026-11-06",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Rochester",
-            "opponentName": "Rochester",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029259"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 0,
-            "pim": 0,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029240",
-            "date": "2026-11-01",
+            "gameId": "1029392",
+            "date": "2026-11-27",
             "type": "Regular",
             "season": "2026-27",
             "team": "HFD",
             "opponent": "Springfield",
             "opponentName": "Springfield",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029240"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 0,
-            "pim": 0,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029179",
-            "date": "2026-10-23",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Providence",
-            "opponentName": "Providence",
             "homeAway": "vs",
             "league": "AHL",
             "highlightLinks": [],
             "source": {
               "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029179"
+              "url": "https://theahl.com/stats/game-summary/1029392"
             },
             "role": "skater",
             "goals": 0,
@@ -802,49 +756,95 @@ window.NYR_PLAYER_STATS = {
             "toi": "0:00"
           },
           {
-            "gameId": "1029150",
-            "date": "2026-10-17",
+            "gameId": "1029385",
+            "date": "2026-11-25",
             "type": "Regular",
             "season": "2026-27",
             "team": "HFD",
-            "opponent": "Charlotte",
-            "opponentName": "Charlotte",
+            "opponent": "Utica",
+            "opponentName": "Utica",
             "homeAway": "@",
             "league": "AHL",
             "highlightLinks": [],
             "source": {
               "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029150"
+              "url": "https://theahl.com/stats/game-summary/1029385"
             },
             "role": "skater",
             "goals": 0,
             "assists": 0,
             "points": 0,
-            "shots": 1,
+            "shots": 0,
             "pim": 0,
             "toi": "0:00"
           },
           {
-            "gameId": "1029138",
-            "date": "2026-10-16",
+            "gameId": "1029367",
+            "date": "2026-11-22",
             "type": "Regular",
             "season": "2026-27",
             "team": "HFD",
-            "opponent": "Charlotte",
-            "opponentName": "Charlotte",
-            "homeAway": "@",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
             "league": "AHL",
             "highlightLinks": [],
             "source": {
               "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029138"
+              "url": "https://theahl.com/stats/game-summary/1029367"
             },
             "role": "skater",
             "goals": 0,
             "assists": 0,
             "points": 0,
-            "shots": 1,
+            "shots": 0,
             "pim": 2,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029355",
+            "date": "2026-11-21",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Milwaukee",
+            "opponentName": "Milwaukee",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029355"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "shots": 0,
+            "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029332",
+            "date": "2026-11-17",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Charlotte",
+            "opponentName": "Charlotte",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029332"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 0,
+            "pim": 0,
             "toi": "0:00"
           }
         ],
@@ -873,7 +873,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -884,43 +884,27 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029332",
-            "date": "2026-11-17",
+            "gameId": "1029447",
+            "date": "2026-12-05",
             "team": "HFD",
-            "opponent": "Charlotte",
-            "opponentName": "Charlotte",
-            "homeAway": "vs",
+            "opponent": "Providence",
+            "opponentName": "Providence",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "11:00 am EST",
+            "status": "7:05 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
             }
           },
           {
-            "gameId": "1029355",
-            "date": "2026-11-21",
+            "gameId": "1029456",
+            "date": "2026-12-06",
             "team": "HFD",
-            "opponent": "Milwaukee",
-            "opponentName": "Milwaukee",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "AHL",
-            "status": "6:00 pm EST",
-            "source": {
-              "label": "AHL schedule",
-              "url": "https://theahl.com/stats/schedule/307/94"
-            }
-          },
-          {
-            "gameId": "1029367",
-            "date": "2026-11-22",
-            "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
+            "opponent": "Providence",
+            "opponentName": "Providence",
             "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
@@ -932,12 +916,28 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029385",
-            "date": "2026-11-25",
+            "gameId": "1029466",
+            "date": "2026-12-09",
             "team": "HFD",
-            "opponent": "Utica",
-            "opponentName": "Utica",
-            "homeAway": "@",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "type": "Regular",
+            "season": "2026-27",
+            "league": "AHL",
+            "status": "6:30 pm EST",
+            "source": {
+              "label": "AHL schedule",
+              "url": "https://theahl.com/stats/schedule/307/94"
+            }
+          },
+          {
+            "gameId": "1029477",
+            "date": "2026-12-11",
+            "team": "HFD",
+            "opponent": "Rochester",
+            "opponentName": "Rochester",
+            "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
@@ -948,16 +948,16 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029392",
-            "date": "2026-11-27",
+            "gameId": "1029497",
+            "date": "2026-12-12",
             "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
-            "homeAway": "vs",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "5:00 pm EST",
+            "status": "6:00 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
@@ -1079,7 +1079,7 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
@@ -1102,7 +1102,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "manual_verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NCAA",
         "team": "Lake Superior State",
         "sourceLinks": [
@@ -1208,7 +1208,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NCAA",
         "team": "Lake Superior State",
         "sourceLinks": [
@@ -1337,15 +1337,15 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Univ. of North Dakota",
           "league": "NCAA",
-          "gp": 13,
+          "gp": 15,
           "source": {
-            "label": "North Dakota Athletics",
-            "url": "https://fightinghawks.com/sports/mens-ice-hockey/stats/2026-27"
+            "label": "NHL API",
+            "url": "https://api-web.nhle.com/v1/player/8484848/landing"
           },
           "goals": 1,
           "assists": 2,
           "points": 3,
-          "pim": 18
+          "pim": 22
         }
       ],
       "nhlApiPlayerId": 8484848,
@@ -1355,38 +1355,38 @@ window.NYR_PLAYER_STATS = {
           "url": "https://www.nhl.com/player/ej-emery-8484848"
         },
         {
-          "label": "North Dakota 2026-27 cumulative statistics",
-          "url": "https://fightinghawks.com/sports/mens-ice-hockey/stats/2026-27"
+          "label": "NHL API data",
+          "url": "https://api-web.nhle.com/v1/player/8484848/landing"
         }
       ],
-      "sourceNote": "Current NCAA row refreshed from North Dakota Athletics on November 25, 2026; earlier rows come from NHL API season totals.",
+      "sourceNote": "Rows come from NHL API season totals. Acquisition-season rows are not date-split yet.",
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-25T18:58:00.000Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Univ. of North Dakota",
             "league": "NCAA",
-            "gp": 13,
+            "gp": 15,
             "source": {
-              "label": "North Dakota Athletics",
-              "url": "https://fightinghawks.com/sports/mens-ice-hockey/stats/2026-27"
+              "label": "NHL API",
+              "url": "https://api-web.nhle.com/v1/player/8484848/landing"
             },
             "goals": 1,
             "assists": 2,
             "points": 3,
-            "pim": 18
+            "pim": 22
           }
         ],
-        "note": "Latest available season totals from North Dakota Athletics, checked November 25, 2026."
+        "note": "Latest available season totals from the NHL API feed."
       },
       "lastFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NCAA",
         "team": "Univ. of North Dakota",
         "sourceLinks": [
@@ -1421,7 +1421,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NCAA",
         "team": "Univ. of North Dakota",
         "sourceLinks": [
@@ -1535,7 +1535,7 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "FÃ¤rjestad BK",
           "league": "SHL",
-          "gp": 9,
+          "gp": 13,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8485596/landing"
@@ -1591,14 +1591,14 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "FÃ¤rjestad BK",
             "league": "SHL",
-            "gp": 9,
+            "gp": 13,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8485596/landing"
@@ -1644,7 +1644,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "manual_verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "Swedish senior preseason",
         "team": "Färjestad BK",
         "sourceLinks": [
@@ -1710,7 +1710,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "Sweden Jr.",
         "team": "Farjestad BK U20",
         "sourceLinks": [
@@ -1837,15 +1837,15 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Muskegon Lumberjacks",
           "league": "USHL",
-          "gp": 17,
+          "gp": 22,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8485668/landing"
           },
           "goals": 3,
-          "assists": 8,
-          "points": 11,
-          "pim": 4
+          "assists": 10,
+          "points": 13,
+          "pim": 6
         }
       ],
       "nhlApiPlayerId": 8485668,
@@ -1863,22 +1863,22 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Muskegon Lumberjacks",
             "league": "USHL",
-            "gp": 17,
+            "gp": 22,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8485668/landing"
             },
             "goals": 3,
-            "assists": 8,
-            "points": 11,
-            "pim": 4
+            "assists": 10,
+            "points": 13,
+            "pim": 6
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
@@ -1886,7 +1886,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "USHL",
         "team": "Muskegon Lumberjacks",
         "sourceLinks": [],
@@ -1916,7 +1916,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "USHL",
         "team": "Muskegon Lumberjacks",
         "sourceLinks": [],
@@ -1980,7 +1980,7 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "EV Zug",
           "league": "NL",
-          "gp": 16,
+          "gp": 21,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8485058/landing"
@@ -2006,14 +2006,14 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "EV Zug",
             "league": "NL",
-            "gp": 16,
+            "gp": 21,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8485058/landing"
@@ -2029,7 +2029,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "manual_verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NL",
         "team": "EV Zug",
         "sourceLinks": [
@@ -2259,7 +2259,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NL",
         "team": "EV Zug",
         "sourceLinks": [
@@ -2531,14 +2531,14 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Hartford Wolf Pack",
           "league": "AHL",
-          "gp": 18,
+          "gp": 21,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8484802/landing"
           },
-          "goals": 8,
-          "assists": 6,
-          "points": 14,
+          "goals": 9,
+          "assists": 9,
+          "points": 18,
           "pim": 6
         }
       ],
@@ -2557,21 +2557,21 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Hartford Wolf Pack",
             "league": "AHL",
-            "gp": 18,
+            "gp": 21,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8484802/landing"
             },
-            "goals": 8,
-            "assists": 6,
-            "points": 14,
+            "goals": 9,
+            "assists": 9,
+            "points": 18,
             "pim": 6
           }
         ],
@@ -2580,7 +2580,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -2594,6 +2594,75 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "games": [
+          {
+            "gameId": "1029367",
+            "date": "2026-11-22",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029367"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "shots": 2,
+            "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029355",
+            "date": "2026-11-21",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Milwaukee",
+            "opponentName": "Milwaukee",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029355"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "shots": 1,
+            "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029332",
+            "date": "2026-11-17",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Charlotte",
+            "opponentName": "Charlotte",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029332"
+            },
+            "role": "skater",
+            "goals": 1,
+            "assists": 1,
+            "points": 2,
+            "shots": 1,
+            "pim": 0,
+            "toi": "0:00"
+          },
           {
             "gameId": "1029309",
             "date": "2026-11-14",
@@ -2639,75 +2708,6 @@ window.NYR_PLAYER_STATS = {
             "shots": 4,
             "pim": 0,
             "toi": "0:00"
-          },
-          {
-            "gameId": "1029277",
-            "date": "2026-11-07",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Syracuse",
-            "opponentName": "Syracuse",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029277"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 1,
-            "points": 1,
-            "shots": 3,
-            "pim": 2,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029259",
-            "date": "2026-11-06",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Rochester",
-            "opponentName": "Rochester",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029259"
-            },
-            "role": "skater",
-            "goals": 1,
-            "assists": 0,
-            "points": 1,
-            "shots": 3,
-            "pim": 0,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029245",
-            "date": "2026-11-04",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Hershey",
-            "opponentName": "Hershey",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029245"
-            },
-            "role": "skater",
-            "goals": 1,
-            "assists": 0,
-            "points": 1,
-            "shots": 2,
-            "pim": 0,
-            "toi": "0:00"
           }
         ],
         "note": "Recent AHL rows come from official AHL game-summary feeds for Hartford games."
@@ -2735,7 +2735,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -2746,43 +2746,27 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029332",
-            "date": "2026-11-17",
+            "gameId": "1029447",
+            "date": "2026-12-05",
             "team": "HFD",
-            "opponent": "Charlotte",
-            "opponentName": "Charlotte",
-            "homeAway": "vs",
+            "opponent": "Providence",
+            "opponentName": "Providence",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "11:00 am EST",
+            "status": "7:05 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
             }
           },
           {
-            "gameId": "1029355",
-            "date": "2026-11-21",
+            "gameId": "1029456",
+            "date": "2026-12-06",
             "team": "HFD",
-            "opponent": "Milwaukee",
-            "opponentName": "Milwaukee",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "AHL",
-            "status": "6:00 pm EST",
-            "source": {
-              "label": "AHL schedule",
-              "url": "https://theahl.com/stats/schedule/307/94"
-            }
-          },
-          {
-            "gameId": "1029367",
-            "date": "2026-11-22",
-            "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
+            "opponent": "Providence",
+            "opponentName": "Providence",
             "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
@@ -2794,12 +2778,28 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029385",
-            "date": "2026-11-25",
+            "gameId": "1029466",
+            "date": "2026-12-09",
             "team": "HFD",
-            "opponent": "Utica",
-            "opponentName": "Utica",
-            "homeAway": "@",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "type": "Regular",
+            "season": "2026-27",
+            "league": "AHL",
+            "status": "6:30 pm EST",
+            "source": {
+              "label": "AHL schedule",
+              "url": "https://theahl.com/stats/schedule/307/94"
+            }
+          },
+          {
+            "gameId": "1029477",
+            "date": "2026-12-11",
+            "team": "HFD",
+            "opponent": "Rochester",
+            "opponentName": "Rochester",
+            "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
@@ -2810,16 +2810,16 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029392",
-            "date": "2026-11-27",
+            "gameId": "1029497",
+            "date": "2026-12-12",
             "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
-            "homeAway": "vs",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "5:00 pm EST",
+            "status": "6:00 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
@@ -2870,14 +2870,14 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Sudbury Wolves",
           "league": "OHL",
-          "gp": 17,
+          "gp": 22,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8485573/landing"
           },
           "goals": 1,
-          "assists": 10,
-          "points": 11,
+          "assists": 12,
+          "points": 13,
           "pim": 16
         }
       ],
@@ -2896,21 +2896,21 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Sudbury Wolves",
             "league": "OHL",
-            "gp": 17,
+            "gp": 22,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8485573/landing"
             },
             "goals": 1,
-            "assists": 10,
-            "points": 11,
+            "assists": 12,
+            "points": 13,
             "pim": 16
           }
         ],
@@ -2919,7 +2919,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "OHL",
         "team": "Sudbury Wolves",
         "sourceLinks": [
@@ -2934,6 +2934,102 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
+            "gameId": "29257",
+            "date": "2026-11-28",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "SBY",
+            "opponent": "OSH",
+            "opponentName": "OSH",
+            "homeAway": "vs",
+            "league": "OHL",
+            "role": "skater",
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "plusMinus": 2,
+            "pim": 0,
+            "shots": 3,
+            "toi": null,
+            "highlightLinks": [],
+            "source": {
+              "label": "OHL gamecentre",
+              "url": "https://chl.ca/ohl/gamecentre/29257"
+            }
+          },
+          {
+            "gameId": "29235",
+            "date": "2026-11-25",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "SBY",
+            "opponent": "BFD",
+            "opponentName": "BFD",
+            "homeAway": "@",
+            "league": "OHL",
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -4,
+            "pim": 0,
+            "shots": 4,
+            "toi": null,
+            "highlightLinks": [],
+            "source": {
+              "label": "OHL gamecentre",
+              "url": "https://chl.ca/ohl/gamecentre/29235"
+            }
+          },
+          {
+            "gameId": "29223",
+            "date": "2026-11-20",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "SBY",
+            "opponent": "BFD",
+            "opponentName": "BFD",
+            "homeAway": "vs",
+            "league": "OHL",
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -4,
+            "pim": 0,
+            "shots": 1,
+            "toi": null,
+            "highlightLinks": [],
+            "source": {
+              "label": "OHL gamecentre",
+              "url": "https://chl.ca/ohl/gamecentre/29223"
+            }
+          },
+          {
+            "gameId": "29210",
+            "date": "2026-11-18",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "SBY",
+            "opponent": "KIT",
+            "opponentName": "KIT",
+            "homeAway": "vs",
+            "league": "OHL",
+            "role": "skater",
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "plusMinus": 0,
+            "pim": 0,
+            "shots": 4,
+            "toi": null,
+            "highlightLinks": [],
+            "source": {
+              "label": "OHL gamecentre",
+              "url": "https://chl.ca/ohl/gamecentre/29210"
+            }
+          },
+          {
             "gameId": "29203",
             "date": "2026-11-15",
             "type": "Regular",
@@ -2947,110 +3043,14 @@ window.NYR_PLAYER_STATS = {
             "goals": 0,
             "assists": 0,
             "points": 0,
-            "plusMinus": 0,
+            "plusMinus": -1,
             "pim": 0,
-            "shots": 0,
+            "shots": 2,
             "toi": null,
             "highlightLinks": [],
             "source": {
               "label": "OHL gamecentre",
               "url": "https://chl.ca/ohl/gamecentre/29203"
-            }
-          },
-          {
-            "gameId": "29193",
-            "date": "2026-11-13",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "SBY",
-            "opponent": "SAR",
-            "opponentName": "SAR",
-            "homeAway": "vs",
-            "league": "OHL",
-            "role": "skater",
-            "goals": 1,
-            "assists": 1,
-            "points": 2,
-            "plusMinus": 3,
-            "pim": 0,
-            "shots": 2,
-            "toi": null,
-            "highlightLinks": [],
-            "source": {
-              "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29193"
-            }
-          },
-          {
-            "gameId": "29179",
-            "date": "2026-11-10",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "SBY",
-            "opponent": "SOO",
-            "opponentName": "SOO",
-            "homeAway": "vs",
-            "league": "OHL",
-            "role": "skater",
-            "goals": 0,
-            "assists": 1,
-            "points": 1,
-            "plusMinus": -1,
-            "pim": 4,
-            "shots": 3,
-            "toi": null,
-            "highlightLinks": [],
-            "source": {
-              "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29179"
-            }
-          },
-          {
-            "gameId": "29167",
-            "date": "2026-11-06",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "SBY",
-            "opponent": "SOO",
-            "opponentName": "SOO",
-            "homeAway": "vs",
-            "league": "OHL",
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "plusMinus": 0,
-            "pim": 2,
-            "shots": 4,
-            "toi": null,
-            "highlightLinks": [],
-            "source": {
-              "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29167"
-            }
-          },
-          {
-            "gameId": "29154",
-            "date": "2026-11-04",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "SBY",
-            "opponent": "BAR",
-            "opponentName": "BAR",
-            "homeAway": "@",
-            "league": "OHL",
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "plusMinus": 0,
-            "pim": 0,
-            "shots": 2,
-            "toi": null,
-            "highlightLinks": [],
-            "source": {
-              "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29154"
             }
           }
         ],
@@ -3079,7 +3079,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "OHL",
         "team": "Sudbury Wolves",
         "sourceLinks": [
@@ -3090,12 +3090,29 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "29203",
-            "date": "2026-11-15",
-            "time": "2026-11-15T15:00:00-05:00",
+            "gameId": "29272",
+            "date": "2026-12-04",
+            "time": "2026-12-04T19:05:00-05:00",
             "team": "SBY",
-            "opponent": "North Bay",
-            "opponentName": "North Bay",
+            "opponent": "Erie",
+            "opponentName": "Erie",
+            "homeAway": "vs",
+            "type": "Regular",
+            "season": "2026-27",
+            "league": "OHL",
+            "status": "Scheduled",
+            "source": {
+              "label": "OHL gamecentre",
+              "url": "https://chl.ca/ohl/gamecentre/29272"
+            }
+          },
+          {
+            "gameId": "29273",
+            "date": "2026-12-05",
+            "time": "2026-12-05T16:00:00-05:00",
+            "team": "SBY",
+            "opponent": "Brampton",
+            "opponentName": "Brampton",
             "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
@@ -3103,50 +3120,16 @@ window.NYR_PLAYER_STATS = {
             "status": "Scheduled",
             "source": {
               "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29203"
+              "url": "https://chl.ca/ohl/gamecentre/29273"
             }
           },
           {
-            "gameId": "29210",
-            "date": "2026-11-18",
-            "time": "2026-11-18T19:05:00-05:00",
+            "gameId": "29289",
+            "date": "2026-12-09",
+            "time": "2026-12-09T19:07:00-05:00",
             "team": "SBY",
-            "opponent": "Kitchener",
-            "opponentName": "Kitchener",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "OHL",
-            "status": "Scheduled",
-            "source": {
-              "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29210"
-            }
-          },
-          {
-            "gameId": "29223",
-            "date": "2026-11-20",
-            "time": "2026-11-20T19:05:00-05:00",
-            "team": "SBY",
-            "opponent": "Brantford",
-            "opponentName": "Brantford",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "OHL",
-            "status": "Scheduled",
-            "source": {
-              "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29223"
-            }
-          },
-          {
-            "gameId": "29235",
-            "date": "2026-11-25",
-            "time": "2026-11-25T19:00:00-05:00",
-            "team": "SBY",
-            "opponent": "Brantford",
-            "opponentName": "Brantford",
+            "opponent": "Sault Ste. Marie",
+            "opponentName": "Sault Ste. Marie",
             "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
@@ -3154,16 +3137,16 @@ window.NYR_PLAYER_STATS = {
             "status": "Scheduled",
             "source": {
               "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29235"
+              "url": "https://chl.ca/ohl/gamecentre/29289"
             }
           },
           {
-            "gameId": "29249",
-            "date": "2026-11-27",
-            "time": "2026-11-27T19:05:00-05:00",
+            "gameId": "29302",
+            "date": "2026-12-11",
+            "time": "2026-12-11T19:05:00-05:00",
             "team": "SBY",
-            "opponent": "Barrie",
-            "opponentName": "Barrie",
+            "opponent": "Owen Sound",
+            "opponentName": "Owen Sound",
             "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
@@ -3171,7 +3154,24 @@ window.NYR_PLAYER_STATS = {
             "status": "Scheduled",
             "source": {
               "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29249"
+              "url": "https://chl.ca/ohl/gamecentre/29302"
+            }
+          },
+          {
+            "gameId": "29313",
+            "date": "2026-12-13",
+            "time": "2026-12-13T14:05:00-05:00",
+            "team": "SBY",
+            "opponent": "Kingston",
+            "opponentName": "Kingston",
+            "homeAway": "vs",
+            "type": "Regular",
+            "season": "2026-27",
+            "league": "OHL",
+            "status": "Scheduled",
+            "source": {
+              "label": "OHL gamecentre",
+              "url": "https://chl.ca/ohl/gamecentre/29313"
             }
           }
         ],
@@ -3249,15 +3249,15 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Western Michigan Univ.",
           "league": "NCAA",
-          "gp": 11,
+          "gp": 13,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8484457/landing"
           },
           "goals": 4,
-          "assists": 4,
-          "points": 8,
-          "pim": 2
+          "assists": 5,
+          "points": 9,
+          "pim": 6
         }
       ],
       "nhlApiPlayerId": 8484457,
@@ -3275,22 +3275,22 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Western Michigan Univ.",
             "league": "NCAA",
-            "gp": 11,
+            "gp": 13,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8484457/landing"
             },
             "goals": 4,
-            "assists": 4,
-            "points": 8,
-            "pim": 2
+            "assists": 5,
+            "points": 9,
+            "pim": 6
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
@@ -3298,7 +3298,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NCAA",
         "team": "Western Michigan",
         "sourceLinks": [
@@ -3333,7 +3333,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NCAA",
         "team": "Western Michigan",
         "sourceLinks": [
@@ -3383,7 +3383,7 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2025-26",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2025-26",
@@ -3406,7 +3406,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "manual_verified",
         "season": "2025-26",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "Liiga preseason",
         "team": "KalPa",
         "sourceLinks": [
@@ -3472,7 +3472,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2025-26",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "Liiga",
         "team": "KalPa",
         "sourceLinks": [
@@ -3613,7 +3613,7 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Hudiksvalls HC",
           "league": "HockeyEttan",
-          "gp": 11,
+          "gp": 15,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8484436/landing"
@@ -3621,7 +3621,7 @@ window.NYR_PLAYER_STATS = {
           "goals": 3,
           "assists": 0,
           "points": 3,
-          "pim": 6
+          "pim": 8
         }
       ],
       "nhlApiPlayerId": 8484436,
@@ -3639,14 +3639,14 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Hudiksvalls HC",
             "league": "HockeyEttan",
-            "gp": 11,
+            "gp": 15,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8484436/landing"
@@ -3654,7 +3654,7 @@ window.NYR_PLAYER_STATS = {
             "goals": 3,
             "assists": 0,
             "points": 3,
-            "pim": 6
+            "pim": 8
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
@@ -3662,7 +3662,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "manual_verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "HockeyEttan",
         "team": "Hudiksvalls HC",
         "sourceLinks": [
@@ -3803,7 +3803,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "HockeyEttan",
         "team": "Hudik Hockey",
         "sourceLinks": [],
@@ -3995,15 +3995,15 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Red Deer Rebels",
           "league": "WHL",
-          "gp": 21,
+          "gp": 25,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8485443/landing"
           },
           "goals": 0,
-          "assists": 6,
-          "points": 6,
-          "pim": 12
+          "assists": 7,
+          "points": 7,
+          "pim": 14
         }
       ],
       "nhlApiPlayerId": 8485443,
@@ -4021,22 +4021,22 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Red Deer Rebels",
             "league": "WHL",
-            "gp": 21,
+            "gp": 25,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8485443/landing"
             },
             "goals": 0,
-            "assists": 6,
-            "points": 6,
-            "pim": 12
+            "assists": 7,
+            "points": 7,
+            "pim": 14
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
@@ -4044,7 +4044,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "WHL",
         "team": "Red Deer Rebels",
         "sourceLinks": [
@@ -4079,7 +4079,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "WHL",
         "team": "Red Deer Rebels",
         "sourceLinks": [
@@ -4148,15 +4148,15 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Guelph Storm",
           "league": "OHL",
-          "gp": 3,
+          "gp": 7,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8485643/landing"
           },
           "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "pim": 0
+          "assists": 1,
+          "points": 1,
+          "pim": 11
         }
       ],
       "nhlApiPlayerId": 8485643,
@@ -4174,7 +4174,7 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
@@ -4196,15 +4196,15 @@ window.NYR_PLAYER_STATS = {
             "type": "Regular",
             "team": "Guelph Storm",
             "league": "OHL",
-            "gp": 3,
+            "gp": 7,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8485643/landing"
             },
             "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "pim": 0
+            "assists": 1,
+            "points": 1,
+            "pim": 11
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
@@ -4212,7 +4212,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified_with_manual_entries",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "OHL preseason",
         "team": "Barrie Colts",
         "sourceLinks": [
@@ -4235,61 +4235,61 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "29198",
-            "date": "2026-11-14",
+            "gameId": "29258",
+            "date": "2026-11-29",
             "type": "Regular",
             "season": "2026-27",
             "team": "GUE",
-            "opponent": "OS",
-            "opponentName": "OS",
-            "homeAway": "@",
-            "league": "OHL",
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "plusMinus": -1,
-            "pim": 0,
-            "shots": 2,
-            "toi": null,
-            "highlightLinks": [],
-            "source": {
-              "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29198"
-            }
-          },
-          {
-            "gameId": "29188",
-            "date": "2026-11-13",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "GUE",
-            "opponent": "BFD",
-            "opponentName": "BFD",
+            "opponent": "OTT",
+            "opponentName": "OTT",
             "homeAway": "vs",
             "league": "OHL",
             "role": "skater",
             "goals": 0,
             "assists": 0,
             "points": 0,
-            "plusMinus": 2,
+            "plusMinus": 0,
             "pim": 0,
             "shots": 0,
             "toi": null,
             "highlightLinks": [],
             "source": {
               "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29188"
+              "url": "https://chl.ca/ohl/gamecentre/29258"
             }
           },
           {
-            "gameId": "29180",
-            "date": "2026-11-11",
+            "gameId": "29243",
+            "date": "2026-11-27",
             "type": "Regular",
             "season": "2026-27",
             "team": "GUE",
-            "opponent": "LDN",
-            "opponentName": "LDN",
+            "opponent": "ER",
+            "opponentName": "ER",
+            "homeAway": "vs",
+            "league": "OHL",
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": 1,
+            "pim": 7,
+            "shots": 1,
+            "toi": null,
+            "highlightLinks": [],
+            "source": {
+              "label": "OHL gamecentre",
+              "url": "https://chl.ca/ohl/gamecentre/29243"
+            }
+          },
+          {
+            "gameId": "29240",
+            "date": "2026-11-26",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "GUE",
+            "opponent": "PBO",
+            "opponentName": "PBO",
             "homeAway": "@",
             "league": "OHL",
             "role": "skater",
@@ -4297,61 +4297,61 @@ window.NYR_PLAYER_STATS = {
             "assists": 0,
             "points": 0,
             "plusMinus": -1,
-            "pim": 0,
-            "shots": 1,
+            "pim": 4,
+            "shots": 2,
             "toi": null,
             "highlightLinks": [],
             "source": {
               "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29180"
+              "url": "https://chl.ca/ohl/gamecentre/29240"
             }
           },
           {
-            "gameId": "29178",
-            "date": "2026-11-08",
+            "gameId": "29226",
+            "date": "2026-11-21",
             "type": "Regular",
             "season": "2026-27",
-            "team": "BAR",
-            "opponent": "SBY",
-            "opponentName": "SBY",
-            "homeAway": "@",
-            "league": "OHL",
-            "role": "skater",
-            "goals": 0,
-            "assists": 1,
-            "points": 1,
-            "plusMinus": -1,
-            "pim": 0,
-            "shots": 4,
-            "toi": null,
-            "highlightLinks": [],
-            "source": {
-              "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29178"
-            }
-          },
-          {
-            "gameId": "29172",
-            "date": "2026-11-07",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "BAR",
-            "opponent": "SOO",
-            "opponentName": "SOO",
-            "homeAway": "@",
+            "team": "GUE",
+            "opponent": "LDN",
+            "opponentName": "LDN",
+            "homeAway": "vs",
             "league": "OHL",
             "role": "skater",
             "goals": 0,
             "assists": 0,
             "points": 0,
             "plusMinus": 0,
-            "pim": 2,
-            "shots": 0,
+            "pim": 0,
+            "shots": 1,
             "toi": null,
             "highlightLinks": [],
             "source": {
               "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29172"
+              "url": "https://chl.ca/ohl/gamecentre/29226"
+            }
+          },
+          {
+            "gameId": "29217",
+            "date": "2026-11-20",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "GUE",
+            "opponent": "BAR",
+            "opponentName": "BAR",
+            "homeAway": "vs",
+            "league": "OHL",
+            "role": "skater",
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "plusMinus": 1,
+            "pim": 0,
+            "shots": 3,
+            "toi": null,
+            "highlightLinks": [],
+            "source": {
+              "label": "OHL gamecentre",
+              "url": "https://chl.ca/ohl/gamecentre/29217"
             }
           }
         ],
@@ -4380,7 +4380,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "OHL",
         "team": "Barrie Colts",
         "sourceLinks": [
@@ -4391,12 +4391,12 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "29211",
-            "date": "2026-11-19",
-            "time": "2026-11-19T19:00:00-05:00",
+            "gameId": "29262",
+            "date": "2026-12-03",
+            "time": "2026-12-03T19:00:00-05:00",
             "team": "BAR",
-            "opponent": "Flint",
-            "opponentName": "Flint",
+            "opponent": "Sault Ste. Marie",
+            "opponentName": "Sault Ste. Marie",
             "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
@@ -4404,67 +4404,16 @@ window.NYR_PLAYER_STATS = {
             "status": "Scheduled",
             "source": {
               "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29211"
+              "url": "https://chl.ca/ohl/gamecentre/29262"
             }
           },
           {
-            "gameId": "29217",
-            "date": "2026-11-20",
-            "time": "2026-11-20T19:07:00-05:00",
-            "team": "BAR",
-            "opponent": "Guelph",
-            "opponentName": "Guelph",
-            "homeAway": "@",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "OHL",
-            "status": "Scheduled",
-            "source": {
-              "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29217"
-            }
-          },
-          {
-            "gameId": "29224",
-            "date": "2026-11-21",
-            "time": "2026-11-21T19:30:00-05:00",
-            "team": "BAR",
-            "opponent": "Kitchener",
-            "opponentName": "Kitchener",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "OHL",
-            "status": "Scheduled",
-            "source": {
-              "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29224"
-            }
-          },
-          {
-            "gameId": "29239",
-            "date": "2026-11-26",
-            "time": "2026-11-26T19:00:00-05:00",
+            "gameId": "29275",
+            "date": "2026-12-05",
+            "time": "2026-12-05T15:00:00-05:00",
             "team": "BAR",
             "opponent": "Ottawa",
             "opponentName": "Ottawa",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "OHL",
-            "status": "Scheduled",
-            "source": {
-              "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29239"
-            }
-          },
-          {
-            "gameId": "29249",
-            "date": "2026-11-27",
-            "time": "2026-11-27T19:05:00-05:00",
-            "team": "BAR",
-            "opponent": "Sudbury",
-            "opponentName": "Sudbury",
             "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
@@ -4472,7 +4421,58 @@ window.NYR_PLAYER_STATS = {
             "status": "Scheduled",
             "source": {
               "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29249"
+              "url": "https://chl.ca/ohl/gamecentre/29275"
+            }
+          },
+          {
+            "gameId": "29279",
+            "date": "2026-12-06",
+            "time": "2026-12-06T14:05:00-05:00",
+            "team": "BAR",
+            "opponent": "Kingston",
+            "opponentName": "Kingston",
+            "homeAway": "@",
+            "type": "Regular",
+            "season": "2026-27",
+            "league": "OHL",
+            "status": "Scheduled",
+            "source": {
+              "label": "OHL gamecentre",
+              "url": "https://chl.ca/ohl/gamecentre/29279"
+            }
+          },
+          {
+            "gameId": "29290",
+            "date": "2026-12-10",
+            "time": "2026-12-10T19:00:00-05:00",
+            "team": "BAR",
+            "opponent": "Owen Sound",
+            "opponentName": "Owen Sound",
+            "homeAway": "vs",
+            "type": "Regular",
+            "season": "2026-27",
+            "league": "OHL",
+            "status": "Scheduled",
+            "source": {
+              "label": "OHL gamecentre",
+              "url": "https://chl.ca/ohl/gamecentre/29290"
+            }
+          },
+          {
+            "gameId": "29303",
+            "date": "2026-12-12",
+            "time": "2026-12-12T19:30:00-05:00",
+            "team": "BAR",
+            "opponent": "Windsor",
+            "opponentName": "Windsor",
+            "homeAway": "vs",
+            "type": "Regular",
+            "season": "2026-27",
+            "league": "OHL",
+            "status": "Scheduled",
+            "source": {
+              "label": "OHL gamecentre",
+              "url": "https://chl.ca/ohl/gamecentre/29303"
             }
           }
         ],
@@ -4573,15 +4573,15 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Univ. of Michigan",
           "league": "NCAA",
-          "gp": 11,
+          "gp": 15,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8485359/landing"
           },
-          "goals": 8,
-          "assists": 7,
-          "points": 15,
-          "pim": 16
+          "goals": 9,
+          "assists": 11,
+          "points": 20,
+          "pim": 20
         }
       ],
       "nhlApiPlayerId": 8485359,
@@ -4599,22 +4599,22 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Univ. of Michigan",
             "league": "NCAA",
-            "gp": 11,
+            "gp": 15,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8485359/landing"
             },
-            "goals": 8,
-            "assists": 7,
-            "points": 15,
-            "pim": 16
+            "goals": 9,
+            "assists": 11,
+            "points": 20,
+            "pim": 20
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
@@ -4622,7 +4622,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NCAA",
         "team": "Univ. of Michigan",
         "sourceLinks": [
@@ -4657,7 +4657,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NCAA",
         "team": "Univ. of Michigan",
         "sourceLinks": [
@@ -4786,7 +4786,7 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "New York Rangers",
           "league": "NHL",
-          "gp": 13,
+          "gp": 18,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8482877/landing"
@@ -4794,7 +4794,7 @@ window.NYR_PLAYER_STATS = {
           "goals": 2,
           "assists": 1,
           "points": 3,
-          "pim": 2
+          "pim": 4
         },
         {
           "season": "2026-27",
@@ -4826,14 +4826,14 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "New York Rangers",
             "league": "NHL",
-            "gp": 13,
+            "gp": 18,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8482877/landing"
@@ -4841,7 +4841,7 @@ window.NYR_PLAYER_STATS = {
             "goals": 2,
             "assists": 1,
             "points": 3,
-            "pim": 2
+            "pim": 4
           },
           {
             "season": "2026-27",
@@ -4864,7 +4864,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "sourceLinks": [
           {
             "label": "NHL API game log",
@@ -4877,45 +4877,14 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": 2026020310,
-            "date": "2026-11-13",
-            "type": "Regular",
-            "team": "NYR",
-            "opponent": "VAN",
-            "opponentName": "Canucks",
-            "homeAway": "@",
-            "toi": "9:02",
-            "role": "skater",
-            "goals": 0,
-            "assists": 1,
-            "points": 1,
-            "shots": 1,
-            "pim": 0,
-            "highlightLinks": [
-              {
-                "type": "assist",
-                "label": "Assist P2 16:10",
-                "url": "https://nhl.com/video/nyr-van-gawdin-scores-goal-against-leevi-merilainen-6408366220112",
-                "gameId": 2026020310,
-                "eventId": 665,
-                "period": 2,
-                "timeInPeriod": "16:10",
-                "source": {
-                  "label": "NHL Gamecenter",
-                  "url": "https://api-web.nhle.com/v1/gamecenter/2026020310/landing"
-                }
-              }
-            ]
-          },
-          {
-            "gameId": 2026020294,
-            "date": "2026-11-11",
+            "gameId": 2026020419,
+            "date": "2026-11-28",
             "type": "Regular",
             "team": "NYR",
             "opponent": "CGY",
             "opponentName": "Flames",
-            "homeAway": "@",
-            "toi": "10:12",
+            "homeAway": "vs",
+            "toi": "11:04",
             "role": "skater",
             "goals": 0,
             "assists": 0,
@@ -4925,81 +4894,70 @@ window.NYR_PLAYER_STATS = {
             "highlightLinks": []
           },
           {
-            "gameId": 2026020283,
-            "date": "2026-11-09",
+            "gameId": 2026020411,
+            "date": "2026-11-27",
             "type": "Regular",
             "team": "NYR",
-            "opponent": "EDM",
-            "opponentName": "Oilers",
+            "opponent": "CHI",
+            "opponentName": "Blackhawks",
             "homeAway": "@",
-            "toi": "6:44",
+            "toi": "10:45",
             "role": "skater",
-            "goals": 1,
+            "goals": 0,
             "assists": 0,
-            "points": 1,
-            "shots": 2,
-            "pim": 0,
-            "highlightLinks": [
-              {
-                "type": "goal",
-                "label": "Goal P2 05:05",
-                "url": "https://nhl.com/video/nyr-edm-chmelar-scores-shg-against-devon-levi-6408163322112",
-                "gameId": 2026020283,
-                "eventId": 576,
-                "period": 2,
-                "timeInPeriod": "05:05",
-                "source": {
-                  "label": "NHL Gamecenter",
-                  "url": "https://api-web.nhle.com/v1/gamecenter/2026020283/landing"
-                }
-              }
-            ]
+            "points": 0,
+            "shots": 4,
+            "pim": 2,
+            "highlightLinks": []
           },
           {
-            "gameId": 2026020267,
-            "date": "2026-11-07",
+            "gameId": 2026020387,
+            "date": "2026-11-25",
             "type": "Regular",
             "team": "NYR",
-            "opponent": "SEA",
-            "opponentName": "Kraken",
+            "opponent": "BUF",
+            "opponentName": "Sabres",
             "homeAway": "@",
-            "toi": "9:49",
-            "role": "skater",
-            "goals": 1,
-            "assists": 0,
-            "points": 1,
-            "shots": 1,
-            "pim": 0,
-            "highlightLinks": [
-              {
-                "type": "goal",
-                "label": "Goal P1 13:53",
-                "url": "https://nhl.com/video/nyr-sea-chmelar-scores-goal-against-joey-daccord-6408079244112",
-                "gameId": 2026020267,
-                "eventId": 379,
-                "period": 1,
-                "timeInPeriod": "13:53",
-                "source": {
-                  "label": "NHL Gamecenter",
-                  "url": "https://api-web.nhle.com/v1/gamecenter/2026020267/landing"
-                }
-              }
-            ]
-          },
-          {
-            "gameId": 2026020256,
-            "date": "2026-11-05",
-            "type": "Regular",
-            "team": "NYR",
-            "opponent": "PHI",
-            "opponentName": "Flyers",
-            "homeAway": "vs",
-            "toi": "7:02",
+            "toi": "9:29",
             "role": "skater",
             "goals": 0,
             "assists": 0,
             "points": 0,
             "shots": 0,
+            "pim": 0,
+            "highlightLinks": []
+          },
+          {
+            "gameId": 2026020373,
+            "date": "2026-11-22",
+            "type": "Regular",
+            "team": "NYR",
+            "opponent": "CAR",
+            "opponentName": "Hurricanes",
+            "homeAway": "vs",
+            "toi": "11:27",
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 0,
+            "pim": 0,
+            "highlightLinks": []
+          },
+          {
+            "gameId": 2026020331,
+            "date": "2026-11-16",
+            "type": "Regular",
+            "team": "NYR",
+            "opponent": "MTL",
+            "opponentName": "Canadiens",
+            "homeAway": "vs",
+            "toi": "8:36",
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 1,
             "pim": 0,
             "highlightLinks": []
           }
@@ -5011,7 +4969,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NHL",
         "team": "NYR",
         "sourceLinks": [
@@ -5022,25 +4980,9 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": 2026020331,
-            "date": "2026-11-16",
-            "time": "2026-11-17T00:30:00Z",
-            "team": "NYR",
-            "opponent": "MTL",
-            "opponentName": "Montréal",
-            "homeAway": "vs",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020373,
-            "date": "2026-11-22",
-            "time": "2026-11-22T17:30:00Z",
+            "gameId": 2026020431,
+            "date": "2026-11-30",
+            "time": "2026-12-01T00:00:00Z",
             "team": "NYR",
             "opponent": "CAR",
             "opponentName": "Carolina",
@@ -5054,45 +4996,61 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": 2026020387,
-            "date": "2026-11-25",
-            "time": "2026-11-26T00:00:00Z",
+            "gameId": 2026020451,
+            "date": "2026-12-03",
+            "time": "2026-12-04T00:00:00Z",
             "team": "NYR",
-            "opponent": "BUF",
-            "opponentName": "Buffalo",
-            "homeAway": "@",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020411,
-            "date": "2026-11-27",
-            "time": "2026-11-27T22:30:00Z",
-            "team": "NYR",
-            "opponent": "CHI",
-            "opponentName": "Chicago",
-            "homeAway": "@",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020419,
-            "date": "2026-11-28",
-            "time": "2026-11-29T00:00:00Z",
-            "team": "NYR",
-            "opponent": "CGY",
-            "opponentName": "Calgary",
+            "opponent": "SJS",
+            "opponentName": "San Jose",
             "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020470,
+            "date": "2026-12-05",
+            "time": "2026-12-06T00:00:00Z",
+            "team": "NYR",
+            "opponent": "COL",
+            "opponentName": "Colorado",
+            "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020484,
+            "date": "2026-12-07",
+            "time": "2026-12-08T00:00:00Z",
+            "team": "NYR",
+            "opponent": "NJD",
+            "opponentName": "New Jersey",
+            "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020490,
+            "date": "2026-12-08",
+            "time": "2026-12-09T00:00:00Z",
+            "team": "NYR",
+            "opponent": "CAR",
+            "opponentName": "Carolina",
+            "homeAway": "@",
             "type": "Regular",
             "league": "NHL",
             "status": "FUT",
@@ -5208,15 +5166,15 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Hartford Wolf Pack",
           "league": "AHL",
-          "gp": 18,
+          "gp": 23,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8484169/landing"
           },
           "goals": 2,
-          "assists": 1,
-          "points": 3,
-          "pim": 13
+          "assists": 3,
+          "points": 5,
+          "pim": 15
         }
       ],
       "nhlApiPlayerId": 8484169,
@@ -5234,22 +5192,22 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Hartford Wolf Pack",
             "league": "AHL",
-            "gp": 18,
+            "gp": 23,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8484169/landing"
             },
             "goals": 2,
-            "assists": 1,
-            "points": 3,
-            "pim": 13
+            "assists": 3,
+            "points": 5,
+            "pim": 15
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
@@ -5257,7 +5215,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -5272,8 +5230,8 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029309",
-            "date": "2026-11-14",
+            "gameId": "1029392",
+            "date": "2026-11-27",
             "type": "Regular",
             "season": "2026-27",
             "team": "HFD",
@@ -5284,76 +5242,53 @@ window.NYR_PLAYER_STATS = {
             "highlightLinks": [],
             "source": {
               "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029309"
+              "url": "https://theahl.com/stats/game-summary/1029392"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "shots": 0,
+            "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029385",
+            "date": "2026-11-25",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029385"
             },
             "role": "skater",
             "goals": 0,
             "assists": 0,
             "points": 0,
-            "shots": 4,
-            "pim": 5,
+            "shots": 0,
+            "pim": 0,
             "toi": "0:00"
           },
           {
-            "gameId": "1029286",
-            "date": "2026-11-10",
+            "gameId": "1029367",
+            "date": "2026-11-22",
             "type": "Regular",
             "season": "2026-27",
             "team": "HFD",
             "opponent": "Springfield",
             "opponentName": "Springfield",
-            "homeAway": "@",
+            "homeAway": "vs",
             "league": "AHL",
             "highlightLinks": [],
             "source": {
               "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029286"
-            },
-            "role": "skater",
-            "goals": 1,
-            "assists": 0,
-            "points": 1,
-            "shots": 3,
-            "pim": 4,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029277",
-            "date": "2026-11-07",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Syracuse",
-            "opponentName": "Syracuse",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029277"
-            },
-            "role": "skater",
-            "goals": 1,
-            "assists": 0,
-            "points": 1,
-            "shots": 1,
-            "pim": 0,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029259",
-            "date": "2026-11-06",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Rochester",
-            "opponentName": "Rochester",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029259"
+              "url": "https://theahl.com/stats/game-summary/1029367"
             },
             "role": "skater",
             "goals": 0,
@@ -5364,26 +5299,49 @@ window.NYR_PLAYER_STATS = {
             "toi": "0:00"
           },
           {
-            "gameId": "1029245",
-            "date": "2026-11-04",
+            "gameId": "1029355",
+            "date": "2026-11-21",
             "type": "Regular",
             "season": "2026-27",
             "team": "HFD",
-            "opponent": "Hershey",
-            "opponentName": "Hershey",
-            "homeAway": "@",
+            "opponent": "Milwaukee",
+            "opponentName": "Milwaukee",
+            "homeAway": "vs",
             "league": "AHL",
             "highlightLinks": [],
             "source": {
               "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029245"
+              "url": "https://theahl.com/stats/game-summary/1029355"
             },
             "role": "skater",
             "goals": 0,
             "assists": 0,
             "points": 0,
-            "shots": 1,
+            "shots": 0,
             "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029332",
+            "date": "2026-11-17",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Charlotte",
+            "opponentName": "Charlotte",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029332"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "shots": 0,
+            "pim": 2,
             "toi": "0:00"
           }
         ],
@@ -5412,7 +5370,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -5423,43 +5381,27 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029332",
-            "date": "2026-11-17",
+            "gameId": "1029447",
+            "date": "2026-12-05",
             "team": "HFD",
-            "opponent": "Charlotte",
-            "opponentName": "Charlotte",
-            "homeAway": "vs",
+            "opponent": "Providence",
+            "opponentName": "Providence",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "11:00 am EST",
+            "status": "7:05 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
             }
           },
           {
-            "gameId": "1029355",
-            "date": "2026-11-21",
+            "gameId": "1029456",
+            "date": "2026-12-06",
             "team": "HFD",
-            "opponent": "Milwaukee",
-            "opponentName": "Milwaukee",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "AHL",
-            "status": "6:00 pm EST",
-            "source": {
-              "label": "AHL schedule",
-              "url": "https://theahl.com/stats/schedule/307/94"
-            }
-          },
-          {
-            "gameId": "1029367",
-            "date": "2026-11-22",
-            "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
+            "opponent": "Providence",
+            "opponentName": "Providence",
             "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
@@ -5471,12 +5413,28 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029385",
-            "date": "2026-11-25",
+            "gameId": "1029466",
+            "date": "2026-12-09",
             "team": "HFD",
-            "opponent": "Utica",
-            "opponentName": "Utica",
-            "homeAway": "@",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "type": "Regular",
+            "season": "2026-27",
+            "league": "AHL",
+            "status": "6:30 pm EST",
+            "source": {
+              "label": "AHL schedule",
+              "url": "https://theahl.com/stats/schedule/307/94"
+            }
+          },
+          {
+            "gameId": "1029477",
+            "date": "2026-12-11",
+            "team": "HFD",
+            "opponent": "Rochester",
+            "opponentName": "Rochester",
+            "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
@@ -5487,16 +5445,16 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029392",
-            "date": "2026-11-27",
+            "gameId": "1029497",
+            "date": "2026-12-12",
             "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
-            "homeAway": "vs",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "5:00 pm EST",
+            "status": "6:00 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
@@ -5630,7 +5588,7 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "New York Rangers",
           "league": "NHL",
-          "gp": 21,
+          "gp": 24,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8484210/landing"
@@ -5656,14 +5614,14 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "New York Rangers",
             "league": "NHL",
-            "gp": 21,
+            "gp": 24,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8484210/landing"
@@ -5679,7 +5637,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "sourceLinks": [
           {
             "label": "NHL API game log",
@@ -5691,6 +5649,57 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "games": [
+          {
+            "gameId": 2026020387,
+            "date": "2026-11-25",
+            "type": "Regular",
+            "team": "NYR",
+            "opponent": "BUF",
+            "opponentName": "Sabres",
+            "homeAway": "@",
+            "toi": "19:47",
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 1,
+            "pim": 0,
+            "highlightLinks": []
+          },
+          {
+            "gameId": 2026020373,
+            "date": "2026-11-22",
+            "type": "Regular",
+            "team": "NYR",
+            "opponent": "CAR",
+            "opponentName": "Hurricanes",
+            "homeAway": "vs",
+            "toi": "16:32",
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 4,
+            "pim": 0,
+            "highlightLinks": []
+          },
+          {
+            "gameId": 2026020331,
+            "date": "2026-11-16",
+            "type": "Regular",
+            "team": "NYR",
+            "opponent": "MTL",
+            "opponentName": "Canadiens",
+            "homeAway": "vs",
+            "toi": "15:43",
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 0,
+            "pim": 0,
+            "highlightLinks": []
+          },
           {
             "gameId": 2026020310,
             "date": "2026-11-13",
@@ -5751,85 +5760,6 @@ window.NYR_PLAYER_STATS = {
             "shots": 2,
             "pim": 2,
             "highlightLinks": []
-          },
-          {
-            "gameId": 2026020283,
-            "date": "2026-11-09",
-            "type": "Regular",
-            "team": "NYR",
-            "opponent": "EDM",
-            "opponentName": "Oilers",
-            "homeAway": "@",
-            "toi": "16:07",
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 0,
-            "pim": 0,
-            "highlightLinks": []
-          },
-          {
-            "gameId": 2026020267,
-            "date": "2026-11-07",
-            "type": "Regular",
-            "team": "NYR",
-            "opponent": "SEA",
-            "opponentName": "Kraken",
-            "homeAway": "@",
-            "toi": "18:44",
-            "role": "skater",
-            "goals": 1,
-            "assists": 0,
-            "points": 1,
-            "shots": 2,
-            "pim": 0,
-            "highlightLinks": [
-              {
-                "type": "goal",
-                "label": "Goal P1 01:35",
-                "url": "https://nhl.com/video/nyr-sea-perreault-scores-goal-against-joey-daccord-6408076779112",
-                "gameId": 2026020267,
-                "eventId": 68,
-                "period": 1,
-                "timeInPeriod": "01:35",
-                "source": {
-                  "label": "NHL Gamecenter",
-                  "url": "https://api-web.nhle.com/v1/gamecenter/2026020267/landing"
-                }
-              }
-            ]
-          },
-          {
-            "gameId": 2026020256,
-            "date": "2026-11-05",
-            "type": "Regular",
-            "team": "NYR",
-            "opponent": "PHI",
-            "opponentName": "Flyers",
-            "homeAway": "vs",
-            "toi": "18:21",
-            "role": "skater",
-            "goals": 1,
-            "assists": 0,
-            "points": 1,
-            "shots": 4,
-            "pim": 0,
-            "highlightLinks": [
-              {
-                "type": "goal",
-                "label": "Goal P1 04:39",
-                "url": "https://nhl.com/video/phi-nyr-perreault-scores-goal-against-joseph-woll-6407991475112",
-                "gameId": 2026020256,
-                "eventId": 117,
-                "period": 1,
-                "timeInPeriod": "04:39",
-                "source": {
-                  "label": "NHL Gamecenter",
-                  "url": "https://api-web.nhle.com/v1/gamecenter/2026020256/landing"
-                }
-              }
-            ]
           }
         ],
         "note": "NHL game-log rows are imported for the latest available season. Player-specific NHL scoring-play clips are attached when available.",
@@ -5859,7 +5789,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NHL",
         "team": "NYR",
         "sourceLinks": [
@@ -5870,25 +5800,9 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": 2026020331,
-            "date": "2026-11-16",
-            "time": "2026-11-17T00:30:00Z",
-            "team": "NYR",
-            "opponent": "MTL",
-            "opponentName": "Montréal",
-            "homeAway": "vs",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020373,
-            "date": "2026-11-22",
-            "time": "2026-11-22T17:30:00Z",
+            "gameId": 2026020431,
+            "date": "2026-11-30",
+            "time": "2026-12-01T00:00:00Z",
             "team": "NYR",
             "opponent": "CAR",
             "opponentName": "Carolina",
@@ -5902,45 +5816,61 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": 2026020387,
-            "date": "2026-11-25",
-            "time": "2026-11-26T00:00:00Z",
+            "gameId": 2026020451,
+            "date": "2026-12-03",
+            "time": "2026-12-04T00:00:00Z",
             "team": "NYR",
-            "opponent": "BUF",
-            "opponentName": "Buffalo",
-            "homeAway": "@",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020411,
-            "date": "2026-11-27",
-            "time": "2026-11-27T22:30:00Z",
-            "team": "NYR",
-            "opponent": "CHI",
-            "opponentName": "Chicago",
-            "homeAway": "@",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020419,
-            "date": "2026-11-28",
-            "time": "2026-11-29T00:00:00Z",
-            "team": "NYR",
-            "opponent": "CGY",
-            "opponentName": "Calgary",
+            "opponent": "SJS",
+            "opponentName": "San Jose",
             "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020470,
+            "date": "2026-12-05",
+            "time": "2026-12-06T00:00:00Z",
+            "team": "NYR",
+            "opponent": "COL",
+            "opponentName": "Colorado",
+            "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020484,
+            "date": "2026-12-07",
+            "time": "2026-12-08T00:00:00Z",
+            "team": "NYR",
+            "opponent": "NJD",
+            "opponentName": "New Jersey",
+            "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020490,
+            "date": "2026-12-08",
+            "time": "2026-12-09T00:00:00Z",
+            "team": "NYR",
+            "opponent": "CAR",
+            "opponentName": "Carolina",
+            "homeAway": "@",
             "type": "Regular",
             "league": "NHL",
             "status": "FUT",
@@ -6110,7 +6040,7 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2025-26",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2025-26",
@@ -6148,7 +6078,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2025-26",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "sourceLinks": [
           {
             "label": "NHL API game log",
@@ -6287,7 +6217,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "connected_no_rows",
         "season": "2025-26",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NHL",
         "team": "NYR",
         "sourceLinks": [
@@ -6397,14 +6327,14 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "New York Rangers",
           "league": "NHL",
-          "gp": 21,
+          "gp": 26,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8483690/landing"
           },
-          "goals": 0,
-          "assists": 5,
-          "points": 5,
+          "goals": 1,
+          "assists": 6,
+          "points": 7,
           "pim": 12
         }
       ],
@@ -6423,21 +6353,21 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "New York Rangers",
             "league": "NHL",
-            "gp": 21,
+            "gp": 26,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8483690/landing"
             },
-            "goals": 0,
-            "assists": 5,
-            "points": 5,
+            "goals": 1,
+            "assists": 6,
+            "points": 7,
             "pim": 12
           }
         ],
@@ -6446,7 +6376,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "sourceLinks": [
           {
             "label": "NHL API game log",
@@ -6459,31 +6389,62 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": 2026020310,
-            "date": "2026-11-13",
-            "type": "Regular",
-            "team": "NYR",
-            "opponent": "VAN",
-            "opponentName": "Canucks",
-            "homeAway": "@",
-            "toi": "16:47",
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 2,
-            "pim": 0,
-            "highlightLinks": []
-          },
-          {
-            "gameId": 2026020294,
-            "date": "2026-11-11",
+            "gameId": 2026020419,
+            "date": "2026-11-28",
             "type": "Regular",
             "team": "NYR",
             "opponent": "CGY",
             "opponentName": "Flames",
+            "homeAway": "vs",
+            "toi": "14:25",
+            "role": "skater",
+            "goals": 1,
+            "assists": 0,
+            "points": 1,
+            "shots": 5,
+            "pim": 0,
+            "highlightLinks": [
+              {
+                "type": "goal",
+                "label": "Goal P3 03:48",
+                "url": "https://nhl.com/video/cgy-nyr-laba-scores-goal-against-dustin-wolf-6408996715112",
+                "gameId": 2026020419,
+                "eventId": 845,
+                "period": 3,
+                "timeInPeriod": "03:48",
+                "source": {
+                  "label": "NHL Gamecenter",
+                  "url": "https://api-web.nhle.com/v1/gamecenter/2026020419/landing"
+                }
+              }
+            ]
+          },
+          {
+            "gameId": 2026020411,
+            "date": "2026-11-27",
+            "type": "Regular",
+            "team": "NYR",
+            "opponent": "CHI",
+            "opponentName": "Blackhawks",
             "homeAway": "@",
-            "toi": "17:25",
+            "toi": "11:23",
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 0,
+            "pim": 0,
+            "highlightLinks": []
+          },
+          {
+            "gameId": 2026020387,
+            "date": "2026-11-25",
+            "type": "Regular",
+            "team": "NYR",
+            "opponent": "BUF",
+            "opponentName": "Sabres",
+            "homeAway": "@",
+            "toi": "10:49",
             "role": "skater",
             "goals": 0,
             "assists": 0,
@@ -6493,62 +6454,14 @@ window.NYR_PLAYER_STATS = {
             "highlightLinks": []
           },
           {
-            "gameId": 2026020283,
-            "date": "2026-11-09",
+            "gameId": 2026020373,
+            "date": "2026-11-22",
             "type": "Regular",
             "team": "NYR",
-            "opponent": "EDM",
-            "opponentName": "Oilers",
-            "homeAway": "@",
-            "toi": "14:22",
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 2,
-            "pim": 0,
-            "highlightLinks": []
-          },
-          {
-            "gameId": 2026020267,
-            "date": "2026-11-07",
-            "type": "Regular",
-            "team": "NYR",
-            "opponent": "SEA",
-            "opponentName": "Kraken",
-            "homeAway": "@",
-            "toi": "12:11",
-            "role": "skater",
-            "goals": 0,
-            "assists": 1,
-            "points": 1,
-            "shots": 2,
-            "pim": 0,
-            "highlightLinks": [
-              {
-                "type": "assist",
-                "label": "Assist P1 13:53",
-                "url": "https://nhl.com/video/nyr-sea-chmelar-scores-goal-against-joey-daccord-6408079244112",
-                "gameId": 2026020267,
-                "eventId": 379,
-                "period": 1,
-                "timeInPeriod": "13:53",
-                "source": {
-                  "label": "NHL Gamecenter",
-                  "url": "https://api-web.nhle.com/v1/gamecenter/2026020267/landing"
-                }
-              }
-            ]
-          },
-          {
-            "gameId": 2026020256,
-            "date": "2026-11-05",
-            "type": "Regular",
-            "team": "NYR",
-            "opponent": "PHI",
-            "opponentName": "Flyers",
+            "opponent": "CAR",
+            "opponentName": "Hurricanes",
             "homeAway": "vs",
-            "toi": "11:53",
+            "toi": "15:15",
             "role": "skater",
             "goals": 0,
             "assists": 0,
@@ -6556,6 +6469,37 @@ window.NYR_PLAYER_STATS = {
             "shots": 0,
             "pim": 0,
             "highlightLinks": []
+          },
+          {
+            "gameId": 2026020331,
+            "date": "2026-11-16",
+            "type": "Regular",
+            "team": "NYR",
+            "opponent": "MTL",
+            "opponentName": "Canadiens",
+            "homeAway": "vs",
+            "toi": "15:56",
+            "role": "skater",
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "shots": 1,
+            "pim": 0,
+            "highlightLinks": [
+              {
+                "type": "assist",
+                "label": "Assist P3 06:44",
+                "url": "https://nhl.com/video/mtl-nyr-morrow-scores-goal-against-jacob-fowler-6408476057112",
+                "gameId": 2026020331,
+                "eventId": 973,
+                "period": 3,
+                "timeInPeriod": "06:44",
+                "source": {
+                  "label": "NHL Gamecenter",
+                  "url": "https://api-web.nhle.com/v1/gamecenter/2026020331/landing"
+                }
+              }
+            ]
           }
         ],
         "note": "NHL game-log rows are imported for the latest available season. Player-specific NHL scoring-play clips are attached when available.",
@@ -6585,7 +6529,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NHL",
         "team": "NYR",
         "sourceLinks": [
@@ -6596,25 +6540,9 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": 2026020331,
-            "date": "2026-11-16",
-            "time": "2026-11-17T00:30:00Z",
-            "team": "NYR",
-            "opponent": "MTL",
-            "opponentName": "Montréal",
-            "homeAway": "vs",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020373,
-            "date": "2026-11-22",
-            "time": "2026-11-22T17:30:00Z",
+            "gameId": 2026020431,
+            "date": "2026-11-30",
+            "time": "2026-12-01T00:00:00Z",
             "team": "NYR",
             "opponent": "CAR",
             "opponentName": "Carolina",
@@ -6628,45 +6556,61 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": 2026020387,
-            "date": "2026-11-25",
-            "time": "2026-11-26T00:00:00Z",
+            "gameId": 2026020451,
+            "date": "2026-12-03",
+            "time": "2026-12-04T00:00:00Z",
             "team": "NYR",
-            "opponent": "BUF",
-            "opponentName": "Buffalo",
-            "homeAway": "@",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020411,
-            "date": "2026-11-27",
-            "time": "2026-11-27T22:30:00Z",
-            "team": "NYR",
-            "opponent": "CHI",
-            "opponentName": "Chicago",
-            "homeAway": "@",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020419,
-            "date": "2026-11-28",
-            "time": "2026-11-29T00:00:00Z",
-            "team": "NYR",
-            "opponent": "CGY",
-            "opponentName": "Calgary",
+            "opponent": "SJS",
+            "opponentName": "San Jose",
             "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020470,
+            "date": "2026-12-05",
+            "time": "2026-12-06T00:00:00Z",
+            "team": "NYR",
+            "opponent": "COL",
+            "opponentName": "Colorado",
+            "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020484,
+            "date": "2026-12-07",
+            "time": "2026-12-08T00:00:00Z",
+            "team": "NYR",
+            "opponent": "NJD",
+            "opponentName": "New Jersey",
+            "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020490,
+            "date": "2026-12-08",
+            "time": "2026-12-09T00:00:00Z",
+            "team": "NYR",
+            "opponent": "CAR",
+            "opponentName": "Carolina",
+            "homeAway": "@",
             "type": "Regular",
             "league": "NHL",
             "status": "FUT",
@@ -6866,16 +6810,16 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "New York Rangers",
           "league": "NHL",
-          "gp": 15,
+          "gp": 17,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8482193/landing"
           },
           "w": 7,
-          "l": 7,
+          "l": 9,
           "ot": 1,
-          "gaa": "2.37",
-          "savePct": ".910"
+          "gaa": "2.46",
+          "savePct": ".906"
         }
       ],
       "nhlApiPlayerId": 8482193,
@@ -6893,23 +6837,23 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "New York Rangers",
             "league": "NHL",
-            "gp": 15,
+            "gp": 17,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8482193/landing"
             },
             "w": 7,
-            "l": 7,
+            "l": 9,
             "ot": 1,
-            "gaa": "2.37",
-            "savePct": ".910"
+            "gaa": "2.46",
+            "savePct": ".906"
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
@@ -6917,7 +6861,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "sourceLinks": [
           {
             "label": "NHL API game log",
@@ -6929,6 +6873,42 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "games": [
+          {
+            "gameId": 2026020411,
+            "date": "2026-11-27",
+            "type": "Regular",
+            "team": "NYR",
+            "opponent": "CHI",
+            "opponentName": "Blackhawks",
+            "homeAway": "@",
+            "toi": "58:44",
+            "role": "goalie",
+            "gamesStarted": 1,
+            "decision": "L",
+            "shotsAgainst": 10,
+            "saves": 8,
+            "goalsAgainst": 2,
+            "savePct": ".800",
+            "highlightLinks": []
+          },
+          {
+            "gameId": 2026020373,
+            "date": "2026-11-22",
+            "type": "Regular",
+            "team": "NYR",
+            "opponent": "CAR",
+            "opponentName": "Hurricanes",
+            "homeAway": "vs",
+            "toi": "58:00",
+            "role": "goalie",
+            "gamesStarted": 1,
+            "decision": "L",
+            "shotsAgainst": 40,
+            "saves": 36,
+            "goalsAgainst": 4,
+            "savePct": ".900",
+            "highlightLinks": []
+          },
           {
             "gameId": 2026020310,
             "date": "2026-11-13",
@@ -6982,42 +6962,6 @@ window.NYR_PLAYER_STATS = {
             "goalsAgainst": 2,
             "savePct": ".920",
             "highlightLinks": []
-          },
-          {
-            "gameId": 2026020240,
-            "date": "2026-11-03",
-            "type": "Regular",
-            "team": "NYR",
-            "opponent": "STL",
-            "opponentName": "Blues",
-            "homeAway": "vs",
-            "toi": "60:00",
-            "role": "goalie",
-            "gamesStarted": 1,
-            "decision": "W",
-            "shotsAgainst": 33,
-            "saves": 32,
-            "goalsAgainst": 1,
-            "savePct": ".970",
-            "highlightLinks": []
-          },
-          {
-            "gameId": 2026020230,
-            "date": "2026-11-01",
-            "type": "Regular",
-            "team": "NYR",
-            "opponent": "EDM",
-            "opponentName": "Oilers",
-            "homeAway": "vs",
-            "toi": "57:50",
-            "role": "goalie",
-            "gamesStarted": 1,
-            "decision": "L",
-            "shotsAgainst": 23,
-            "saves": 20,
-            "goalsAgainst": 3,
-            "savePct": ".870",
-            "highlightLinks": []
           }
         ],
         "note": "NHL game-log rows are imported for the latest available season. Player-specific NHL scoring-play clips are attached when available.",
@@ -7047,7 +6991,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NHL",
         "team": "NYR",
         "sourceLinks": [
@@ -7058,25 +7002,9 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": 2026020331,
-            "date": "2026-11-16",
-            "time": "2026-11-17T00:30:00Z",
-            "team": "NYR",
-            "opponent": "MTL",
-            "opponentName": "Montréal",
-            "homeAway": "vs",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020373,
-            "date": "2026-11-22",
-            "time": "2026-11-22T17:30:00Z",
+            "gameId": 2026020431,
+            "date": "2026-11-30",
+            "time": "2026-12-01T00:00:00Z",
             "team": "NYR",
             "opponent": "CAR",
             "opponentName": "Carolina",
@@ -7090,45 +7018,61 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": 2026020387,
-            "date": "2026-11-25",
-            "time": "2026-11-26T00:00:00Z",
+            "gameId": 2026020451,
+            "date": "2026-12-03",
+            "time": "2026-12-04T00:00:00Z",
             "team": "NYR",
-            "opponent": "BUF",
-            "opponentName": "Buffalo",
-            "homeAway": "@",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020411,
-            "date": "2026-11-27",
-            "time": "2026-11-27T22:30:00Z",
-            "team": "NYR",
-            "opponent": "CHI",
-            "opponentName": "Chicago",
-            "homeAway": "@",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020419,
-            "date": "2026-11-28",
-            "time": "2026-11-29T00:00:00Z",
-            "team": "NYR",
-            "opponent": "CGY",
-            "opponentName": "Calgary",
+            "opponent": "SJS",
+            "opponentName": "San Jose",
             "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020470,
+            "date": "2026-12-05",
+            "time": "2026-12-06T00:00:00Z",
+            "team": "NYR",
+            "opponent": "COL",
+            "opponentName": "Colorado",
+            "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020484,
+            "date": "2026-12-07",
+            "time": "2026-12-08T00:00:00Z",
+            "team": "NYR",
+            "opponent": "NJD",
+            "opponentName": "New Jersey",
+            "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020490,
+            "date": "2026-12-08",
+            "time": "2026-12-09T00:00:00Z",
+            "team": "NYR",
+            "opponent": "CAR",
+            "opponentName": "Carolina",
+            "homeAway": "@",
             "type": "Regular",
             "league": "NHL",
             "status": "FUT",
@@ -7320,9 +7264,24 @@ window.NYR_PLAYER_STATS = {
         {
           "season": "2026-27",
           "type": "Regular",
+          "team": "Montréal Canadiens",
+          "league": "NHL",
+          "gp": 3,
+          "source": {
+            "label": "NHL API",
+            "url": "https://api-web.nhle.com/v1/player/8482132/landing"
+          },
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "pim": 0
+        },
+        {
+          "season": "2026-27",
+          "type": "Regular",
           "team": "Laval Rocket",
           "league": "AHL",
-          "gp": 17,
+          "gp": 18,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8482132/landing"
@@ -7330,7 +7289,7 @@ window.NYR_PLAYER_STATS = {
           "goals": 7,
           "assists": 4,
           "points": 11,
-          "pim": 12
+          "pim": 14
         }
       ],
       "nhlApiPlayerId": 8482132,
@@ -7348,14 +7307,29 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
+          {
+            "season": "2026-27",
+            "type": "Regular",
+            "team": "Montréal Canadiens",
+            "league": "NHL",
+            "gp": 3,
+            "source": {
+              "label": "NHL API",
+              "url": "https://api-web.nhle.com/v1/player/8482132/landing"
+            },
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "pim": 0
+          },
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Laval Rocket",
             "league": "AHL",
-            "gp": 17,
+            "gp": 18,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8482132/landing"
@@ -7363,7 +7337,7 @@ window.NYR_PLAYER_STATS = {
             "goals": 7,
             "assists": 4,
             "points": 11,
-            "pim": 12
+            "pim": 14
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
@@ -7371,7 +7345,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Montreal Canadiens organization",
         "sourceLinks": [],
@@ -7401,7 +7375,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Montreal Canadiens organization",
         "sourceLinks": [],
@@ -7988,7 +7962,7 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Hartford Wolf Pack",
           "league": "AHL",
-          "gp": 14,
+          "gp": 16,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8483750/landing"
@@ -8014,14 +7988,14 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Hartford Wolf Pack",
             "league": "AHL",
-            "gp": 14,
+            "gp": 16,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8483750/landing"
@@ -8037,7 +8011,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -8051,6 +8025,52 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "games": [
+          {
+            "gameId": "1029392",
+            "date": "2026-11-27",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029392"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 2,
+            "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029385",
+            "date": "2026-11-25",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029385"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 0,
+            "pim": 0,
+            "toi": "0:00"
+          },
           {
             "gameId": "1029309",
             "date": "2026-11-14",
@@ -8119,52 +8139,6 @@ window.NYR_PLAYER_STATS = {
             "shots": 0,
             "pim": 0,
             "toi": "0:00"
-          },
-          {
-            "gameId": "1029259",
-            "date": "2026-11-06",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Rochester",
-            "opponentName": "Rochester",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029259"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 3,
-            "pim": 0,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029245",
-            "date": "2026-11-04",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Hershey",
-            "opponentName": "Hershey",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029245"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 0,
-            "pim": 0,
-            "toi": "0:00"
           }
         ],
         "note": "Recent AHL rows come from official AHL game-summary feeds for Hartford games."
@@ -8192,7 +8166,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -8203,43 +8177,27 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029332",
-            "date": "2026-11-17",
+            "gameId": "1029447",
+            "date": "2026-12-05",
             "team": "HFD",
-            "opponent": "Charlotte",
-            "opponentName": "Charlotte",
-            "homeAway": "vs",
+            "opponent": "Providence",
+            "opponentName": "Providence",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "11:00 am EST",
+            "status": "7:05 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
             }
           },
           {
-            "gameId": "1029355",
-            "date": "2026-11-21",
+            "gameId": "1029456",
+            "date": "2026-12-06",
             "team": "HFD",
-            "opponent": "Milwaukee",
-            "opponentName": "Milwaukee",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "AHL",
-            "status": "6:00 pm EST",
-            "source": {
-              "label": "AHL schedule",
-              "url": "https://theahl.com/stats/schedule/307/94"
-            }
-          },
-          {
-            "gameId": "1029367",
-            "date": "2026-11-22",
-            "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
+            "opponent": "Providence",
+            "opponentName": "Providence",
             "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
@@ -8251,12 +8209,28 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029385",
-            "date": "2026-11-25",
+            "gameId": "1029466",
+            "date": "2026-12-09",
             "team": "HFD",
-            "opponent": "Utica",
-            "opponentName": "Utica",
-            "homeAway": "@",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "type": "Regular",
+            "season": "2026-27",
+            "league": "AHL",
+            "status": "6:30 pm EST",
+            "source": {
+              "label": "AHL schedule",
+              "url": "https://theahl.com/stats/schedule/307/94"
+            }
+          },
+          {
+            "gameId": "1029477",
+            "date": "2026-12-11",
+            "team": "HFD",
+            "opponent": "Rochester",
+            "opponentName": "Rochester",
+            "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
@@ -8267,16 +8241,16 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029392",
-            "date": "2026-11-27",
+            "gameId": "1029497",
+            "date": "2026-12-12",
             "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
-            "homeAway": "vs",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "5:00 pm EST",
+            "status": "6:00 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
@@ -8387,14 +8361,14 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Hartford Wolf Pack",
           "league": "AHL",
-          "gp": 17,
+          "gp": 20,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8482928/landing"
           },
-          "goals": 1,
-          "assists": 1,
-          "points": 2,
+          "goals": 3,
+          "assists": 2,
+          "points": 5,
           "pim": 8
         }
       ],
@@ -8413,21 +8387,21 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Hartford Wolf Pack",
             "league": "AHL",
-            "gp": 17,
+            "gp": 20,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8482928/landing"
             },
-            "goals": 1,
-            "assists": 1,
-            "points": 2,
+            "goals": 3,
+            "assists": 2,
+            "points": 5,
             "pim": 8
           }
         ],
@@ -8436,7 +8410,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -8450,6 +8424,75 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "games": [
+          {
+            "gameId": "1029367",
+            "date": "2026-11-22",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029367"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 2,
+            "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029355",
+            "date": "2026-11-21",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Milwaukee",
+            "opponentName": "Milwaukee",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029355"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 5,
+            "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029332",
+            "date": "2026-11-17",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Charlotte",
+            "opponentName": "Charlotte",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029332"
+            },
+            "role": "skater",
+            "goals": 2,
+            "assists": 1,
+            "points": 3,
+            "shots": 4,
+            "pim": 0,
+            "toi": "0:00"
+          },
           {
             "gameId": "1029309",
             "date": "2026-11-14",
@@ -8495,75 +8538,6 @@ window.NYR_PLAYER_STATS = {
             "shots": 5,
             "pim": 0,
             "toi": "0:00"
-          },
-          {
-            "gameId": "1029277",
-            "date": "2026-11-07",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Syracuse",
-            "opponentName": "Syracuse",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029277"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 4,
-            "pim": 0,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029245",
-            "date": "2026-11-04",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Hershey",
-            "opponentName": "Hershey",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029245"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 0,
-            "pim": 0,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029240",
-            "date": "2026-11-01",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029240"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 0,
-            "pim": 2,
-            "toi": "0:00"
           }
         ],
         "note": "Recent AHL rows come from official AHL game-summary feeds for Hartford games."
@@ -8591,7 +8565,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -8602,43 +8576,27 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029332",
-            "date": "2026-11-17",
+            "gameId": "1029447",
+            "date": "2026-12-05",
             "team": "HFD",
-            "opponent": "Charlotte",
-            "opponentName": "Charlotte",
-            "homeAway": "vs",
+            "opponent": "Providence",
+            "opponentName": "Providence",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "11:00 am EST",
+            "status": "7:05 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
             }
           },
           {
-            "gameId": "1029355",
-            "date": "2026-11-21",
+            "gameId": "1029456",
+            "date": "2026-12-06",
             "team": "HFD",
-            "opponent": "Milwaukee",
-            "opponentName": "Milwaukee",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "AHL",
-            "status": "6:00 pm EST",
-            "source": {
-              "label": "AHL schedule",
-              "url": "https://theahl.com/stats/schedule/307/94"
-            }
-          },
-          {
-            "gameId": "1029367",
-            "date": "2026-11-22",
-            "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
+            "opponent": "Providence",
+            "opponentName": "Providence",
             "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
@@ -8650,12 +8608,28 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029385",
-            "date": "2026-11-25",
+            "gameId": "1029466",
+            "date": "2026-12-09",
             "team": "HFD",
-            "opponent": "Utica",
-            "opponentName": "Utica",
-            "homeAway": "@",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "type": "Regular",
+            "season": "2026-27",
+            "league": "AHL",
+            "status": "6:30 pm EST",
+            "source": {
+              "label": "AHL schedule",
+              "url": "https://theahl.com/stats/schedule/307/94"
+            }
+          },
+          {
+            "gameId": "1029477",
+            "date": "2026-12-11",
+            "team": "HFD",
+            "opponent": "Rochester",
+            "opponentName": "Rochester",
+            "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
@@ -8666,16 +8640,16 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029392",
-            "date": "2026-11-27",
+            "gameId": "1029497",
+            "date": "2026-12-12",
             "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
-            "homeAway": "vs",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "5:00 pm EST",
+            "status": "6:00 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
@@ -8797,7 +8771,7 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Hartford Wolf Pack",
           "league": "AHL",
-          "gp": 10,
+          "gp": 12,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8483486/landing"
@@ -8823,14 +8797,14 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Hartford Wolf Pack",
             "league": "AHL",
-            "gp": 10,
+            "gp": 12,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8483486/landing"
@@ -8846,7 +8820,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -8860,6 +8834,52 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "games": [
+          {
+            "gameId": "1029392",
+            "date": "2026-11-27",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029392"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 2,
+            "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029385",
+            "date": "2026-11-25",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029385"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 1,
+            "pim": 0,
+            "toi": "0:00"
+          },
           {
             "gameId": "1029309",
             "date": "2026-11-14",
@@ -8928,52 +8948,6 @@ window.NYR_PLAYER_STATS = {
             "shots": 0,
             "pim": 0,
             "toi": "0:00"
-          },
-          {
-            "gameId": "1029259",
-            "date": "2026-11-06",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Rochester",
-            "opponentName": "Rochester",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029259"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 0,
-            "pim": 0,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029179",
-            "date": "2026-10-23",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Providence",
-            "opponentName": "Providence",
-            "homeAway": "vs",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029179"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 0,
-            "pim": 0,
-            "toi": "0:00"
           }
         ],
         "note": "Recent AHL rows come from official AHL game-summary feeds for Hartford games."
@@ -9001,7 +8975,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -9012,43 +8986,27 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029332",
-            "date": "2026-11-17",
+            "gameId": "1029447",
+            "date": "2026-12-05",
             "team": "HFD",
-            "opponent": "Charlotte",
-            "opponentName": "Charlotte",
-            "homeAway": "vs",
+            "opponent": "Providence",
+            "opponentName": "Providence",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "11:00 am EST",
+            "status": "7:05 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
             }
           },
           {
-            "gameId": "1029355",
-            "date": "2026-11-21",
+            "gameId": "1029456",
+            "date": "2026-12-06",
             "team": "HFD",
-            "opponent": "Milwaukee",
-            "opponentName": "Milwaukee",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "AHL",
-            "status": "6:00 pm EST",
-            "source": {
-              "label": "AHL schedule",
-              "url": "https://theahl.com/stats/schedule/307/94"
-            }
-          },
-          {
-            "gameId": "1029367",
-            "date": "2026-11-22",
-            "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
+            "opponent": "Providence",
+            "opponentName": "Providence",
             "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
@@ -9060,12 +9018,28 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029385",
-            "date": "2026-11-25",
+            "gameId": "1029466",
+            "date": "2026-12-09",
             "team": "HFD",
-            "opponent": "Utica",
-            "opponentName": "Utica",
-            "homeAway": "@",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "type": "Regular",
+            "season": "2026-27",
+            "league": "AHL",
+            "status": "6:30 pm EST",
+            "source": {
+              "label": "AHL schedule",
+              "url": "https://theahl.com/stats/schedule/307/94"
+            }
+          },
+          {
+            "gameId": "1029477",
+            "date": "2026-12-11",
+            "team": "HFD",
+            "opponent": "Rochester",
+            "opponentName": "Rochester",
+            "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
@@ -9076,16 +9050,16 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029392",
-            "date": "2026-11-27",
+            "gameId": "1029497",
+            "date": "2026-12-12",
             "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
-            "homeAway": "vs",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "5:00 pm EST",
+            "status": "6:00 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
@@ -9136,15 +9110,15 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "New York Rangers",
           "league": "NHL",
-          "gp": 7,
+          "gp": 12,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8482666/landing"
           },
-          "goals": 0,
+          "goals": 1,
           "assists": 1,
-          "points": 1,
-          "pim": 2
+          "points": 2,
+          "pim": 4
         }
       ],
       "nhlApiPlayerId": 8482666,
@@ -9162,22 +9136,22 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "New York Rangers",
             "league": "NHL",
-            "gp": 7,
+            "gp": 12,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8482666/landing"
             },
-            "goals": 0,
+            "goals": 1,
             "assists": 1,
-            "points": 1,
-            "pim": 2
+            "points": 2,
+            "pim": 4
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
@@ -9185,7 +9159,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "sourceLinks": [
           {
             "label": "NHL API game log",
@@ -9198,48 +9172,31 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": 2026020310,
-            "date": "2026-11-13",
-            "type": "Regular",
-            "team": "NYR",
-            "opponent": "VAN",
-            "opponentName": "Canucks",
-            "homeAway": "@",
-            "toi": "15:40",
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 1,
-            "pim": 0,
-            "highlightLinks": []
-          },
-          {
-            "gameId": 2026020294,
-            "date": "2026-11-11",
+            "gameId": 2026020419,
+            "date": "2026-11-28",
             "type": "Regular",
             "team": "NYR",
             "opponent": "CGY",
             "opponentName": "Flames",
-            "homeAway": "@",
-            "toi": "13:34",
+            "homeAway": "vs",
+            "toi": "10:45",
             "role": "skater",
             "goals": 0,
             "assists": 0,
             "points": 0,
-            "shots": 2,
+            "shots": 5,
             "pim": 0,
             "highlightLinks": []
           },
           {
-            "gameId": 2026020283,
-            "date": "2026-11-09",
+            "gameId": 2026020411,
+            "date": "2026-11-27",
             "type": "Regular",
             "team": "NYR",
-            "opponent": "EDM",
-            "opponentName": "Oilers",
+            "opponent": "CHI",
+            "opponentName": "Blackhawks",
             "homeAway": "@",
-            "toi": "10:03",
+            "toi": "14:57",
             "role": "skater",
             "goals": 0,
             "assists": 0,
@@ -9249,38 +9206,69 @@ window.NYR_PLAYER_STATS = {
             "highlightLinks": []
           },
           {
-            "gameId": 2026020267,
-            "date": "2026-11-07",
+            "gameId": 2026020387,
+            "date": "2026-11-25",
             "type": "Regular",
             "team": "NYR",
-            "opponent": "SEA",
-            "opponentName": "Kraken",
+            "opponent": "BUF",
+            "opponentName": "Sabres",
             "homeAway": "@",
-            "toi": "12:55",
+            "toi": "13:31",
             "role": "skater",
             "goals": 0,
             "assists": 0,
             "points": 0,
+            "shots": 1,
+            "pim": 0,
+            "highlightLinks": []
+          },
+          {
+            "gameId": 2026020373,
+            "date": "2026-11-22",
+            "type": "Regular",
+            "team": "NYR",
+            "opponent": "CAR",
+            "opponentName": "Hurricanes",
+            "homeAway": "vs",
+            "toi": "17:33",
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 0,
+            "pim": 2,
+            "highlightLinks": []
+          },
+          {
+            "gameId": 2026020331,
+            "date": "2026-11-16",
+            "type": "Regular",
+            "team": "NYR",
+            "opponent": "MTL",
+            "opponentName": "Canadiens",
+            "homeAway": "vs",
+            "toi": "13:30",
+            "role": "skater",
+            "goals": 1,
+            "assists": 0,
+            "points": 1,
             "shots": 3,
             "pim": 0,
-            "highlightLinks": []
-          },
-          {
-            "gameId": 2026020256,
-            "date": "2026-11-05",
-            "type": "Regular",
-            "team": "NYR",
-            "opponent": "PHI",
-            "opponentName": "Flyers",
-            "homeAway": "vs",
-            "toi": "13:21",
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 1,
-            "pim": 0,
-            "highlightLinks": []
+            "highlightLinks": [
+              {
+                "type": "goal",
+                "label": "Goal P3 06:44",
+                "url": "https://nhl.com/video/mtl-nyr-morrow-scores-goal-against-jacob-fowler-6408476057112",
+                "gameId": 2026020331,
+                "eventId": 973,
+                "period": 3,
+                "timeInPeriod": "06:44",
+                "source": {
+                  "label": "NHL Gamecenter",
+                  "url": "https://api-web.nhle.com/v1/gamecenter/2026020331/landing"
+                }
+              }
+            ]
           }
         ],
         "note": "NHL game-log rows are imported for the latest available season. Player-specific NHL scoring-play clips are attached when available.",
@@ -9310,7 +9298,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NHL",
         "team": "NYR",
         "sourceLinks": [
@@ -9321,25 +9309,9 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": 2026020331,
-            "date": "2026-11-16",
-            "time": "2026-11-17T00:30:00Z",
-            "team": "NYR",
-            "opponent": "MTL",
-            "opponentName": "Montréal",
-            "homeAway": "vs",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020373,
-            "date": "2026-11-22",
-            "time": "2026-11-22T17:30:00Z",
+            "gameId": 2026020431,
+            "date": "2026-11-30",
+            "time": "2026-12-01T00:00:00Z",
             "team": "NYR",
             "opponent": "CAR",
             "opponentName": "Carolina",
@@ -9353,45 +9325,61 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": 2026020387,
-            "date": "2026-11-25",
-            "time": "2026-11-26T00:00:00Z",
+            "gameId": 2026020451,
+            "date": "2026-12-03",
+            "time": "2026-12-04T00:00:00Z",
             "team": "NYR",
-            "opponent": "BUF",
-            "opponentName": "Buffalo",
-            "homeAway": "@",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020411,
-            "date": "2026-11-27",
-            "time": "2026-11-27T22:30:00Z",
-            "team": "NYR",
-            "opponent": "CHI",
-            "opponentName": "Chicago",
-            "homeAway": "@",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020419,
-            "date": "2026-11-28",
-            "time": "2026-11-29T00:00:00Z",
-            "team": "NYR",
-            "opponent": "CGY",
-            "opponentName": "Calgary",
+            "opponent": "SJS",
+            "opponentName": "San Jose",
             "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020470,
+            "date": "2026-12-05",
+            "time": "2026-12-06T00:00:00Z",
+            "team": "NYR",
+            "opponent": "COL",
+            "opponentName": "Colorado",
+            "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020484,
+            "date": "2026-12-07",
+            "time": "2026-12-08T00:00:00Z",
+            "team": "NYR",
+            "opponent": "NJD",
+            "opponentName": "New Jersey",
+            "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020490,
+            "date": "2026-12-08",
+            "time": "2026-12-09T00:00:00Z",
+            "team": "NYR",
+            "opponent": "CAR",
+            "opponentName": "Carolina",
+            "homeAway": "@",
             "type": "Regular",
             "league": "NHL",
             "status": "FUT",
@@ -9770,7 +9758,7 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Hartford Wolf Pack",
           "league": "AHL",
-          "gp": 13,
+          "gp": 18,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8484461/landing"
@@ -9778,7 +9766,7 @@ window.NYR_PLAYER_STATS = {
           "goals": 0,
           "assists": 1,
           "points": 1,
-          "pim": 8
+          "pim": 17
         }
       ],
       "nhlApiPlayerId": 8484461,
@@ -9796,14 +9784,14 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Hartford Wolf Pack",
             "league": "AHL",
-            "gp": 13,
+            "gp": 18,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8484461/landing"
@@ -9811,7 +9799,7 @@ window.NYR_PLAYER_STATS = {
             "goals": 0,
             "assists": 1,
             "points": 1,
-            "pim": 8
+            "pim": 17
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
@@ -9819,7 +9807,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -9834,42 +9822,65 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029245",
-            "date": "2026-11-04",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Hershey",
-            "opponentName": "Hershey",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029245"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 1,
-            "pim": 0,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029240",
-            "date": "2026-11-01",
+            "gameId": "1029392",
+            "date": "2026-11-27",
             "type": "Regular",
             "season": "2026-27",
             "team": "HFD",
             "opponent": "Springfield",
             "opponentName": "Springfield",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029392"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 2,
+            "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029385",
+            "date": "2026-11-25",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Utica",
+            "opponentName": "Utica",
             "homeAway": "@",
             "league": "AHL",
             "highlightLinks": [],
             "source": {
               "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029240"
+              "url": "https://theahl.com/stats/game-summary/1029385"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 1,
+            "pim": 2,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029367",
+            "date": "2026-11-22",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029367"
             },
             "role": "skater",
             "goals": 0,
@@ -9880,72 +9891,49 @@ window.NYR_PLAYER_STATS = {
             "toi": "0:00"
           },
           {
-            "gameId": "1029216",
-            "date": "2026-10-30",
+            "gameId": "1029355",
+            "date": "2026-11-21",
             "type": "Regular",
             "season": "2026-27",
             "team": "HFD",
-            "opponent": "Belleville",
-            "opponentName": "Belleville",
-            "homeAway": "@",
+            "opponent": "Milwaukee",
+            "opponentName": "Milwaukee",
+            "homeAway": "vs",
             "league": "AHL",
             "highlightLinks": [],
             "source": {
               "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029216"
+              "url": "https://theahl.com/stats/game-summary/1029355"
             },
             "role": "skater",
             "goals": 0,
             "assists": 0,
             "points": 0,
-            "shots": 3,
+            "shots": 2,
             "pim": 0,
             "toi": "0:00"
           },
           {
-            "gameId": "1029214",
-            "date": "2026-10-29",
+            "gameId": "1029332",
+            "date": "2026-11-17",
             "type": "Regular",
             "season": "2026-27",
             "team": "HFD",
-            "opponent": "Hamilton",
-            "opponentName": "Hamilton",
-            "homeAway": "@",
+            "opponent": "Charlotte",
+            "opponentName": "Charlotte",
+            "homeAway": "vs",
             "league": "AHL",
             "highlightLinks": [],
             "source": {
               "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029214"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 1,
-            "pim": 0,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029201",
-            "date": "2026-10-24",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Wilkes-Barre/Scranton",
-            "opponentName": "Wilkes-Barre/Scranton",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029201"
+              "url": "https://theahl.com/stats/game-summary/1029332"
             },
             "role": "skater",
             "goals": 0,
             "assists": 0,
             "points": 0,
             "shots": 0,
-            "pim": 0,
+            "pim": 7,
             "toi": "0:00"
           }
         ],
@@ -9974,7 +9962,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -9985,43 +9973,27 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029332",
-            "date": "2026-11-17",
+            "gameId": "1029447",
+            "date": "2026-12-05",
             "team": "HFD",
-            "opponent": "Charlotte",
-            "opponentName": "Charlotte",
-            "homeAway": "vs",
+            "opponent": "Providence",
+            "opponentName": "Providence",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "11:00 am EST",
+            "status": "7:05 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
             }
           },
           {
-            "gameId": "1029355",
-            "date": "2026-11-21",
+            "gameId": "1029456",
+            "date": "2026-12-06",
             "team": "HFD",
-            "opponent": "Milwaukee",
-            "opponentName": "Milwaukee",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "AHL",
-            "status": "6:00 pm EST",
-            "source": {
-              "label": "AHL schedule",
-              "url": "https://theahl.com/stats/schedule/307/94"
-            }
-          },
-          {
-            "gameId": "1029367",
-            "date": "2026-11-22",
-            "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
+            "opponent": "Providence",
+            "opponentName": "Providence",
             "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
@@ -10033,12 +10005,28 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029385",
-            "date": "2026-11-25",
+            "gameId": "1029466",
+            "date": "2026-12-09",
             "team": "HFD",
-            "opponent": "Utica",
-            "opponentName": "Utica",
-            "homeAway": "@",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "type": "Regular",
+            "season": "2026-27",
+            "league": "AHL",
+            "status": "6:30 pm EST",
+            "source": {
+              "label": "AHL schedule",
+              "url": "https://theahl.com/stats/schedule/307/94"
+            }
+          },
+          {
+            "gameId": "1029477",
+            "date": "2026-12-11",
+            "team": "HFD",
+            "opponent": "Rochester",
+            "opponentName": "Rochester",
+            "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
@@ -10049,16 +10037,16 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029392",
-            "date": "2026-11-27",
+            "gameId": "1029497",
+            "date": "2026-12-12",
             "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
-            "homeAway": "vs",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "5:00 pm EST",
+            "status": "6:00 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
@@ -10094,7 +10082,7 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Hartford Wolf Pack",
           "league": "AHL",
-          "gp": 12,
+          "gp": 17,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8484236/landing"
@@ -10102,7 +10090,7 @@ window.NYR_PLAYER_STATS = {
           "goals": 3,
           "assists": 2,
           "points": 5,
-          "pim": 6
+          "pim": 8
         }
       ],
       "nhlApiPlayerId": 8484236,
@@ -10131,14 +10119,14 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Hartford Wolf Pack",
             "league": "AHL",
-            "gp": 12,
+            "gp": 17,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8484236/landing"
@@ -10146,7 +10134,7 @@ window.NYR_PLAYER_STATS = {
             "goals": 3,
             "assists": 2,
             "points": 5,
-            "pim": 6
+            "pim": 8
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
@@ -10154,7 +10142,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -10169,8 +10157,8 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029309",
-            "date": "2026-11-14",
+            "gameId": "1029392",
+            "date": "2026-11-27",
             "type": "Regular",
             "season": "2026-27",
             "team": "HFD",
@@ -10181,7 +10169,99 @@ window.NYR_PLAYER_STATS = {
             "highlightLinks": [],
             "source": {
               "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029309"
+              "url": "https://theahl.com/stats/game-summary/1029392"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 0,
+            "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029385",
+            "date": "2026-11-25",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029385"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 2,
+            "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029367",
+            "date": "2026-11-22",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029367"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 0,
+            "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029355",
+            "date": "2026-11-21",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Milwaukee",
+            "opponentName": "Milwaukee",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029355"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 5,
+            "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029332",
+            "date": "2026-11-17",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Charlotte",
+            "opponentName": "Charlotte",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029332"
             },
             "role": "skater",
             "goals": 0,
@@ -10189,98 +10269,6 @@ window.NYR_PLAYER_STATS = {
             "points": 0,
             "shots": 0,
             "pim": 2,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029286",
-            "date": "2026-11-10",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029286"
-            },
-            "role": "skater",
-            "goals": 1,
-            "assists": 0,
-            "points": 1,
-            "shots": 1,
-            "pim": 2,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029277",
-            "date": "2026-11-07",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Syracuse",
-            "opponentName": "Syracuse",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029277"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 1,
-            "points": 1,
-            "shots": 1,
-            "pim": 0,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029259",
-            "date": "2026-11-06",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Rochester",
-            "opponentName": "Rochester",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029259"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 1,
-            "pim": 0,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029245",
-            "date": "2026-11-04",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Hershey",
-            "opponentName": "Hershey",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029245"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 1,
-            "pim": 0,
             "toi": "0:00"
           }
         ],
@@ -10309,7 +10297,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -10320,43 +10308,27 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029332",
-            "date": "2026-11-17",
+            "gameId": "1029447",
+            "date": "2026-12-05",
             "team": "HFD",
-            "opponent": "Charlotte",
-            "opponentName": "Charlotte",
-            "homeAway": "vs",
+            "opponent": "Providence",
+            "opponentName": "Providence",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "11:00 am EST",
+            "status": "7:05 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
             }
           },
           {
-            "gameId": "1029355",
-            "date": "2026-11-21",
+            "gameId": "1029456",
+            "date": "2026-12-06",
             "team": "HFD",
-            "opponent": "Milwaukee",
-            "opponentName": "Milwaukee",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "AHL",
-            "status": "6:00 pm EST",
-            "source": {
-              "label": "AHL schedule",
-              "url": "https://theahl.com/stats/schedule/307/94"
-            }
-          },
-          {
-            "gameId": "1029367",
-            "date": "2026-11-22",
-            "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
+            "opponent": "Providence",
+            "opponentName": "Providence",
             "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
@@ -10368,12 +10340,28 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029385",
-            "date": "2026-11-25",
+            "gameId": "1029466",
+            "date": "2026-12-09",
             "team": "HFD",
-            "opponent": "Utica",
-            "opponentName": "Utica",
-            "homeAway": "@",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "type": "Regular",
+            "season": "2026-27",
+            "league": "AHL",
+            "status": "6:30 pm EST",
+            "source": {
+              "label": "AHL schedule",
+              "url": "https://theahl.com/stats/schedule/307/94"
+            }
+          },
+          {
+            "gameId": "1029477",
+            "date": "2026-12-11",
+            "team": "HFD",
+            "opponent": "Rochester",
+            "opponentName": "Rochester",
+            "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
@@ -10384,16 +10372,16 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029392",
-            "date": "2026-11-27",
+            "gameId": "1029497",
+            "date": "2026-12-12",
             "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
-            "homeAway": "vs",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "5:00 pm EST",
+            "status": "6:00 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
@@ -10494,16 +10482,16 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Hartford Wolf Pack",
           "league": "AHL",
-          "gp": 9,
+          "gp": 12,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8485489/landing"
           },
-          "w": 5,
-          "l": 4,
+          "w": 6,
+          "l": 6,
           "ot": 0,
-          "gaa": "2.10",
-          "savePct": ".931"
+          "gaa": "2.17",
+          "savePct": ".926"
         }
       ],
       "nhlApiPlayerId": 8485489,
@@ -10521,23 +10509,23 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Hartford Wolf Pack",
             "league": "AHL",
-            "gp": 9,
+            "gp": 12,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8485489/landing"
             },
-            "w": 5,
-            "l": 4,
+            "w": 6,
+            "l": 6,
             "ot": 0,
-            "gaa": "2.10",
-            "savePct": ".931"
+            "gaa": "2.17",
+            "savePct": ".926"
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
@@ -10545,7 +10533,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -10560,8 +10548,8 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029309",
-            "date": "2026-11-14",
+            "gameId": "1029392",
+            "date": "2026-11-27",
             "type": "Regular",
             "season": "2026-27",
             "team": "HFD",
@@ -10572,31 +10560,79 @@ window.NYR_PLAYER_STATS = {
             "highlightLinks": [],
             "source": {
               "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029309"
+              "url": "https://theahl.com/stats/game-summary/1029392"
             },
             "role": "goalie",
             "gamesStarted": 1,
             "decision": null,
-            "shotsAgainst": 33,
-            "saves": 31,
-            "goalsAgainst": 2,
-            "savePct": ".939",
-            "toi": "65:00"
+            "shotsAgainst": 24,
+            "saves": 20,
+            "goalsAgainst": 4,
+            "savePct": ".833",
+            "toi": "56:53"
           },
           {
-            "gameId": "1029286",
-            "date": "2026-11-10",
+            "gameId": "1029385",
+            "date": "2026-11-25",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029385"
+            },
+            "role": "goalie",
+            "gamesStarted": 0,
+            "decision": null,
+            "shotsAgainst": 0,
+            "saves": 0,
+            "goalsAgainst": 0,
+            "savePct": null,
+            "toi": null
+          },
+          {
+            "gameId": "1029367",
+            "date": "2026-11-22",
             "type": "Regular",
             "season": "2026-27",
             "team": "HFD",
             "opponent": "Springfield",
             "opponentName": "Springfield",
-            "homeAway": "@",
+            "homeAway": "vs",
             "league": "AHL",
             "highlightLinks": [],
             "source": {
               "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029286"
+              "url": "https://theahl.com/stats/game-summary/1029367"
+            },
+            "role": "goalie",
+            "gamesStarted": 1,
+            "decision": null,
+            "shotsAgainst": 29,
+            "saves": 27,
+            "goalsAgainst": 2,
+            "savePct": ".931",
+            "toi": "59:05"
+          },
+          {
+            "gameId": "1029355",
+            "date": "2026-11-21",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Milwaukee",
+            "opponentName": "Milwaukee",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029355"
             },
             "role": "goalie",
             "gamesStarted": 0,
@@ -10608,76 +10644,28 @@ window.NYR_PLAYER_STATS = {
             "toi": null
           },
           {
-            "gameId": "1029277",
-            "date": "2026-11-07",
+            "gameId": "1029332",
+            "date": "2026-11-17",
             "type": "Regular",
             "season": "2026-27",
             "team": "HFD",
-            "opponent": "Syracuse",
-            "opponentName": "Syracuse",
-            "homeAway": "@",
+            "opponent": "Charlotte",
+            "opponentName": "Charlotte",
+            "homeAway": "vs",
             "league": "AHL",
             "highlightLinks": [],
             "source": {
               "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029277"
+              "url": "https://theahl.com/stats/game-summary/1029332"
             },
             "role": "goalie",
             "gamesStarted": 1,
             "decision": null,
             "shotsAgainst": 26,
-            "saves": 24,
-            "goalsAgainst": 2,
-            "savePct": ".923",
-            "toi": "62:59"
-          },
-          {
-            "gameId": "1029259",
-            "date": "2026-11-06",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Rochester",
-            "opponentName": "Rochester",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029259"
-            },
-            "role": "goalie",
-            "gamesStarted": 0,
-            "decision": null,
-            "shotsAgainst": 0,
-            "saves": 0,
-            "goalsAgainst": 0,
-            "savePct": null,
-            "toi": null
-          },
-          {
-            "gameId": "1029245",
-            "date": "2026-11-04",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Hershey",
-            "opponentName": "Hershey",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029245"
-            },
-            "role": "goalie",
-            "gamesStarted": 0,
-            "decision": null,
-            "shotsAgainst": 0,
-            "saves": 0,
-            "goalsAgainst": 0,
-            "savePct": null,
-            "toi": null
+            "saves": 25,
+            "goalsAgainst": 1,
+            "savePct": ".962",
+            "toi": "59:56"
           }
         ],
         "note": "Recent AHL rows come from official AHL game-summary feeds for Hartford games."
@@ -10705,7 +10693,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -10716,43 +10704,27 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029332",
-            "date": "2026-11-17",
+            "gameId": "1029447",
+            "date": "2026-12-05",
             "team": "HFD",
-            "opponent": "Charlotte",
-            "opponentName": "Charlotte",
-            "homeAway": "vs",
+            "opponent": "Providence",
+            "opponentName": "Providence",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "11:00 am EST",
+            "status": "7:05 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
             }
           },
           {
-            "gameId": "1029355",
-            "date": "2026-11-21",
+            "gameId": "1029456",
+            "date": "2026-12-06",
             "team": "HFD",
-            "opponent": "Milwaukee",
-            "opponentName": "Milwaukee",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "AHL",
-            "status": "6:00 pm EST",
-            "source": {
-              "label": "AHL schedule",
-              "url": "https://theahl.com/stats/schedule/307/94"
-            }
-          },
-          {
-            "gameId": "1029367",
-            "date": "2026-11-22",
-            "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
+            "opponent": "Providence",
+            "opponentName": "Providence",
             "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
@@ -10764,12 +10736,28 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029385",
-            "date": "2026-11-25",
+            "gameId": "1029466",
+            "date": "2026-12-09",
             "team": "HFD",
-            "opponent": "Utica",
-            "opponentName": "Utica",
-            "homeAway": "@",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "type": "Regular",
+            "season": "2026-27",
+            "league": "AHL",
+            "status": "6:30 pm EST",
+            "source": {
+              "label": "AHL schedule",
+              "url": "https://theahl.com/stats/schedule/307/94"
+            }
+          },
+          {
+            "gameId": "1029477",
+            "date": "2026-12-11",
+            "team": "HFD",
+            "opponent": "Rochester",
+            "opponentName": "Rochester",
+            "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
@@ -10780,16 +10768,16 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029392",
-            "date": "2026-11-27",
+            "gameId": "1029497",
+            "date": "2026-12-12",
             "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
-            "homeAway": "vs",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "5:00 pm EST",
+            "status": "6:00 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
@@ -10975,7 +10963,7 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Maine Mariners",
           "league": "ECHL",
-          "gp": 9,
+          "gp": 10,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8482868/landing"
@@ -10983,6 +10971,21 @@ window.NYR_PLAYER_STATS = {
           "goals": 1,
           "assists": 2,
           "points": 3,
+          "pim": 0
+        },
+        {
+          "season": "2026-27",
+          "type": "Regular",
+          "team": "Providence Bruins",
+          "league": "AHL",
+          "gp": 1,
+          "source": {
+            "label": "NHL API",
+            "url": "https://api-web.nhle.com/v1/player/8482868/landing"
+          },
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
           "pim": 0
         }
       ],
@@ -11001,14 +11004,14 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Maine Mariners",
             "league": "ECHL",
-            "gp": 9,
+            "gp": 10,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8482868/landing"
@@ -11017,6 +11020,21 @@ window.NYR_PLAYER_STATS = {
             "assists": 2,
             "points": 3,
             "pim": 0
+          },
+          {
+            "season": "2026-27",
+            "type": "Regular",
+            "team": "Providence Bruins",
+            "league": "AHL",
+            "gp": 1,
+            "source": {
+              "label": "NHL API",
+              "url": "https://api-web.nhle.com/v1/player/8482868/landing"
+            },
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "pim": 0
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
@@ -11024,7 +11042,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "ECHL",
         "team": "Boston Bruins organization",
         "sourceLinks": [
@@ -11059,7 +11077,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "ECHL",
         "team": "Boston Bruins organization",
         "sourceLinks": [
@@ -11289,14 +11307,14 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "VÃ¤xjÃ¶ Lakers HC",
           "league": "SHL",
-          "gp": 16,
+          "gp": 19,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8481548/landing"
           },
           "goals": 3,
-          "assists": 0,
-          "points": 3,
+          "assists": 1,
+          "points": 4,
           "pim": 2
         }
       ],
@@ -11315,21 +11333,21 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "VÃ¤xjÃ¶ Lakers HC",
             "league": "SHL",
-            "gp": 16,
+            "gp": 19,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8481548/landing"
             },
             "goals": 3,
-            "assists": 0,
-            "points": 3,
+            "assists": 1,
+            "points": 4,
             "pim": 2
           }
         ],
@@ -11338,7 +11356,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "manual_verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "Champions Hockey League",
         "team": "Vaxjo Lakers HC",
         "sourceLinks": [
@@ -11483,7 +11501,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "SHL",
         "team": "Vaxjo Lakers HC",
         "sourceLinks": [
@@ -11812,15 +11830,15 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "MalmÃ¶ Redhawks",
           "league": "SHL",
-          "gp": 16,
+          "gp": 20,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8480986/landing"
           },
           "goals": 3,
-          "assists": 8,
-          "points": 11,
-          "pim": 10
+          "assists": 10,
+          "points": 13,
+          "pim": 14
         }
       ],
       "nhlApiPlayerId": 8480986,
@@ -11838,22 +11856,22 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "MalmÃ¶ Redhawks",
             "league": "SHL",
-            "gp": 16,
+            "gp": 20,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8480986/landing"
             },
             "goals": 3,
-            "assists": 8,
-            "points": 11,
-            "pim": 10
+            "assists": 10,
+            "points": 13,
+            "pim": 14
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
@@ -11861,7 +11879,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "manual_verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "Swedish senior preseason",
         "team": "IF Malmo Redhawks",
         "sourceLinks": [
@@ -12027,7 +12045,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "SHL",
         "team": "Malmo Redhawks",
         "sourceLinks": [
@@ -12257,14 +12275,14 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Hartford Wolf Pack",
           "league": "AHL",
-          "gp": 17,
+          "gp": 21,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8481704/landing"
           },
-          "goals": 3,
-          "assists": 6,
-          "points": 9,
+          "goals": 5,
+          "assists": 8,
+          "points": 13,
           "pim": 4
         }
       ],
@@ -12283,21 +12301,21 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Hartford Wolf Pack",
             "league": "AHL",
-            "gp": 17,
+            "gp": 21,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8481704/landing"
             },
-            "goals": 3,
-            "assists": 6,
-            "points": 9,
+            "goals": 5,
+            "assists": 8,
+            "points": 13,
             "pim": 4
           }
         ],
@@ -12306,7 +12324,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -12320,6 +12338,98 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "games": [
+          {
+            "gameId": "1029385",
+            "date": "2026-11-25",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029385"
+            },
+            "role": "skater",
+            "goals": 1,
+            "assists": 1,
+            "points": 2,
+            "shots": 1,
+            "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029367",
+            "date": "2026-11-22",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029367"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 0,
+            "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029355",
+            "date": "2026-11-21",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Milwaukee",
+            "opponentName": "Milwaukee",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029355"
+            },
+            "role": "skater",
+            "goals": 1,
+            "assists": 1,
+            "points": 2,
+            "shots": 3,
+            "pim": 0,
+            "toi": "0:00"
+          },
+          {
+            "gameId": "1029332",
+            "date": "2026-11-17",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "HFD",
+            "opponent": "Charlotte",
+            "opponentName": "Charlotte",
+            "homeAway": "vs",
+            "league": "AHL",
+            "highlightLinks": [],
+            "source": {
+              "label": "AHL game summary",
+              "url": "https://theahl.com/stats/game-summary/1029332"
+            },
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 0,
+            "pim": 0,
+            "toi": "0:00"
+          },
           {
             "gameId": "1029309",
             "date": "2026-11-14",
@@ -12339,98 +12449,6 @@ window.NYR_PLAYER_STATS = {
             "goals": 0,
             "assists": 1,
             "points": 1,
-            "shots": 1,
-            "pim": 0,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029286",
-            "date": "2026-11-10",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029286"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 1,
-            "points": 1,
-            "shots": 3,
-            "pim": 0,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029277",
-            "date": "2026-11-07",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Syracuse",
-            "opponentName": "Syracuse",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029277"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 0,
-            "pim": 0,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029259",
-            "date": "2026-11-06",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Rochester",
-            "opponentName": "Rochester",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029259"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 0,
-            "pim": 0,
-            "toi": "0:00"
-          },
-          {
-            "gameId": "1029245",
-            "date": "2026-11-04",
-            "type": "Regular",
-            "season": "2026-27",
-            "team": "HFD",
-            "opponent": "Hershey",
-            "opponentName": "Hershey",
-            "homeAway": "@",
-            "league": "AHL",
-            "highlightLinks": [],
-            "source": {
-              "label": "AHL game summary",
-              "url": "https://theahl.com/stats/game-summary/1029245"
-            },
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
             "shots": 1,
             "pim": 0,
             "toi": "0:00"
@@ -12461,7 +12479,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -12472,43 +12490,27 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029332",
-            "date": "2026-11-17",
+            "gameId": "1029447",
+            "date": "2026-12-05",
             "team": "HFD",
-            "opponent": "Charlotte",
-            "opponentName": "Charlotte",
-            "homeAway": "vs",
+            "opponent": "Providence",
+            "opponentName": "Providence",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "11:00 am EST",
+            "status": "7:05 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
             }
           },
           {
-            "gameId": "1029355",
-            "date": "2026-11-21",
+            "gameId": "1029456",
+            "date": "2026-12-06",
             "team": "HFD",
-            "opponent": "Milwaukee",
-            "opponentName": "Milwaukee",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "AHL",
-            "status": "6:00 pm EST",
-            "source": {
-              "label": "AHL schedule",
-              "url": "https://theahl.com/stats/schedule/307/94"
-            }
-          },
-          {
-            "gameId": "1029367",
-            "date": "2026-11-22",
-            "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
+            "opponent": "Providence",
+            "opponentName": "Providence",
             "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
@@ -12520,12 +12522,28 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029385",
-            "date": "2026-11-25",
+            "gameId": "1029466",
+            "date": "2026-12-09",
             "team": "HFD",
-            "opponent": "Utica",
-            "opponentName": "Utica",
-            "homeAway": "@",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "type": "Regular",
+            "season": "2026-27",
+            "league": "AHL",
+            "status": "6:30 pm EST",
+            "source": {
+              "label": "AHL schedule",
+              "url": "https://theahl.com/stats/schedule/307/94"
+            }
+          },
+          {
+            "gameId": "1029477",
+            "date": "2026-12-11",
+            "team": "HFD",
+            "opponent": "Rochester",
+            "opponentName": "Rochester",
+            "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
@@ -12536,16 +12554,16 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029392",
-            "date": "2026-11-27",
+            "gameId": "1029497",
+            "date": "2026-12-12",
             "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
-            "homeAway": "vs",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "5:00 pm EST",
+            "status": "6:00 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
@@ -12607,7 +12625,7 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2025-26",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2025-26",
@@ -12645,7 +12663,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "connected_no_rows",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -12684,7 +12702,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "AHL",
         "team": "Hartford Wolf Pack",
         "sourceLinks": [
@@ -12695,43 +12713,27 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": "1029332",
-            "date": "2026-11-17",
+            "gameId": "1029447",
+            "date": "2026-12-05",
             "team": "HFD",
-            "opponent": "Charlotte",
-            "opponentName": "Charlotte",
-            "homeAway": "vs",
+            "opponent": "Providence",
+            "opponentName": "Providence",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "11:00 am EST",
+            "status": "7:05 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
             }
           },
           {
-            "gameId": "1029355",
-            "date": "2026-11-21",
+            "gameId": "1029456",
+            "date": "2026-12-06",
             "team": "HFD",
-            "opponent": "Milwaukee",
-            "opponentName": "Milwaukee",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "AHL",
-            "status": "6:00 pm EST",
-            "source": {
-              "label": "AHL schedule",
-              "url": "https://theahl.com/stats/schedule/307/94"
-            }
-          },
-          {
-            "gameId": "1029367",
-            "date": "2026-11-22",
-            "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
+            "opponent": "Providence",
+            "opponentName": "Providence",
             "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
@@ -12743,12 +12745,28 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029385",
-            "date": "2026-11-25",
+            "gameId": "1029466",
+            "date": "2026-12-09",
             "team": "HFD",
-            "opponent": "Utica",
-            "opponentName": "Utica",
-            "homeAway": "@",
+            "opponent": "Springfield",
+            "opponentName": "Springfield",
+            "homeAway": "vs",
+            "type": "Regular",
+            "season": "2026-27",
+            "league": "AHL",
+            "status": "6:30 pm EST",
+            "source": {
+              "label": "AHL schedule",
+              "url": "https://theahl.com/stats/schedule/307/94"
+            }
+          },
+          {
+            "gameId": "1029477",
+            "date": "2026-12-11",
+            "team": "HFD",
+            "opponent": "Rochester",
+            "opponentName": "Rochester",
+            "homeAway": "vs",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
@@ -12759,16 +12777,16 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": "1029392",
-            "date": "2026-11-27",
+            "gameId": "1029497",
+            "date": "2026-12-12",
             "team": "HFD",
-            "opponent": "Springfield",
-            "opponentName": "Springfield",
-            "homeAway": "vs",
+            "opponent": "Utica",
+            "opponentName": "Utica",
+            "homeAway": "@",
             "type": "Regular",
             "season": "2026-27",
             "league": "AHL",
-            "status": "5:00 pm EST",
+            "status": "6:00 pm EST",
             "source": {
               "label": "AHL schedule",
               "url": "https://theahl.com/stats/schedule/307/94"
@@ -12860,7 +12878,7 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
@@ -12883,7 +12901,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "connected_no_rows",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "sourceLinks": [
           {
             "label": "NHL API game log",
@@ -12922,7 +12940,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NHL",
         "team": "NYR",
         "sourceLinks": [
@@ -12933,25 +12951,9 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [
           {
-            "gameId": 2026020331,
-            "date": "2026-11-16",
-            "time": "2026-11-17T00:30:00Z",
-            "team": "NYR",
-            "opponent": "MTL",
-            "opponentName": "Montréal",
-            "homeAway": "vs",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020373,
-            "date": "2026-11-22",
-            "time": "2026-11-22T17:30:00Z",
+            "gameId": 2026020431,
+            "date": "2026-11-30",
+            "time": "2026-12-01T00:00:00Z",
             "team": "NYR",
             "opponent": "CAR",
             "opponentName": "Carolina",
@@ -12965,45 +12967,61 @@ window.NYR_PLAYER_STATS = {
             }
           },
           {
-            "gameId": 2026020387,
-            "date": "2026-11-25",
-            "time": "2026-11-26T00:00:00Z",
+            "gameId": 2026020451,
+            "date": "2026-12-03",
+            "time": "2026-12-04T00:00:00Z",
             "team": "NYR",
-            "opponent": "BUF",
-            "opponentName": "Buffalo",
-            "homeAway": "@",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020411,
-            "date": "2026-11-27",
-            "time": "2026-11-27T22:30:00Z",
-            "team": "NYR",
-            "opponent": "CHI",
-            "opponentName": "Chicago",
-            "homeAway": "@",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020419,
-            "date": "2026-11-28",
-            "time": "2026-11-29T00:00:00Z",
-            "team": "NYR",
-            "opponent": "CGY",
-            "opponentName": "Calgary",
+            "opponent": "SJS",
+            "opponentName": "San Jose",
             "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020470,
+            "date": "2026-12-05",
+            "time": "2026-12-06T00:00:00Z",
+            "team": "NYR",
+            "opponent": "COL",
+            "opponentName": "Colorado",
+            "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020484,
+            "date": "2026-12-07",
+            "time": "2026-12-08T00:00:00Z",
+            "team": "NYR",
+            "opponent": "NJD",
+            "opponentName": "New Jersey",
+            "homeAway": "vs",
+            "type": "Regular",
+            "league": "NHL",
+            "status": "FUT",
+            "source": {
+              "label": "NHL API schedule",
+              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            }
+          },
+          {
+            "gameId": 2026020490,
+            "date": "2026-12-08",
+            "time": "2026-12-09T00:00:00Z",
+            "team": "NYR",
+            "opponent": "CAR",
+            "opponentName": "Carolina",
+            "homeAway": "@",
             "type": "Regular",
             "league": "NHL",
             "status": "FUT",
@@ -13104,7 +13122,7 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
@@ -13127,7 +13145,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "Assignment TBD",
         "team": "Rangers organization (signed one-year; assignment TBD)",
         "sourceLinks": [],
@@ -13137,7 +13155,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "Assignment TBD",
         "team": "Rangers organization (signed one-year; assignment TBD)",
         "sourceLinks": [],
@@ -13260,7 +13278,7 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "official_current_season_verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2026-27",
@@ -13374,7 +13392,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "unavailable_injury",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NHL",
         "team": "New York Rangers",
         "sourceLinks": [
@@ -13389,7 +13407,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "unavailable_injury",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "NHL",
         "team": "New York Rangers",
         "sourceLinks": [
@@ -13408,7 +13426,7 @@ window.NYR_PLAYER_STATS = {
       "nhlApiPlayerId": 8486064,
       "controlStartDate": "2026-06-27",
       "controlStartLabel": "2026 NHL Draft, Rd 2, No. 64",
-      "sourceStatus": "manual_verified",
+      "sourceStatus": "pre_draft_verified",
       "manualStatsOnly": true,
       "seasons": [],
       "sourceLinks": [
@@ -13425,7 +13443,7 @@ window.NYR_PLAYER_STATS = {
           "url": "https://chl.ca/whl/article/2026-nhl-draft-profile-ben-macbeath-calgary-hitmen"
         }
       ],
-      "sourceNote": "Current Champions Hockey League statistics are verified from the official NHL player feed; Slovakia league connector coverage remains manual.",
+      "sourceNote": "Pre-draft/amateur stats are shown for bio context. Stats since Rangers control begin after the draft selection and will populate once post-selection games are available.",
       "newsNotes": [
         {
           "date": "2026-06-27",
@@ -13447,9 +13465,9 @@ window.NYR_PLAYER_STATS = {
         }
       ],
       "currentAssignment": {
-        "team": "Calgary Hitmen",
-        "league": "WHL",
-        "currentTeam": "Calgary Hitmen, WHL",
+        "team": "University of Denver",
+        "league": "NCAA",
+        "currentTeam": "University of Denver, NCAA",
         "group": "2026 draft class"
       },
       "draftInfo": {
@@ -13467,26 +13485,10 @@ window.NYR_PLAYER_STATS = {
         }
       },
       "currentSeasonStats": {
-        "status": "manual_verified",
-        "season": "2026-27",
-        "updatedAt": "2026-11-27T19:00:00.000Z",
+        "status": "pre_draft_verified",
+        "season": "2025-26",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
-          {
-            "season": "2026-27",
-            "type": "Regular",
-            "team": "HK Nitra",
-            "league": "Champions Hockey League",
-            "gp": 4,
-            "source": {
-              "label": "Official NHL player feed",
-              "url": "https://api-web.nhle.com/v1/player/8486232/landing"
-            },
-            "goals": 1,
-            "assists": 2,
-            "points": 3,
-            "plusMinus": -1,
-            "pim": 0
-          },
           {
             "season": "2025-26",
             "type": "Regular",
@@ -13533,12 +13535,12 @@ window.NYR_PLAYER_STATS = {
             "pim": 2
           }
         ],
-        "note": "Current 2026-27 Champions Hockey League totals and prior-year baseline from the official NHL player feed, refreshed November 27, 2026."
+        "note": "Latest available pre-draft 2025-26 season totals from the NHL API feed."
       },
       "lastFiveGames": {
         "status": "post_control_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "WHL",
         "team": "Calgary Hitmen",
         "sourceLinks": [
@@ -13553,7 +13555,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "WHL",
         "team": "Calgary Hitmen",
         "sourceLinks": [
@@ -13564,6 +13566,16 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [],
         "note": "WHL schedule connector is not fully connected yet for Calgary Hitmen."
+      },
+      "latestUpdateNews": {
+        "status": "new",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
+        "date": "2026-11-29",
+        "label": "News this cycle",
+        "changes": [
+          "team/league assignment"
+        ],
+        "note": "News this cycle: team/league assignment."
       }
     },
     "danai-shaiikov": {
@@ -13645,7 +13657,7 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "pre_draft_verified",
         "season": "2025-26",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2025-26",
@@ -13685,7 +13697,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "manual_verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "QMJHL preseason",
         "team": "Gatineau Olympiques",
         "sourceLinks": [
@@ -13777,7 +13789,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "QMJHL",
         "team": "Gatineau Olympiques",
         "sourceLinks": [
@@ -13874,7 +13886,7 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "pre_draft_verified",
         "season": "2025-26",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2025-26",
@@ -13927,7 +13939,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "post_control_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "QMJHL",
         "team": "Quebec Remparts",
         "sourceLinks": [
@@ -13942,7 +13954,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "QMJHL",
         "team": "Quebec Remparts",
         "sourceLinks": [
@@ -14021,7 +14033,7 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "pre_draft_verified",
         "season": "2025-26",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2025-26",
@@ -14087,9 +14099,9 @@ window.NYR_PLAYER_STATS = {
         "note": "Latest available pre-draft 2025-26 season totals from the NHL API feed."
       },
       "lastFiveGames": {
-        "status": "manual_verified_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries",
+        "status": "manual_verified_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "Champions Hockey League",
         "team": "HK Nitra",
         "sourceLinks": [
@@ -14203,12 +14215,12 @@ window.NYR_PLAYER_STATS = {
             "performanceNote": "HK Nitra's official Aug. 21 preseason recap lists Tomas Chrenko on the Turansky-Chrenko-Molnar line and credits him with two of Nitra's goals in a 6-2 home win over Ferencvarosi TC. Assists, shots, PIM, plus-minus, and TOI were not published."
           }
         ],
-        "note": "Recent HK Nitra/CHL rows are manually verified from official match feeds until a connected Slovakia/CHL game-log connector is available. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds."
+        "note": "Recent HK Nitra/CHL rows are manually verified from official match feeds until a connected Slovakia/CHL game-log connector is available. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds."
       },
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "Slovakia",
         "team": "HK Nitra",
         "sourceLinks": [
@@ -14360,7 +14372,7 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "pre_draft_verified",
         "season": "2025-26",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2025-26",
@@ -14398,7 +14410,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "manual_verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "OHL preseason",
         "team": "Ottawa 67's",
         "sourceLinks": [
@@ -14488,7 +14500,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "OHL",
         "team": "Ottawa 67's",
         "sourceLinks": [
@@ -14593,7 +14605,7 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "pre_draft_verified",
         "season": "2025-26",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2025-26",
@@ -14629,9 +14641,9 @@ window.NYR_PLAYER_STATS = {
         "note": "Latest available pre-draft 2025-26 season totals from the NHL API feed."
       },
       "lastFiveGames": {
-        "status": "manual_verified_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries",
+        "status": "manual_verified_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries_with_manual_entries",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "OHL preseason",
         "team": "Kingston Frontenacs",
         "sourceLinks": [
@@ -14679,12 +14691,12 @@ window.NYR_PLAYER_STATS = {
             "performanceNote": "Official OHL gamecentre 29699 lists Andre Mondoux in Kingston's lineup and credits him with 0 G, 1 A, 1 P, 1 shot, -1, and 2 PIM in Kingston's 4-3 preseason win at Ottawa. He had the secondary assist on Alex McLean's goal at 6:32 of the second period and a roughing minor at 11:26 of the second. TOI was not published."
           }
         ],
-        "note": "Recent OHL rows come from official OHL pages; manual preseason rows are preserved until the connected OHL game log includes them. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds."
+        "note": "Recent OHL rows come from official OHL pages; manual preseason rows are preserved until the connected OHL game log includes them. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds. Manual game entries are preserved for verified showcase or international games outside the connected league feeds."
       },
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "OHL",
         "team": "Kingston Frontenacs",
         "sourceLinks": [
@@ -14824,7 +14836,7 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "pre_draft_verified",
         "season": "2025-26",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2025-26",
@@ -14862,7 +14874,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "manual_verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "OHL preseason",
         "team": "Flint Firebirds",
         "sourceLinks": [
@@ -14915,7 +14927,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "OHL",
         "team": "Flint Firebirds",
         "sourceLinks": [
@@ -14998,7 +15010,7 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "pre_draft_verified",
         "season": "2025-26",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
             "season": "2025-26",
@@ -15066,7 +15078,7 @@ window.NYR_PLAYER_STATS = {
       "lastFiveGames": {
         "status": "post_control_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "KHL",
         "team": "CSKA Moskva",
         "sourceLinks": [
@@ -15081,7 +15093,7 @@ window.NYR_PLAYER_STATS = {
       "nextFiveGames": {
         "status": "league_connector_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "league": "KHL",
         "team": "CSKA Moskva",
         "sourceLinks": [
@@ -15252,17 +15264,17 @@ window.NYR_PLAYER_STATS = {
       "nhlApiPlayerId": 8484786,
       "controlStartDate": "2026-07-01",
       "controlStartLabel": "Acquired from Utah with Sean Durzi and a 2027 third-round pick for Vincent Trocheck",
-      "sourceStatus": "verified",
-      "manualStatsOnly": false,
+      "sourceStatus": "trade_reported_assignment_pending",
+      "manualStatsOnly": true,
       "seasons": [],
       "sourceLinks": [
         {
-          "label": "Official NHL player data",
-          "url": "https://api-web.nhle.com/v1/player/8484786/landing"
+          "label": "NHL profile",
+          "url": "https://www.nhl.com/utah/player/cole-beaudoin-8484786"
         },
         {
-          "label": "Rangers acquisition announcement",
-          "url": "https://www.nhl.com/rangers/news/rangers-acquire-sean-durzi-cole-beaudoin-and-a-2027-third-round-draft-pick-in-exchange-for-vincent-trocheck"
+          "label": "New York Post trade report",
+          "url": "https://nypost.com/2026/07/01/sports/rangers-trading-vincent-trocheck-to-mammoth-in-major-shakeup/"
         },
         {
           "label": "OHL player of the week",
@@ -15273,24 +15285,24 @@ window.NYR_PLAYER_STATS = {
           "url": "https://www.eliteprospects.com/player/677590/cole-beaudoin"
         }
       ],
-      "sourceNote": "Official NHL API totals checked November 18, 2026. The API records both New York Rangers and Hartford Wolf Pack 2026-27 regular-season rows.",
+      "sourceNote": "Rangers-control stats begin after the July 1, 2026 trade. Pre-acquisition 2025-26 OHL totals are shown for bio context.",
       "newsNotes": [
         {
           "title": "Acquired from Utah",
           "date": "2026-07-01",
-          "body": "The Rangers acquired Beaudoin, Sean Durzi, and a 2027 third-round pick from Utah for Vincent Trocheck.",
+          "body": "The Rangers reportedly acquired Beaudoin, Sean Durzi, and a 2027 third-round pick from Utah for Vincent Trocheck.",
           "source": {
-            "label": "Rangers acquisition announcement",
-            "url": "https://www.nhl.com/rangers/news/rangers-acquire-sean-durzi-cole-beaudoin-and-a-2027-third-round-draft-pick-in-exchange-for-vincent-trocheck"
+            "label": "New York Post trade report",
+            "url": "https://nypost.com/2026/07/01/sports/rangers-trading-vincent-trocheck-to-mammoth-in-major-shakeup/"
           }
         },
         {
-          "title": "Hartford and Rangers 2026-27 totals",
-          "date": "2026-11-18",
-          "body": "Official NHL data records six Hartford AHL games and four New York Rangers NHL games in 2026-27.",
+          "title": "Assignment TBD",
+          "date": "2026-07-01",
+          "body": "Beaudoin is listed as Assignment TBD until the Rangers confirm his 2026-27 NHL/AHL/OHL assignment.",
           "source": {
-            "label": "Official NHL player data",
-            "url": "https://api-web.nhle.com/v1/player/8484786/landing"
+            "label": "NHL profile",
+            "url": "https://www.nhl.com/utah/player/cole-beaudoin-8484786"
           }
         }
       ],
@@ -15315,51 +15327,49 @@ window.NYR_PLAYER_STATS = {
         }
       },
       "currentSeasonStats": {
-        "status": "verified",
-        "season": "2026-27",
-        "updatedAt": "2026-11-18T19:10:00.000Z",
+        "status": "verified_pre_acquisition",
+        "season": "2025-26",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
         "rows": [
           {
-            "season": "2026-27",
+            "season": "2025-26",
             "type": "Regular",
-            "team": "Hartford Wolf Pack",
-            "league": "AHL",
-            "gp": 6,
-            "goals": 1,
-            "assists": 6,
-            "points": 7,
-            "plusMinus": 5,
-            "pim": 2,
+            "team": "Barrie Colts",
+            "league": "OHL",
+            "gp": 54,
+            "goals": 33,
+            "assists": 55,
+            "points": 88,
+            "pim": 29,
             "source": {
-              "label": "Official NHL player data",
-              "url": "https://api-web.nhle.com/v1/player/8484786/landing"
+              "label": "NHL profile",
+              "url": "https://www.nhl.com/utah/player/cole-beaudoin-8484786"
             }
           },
           {
-            "season": "2026-27",
-            "type": "Regular",
-            "team": "New York Rangers",
-            "league": "NHL",
-            "gp": 4,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "plusMinus": 0,
-            "pim": 4,
+            "season": "2025-26",
+            "type": "Playoffs",
+            "team": "Barrie Colts",
+            "league": "OHL",
+            "gp": 15,
+            "goals": 10,
+            "assists": 19,
+            "points": 29,
+            "pim": 0,
             "source": {
-              "label": "Official NHL player data",
-              "url": "https://api-web.nhle.com/v1/player/8484786/landing"
+              "label": "Elite Prospects",
+              "url": "https://www.eliteprospects.com/player/677590/cole-beaudoin"
             }
           }
         ],
-        "note": "Latest available 2026-27 regular-season totals from the official NHL API; checked November 18, 2026."
+        "note": "Latest available pre-acquisition OHL totals for bio context."
       },
       "lastFiveGames": {
-        "status": "league_connector_pending",
+        "status": "season_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-18T19:10:00.000Z",
-        "league": "AHL",
-        "team": "Hartford Wolf Pack",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
+        "league": "Assignment TBD",
+        "team": "Assignment TBD",
         "sourceLinks": [
           {
             "label": "NHL profile",
@@ -15371,14 +15381,14 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "games": [],
-        "note": "AHL game-log connector is not connected yet; official NHL API season totals are current."
+        "note": "Recent game logs will update once the season starts."
       },
       "nextFiveGames": {
-        "status": "league_connector_pending",
+        "status": "assignment_pending",
         "season": "2026-27",
-        "updatedAt": "2026-11-18T19:10:00.000Z",
-        "league": "AHL",
-        "team": "Hartford Wolf Pack",
+        "updatedAt": "2026-11-29T19:07:01.422Z",
+        "league": "Assignment TBD",
+        "team": "Assignment TBD",
         "sourceLinks": [
           {
             "label": "NHL profile",
@@ -15386,7 +15396,7 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "games": [],
-        "note": "AHL schedule connector is not connected yet for Hartford."
+        "note": "Upcoming games will update once the schedule is available."
       }
     }
   }

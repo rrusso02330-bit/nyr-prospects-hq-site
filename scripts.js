@@ -126,7 +126,7 @@ const playerProfiles = [
     position: "D",
     group: "2026 draft class",
     acquired: "2026 draft, Rd 2, No. 64",
-    currentTeam: "Calgary Hitmen, WHL",
+    currentTeam: "University of Denver, NCAA",
   },
   {
     name: "Danai Shaiikov",
