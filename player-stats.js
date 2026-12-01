@@ -673,7 +673,7 @@ window.NYR_PLAYER_STATS = {
           "type": "Regular",
           "team": "Hartford Wolf Pack",
           "league": "AHL",
-          "gp": 9,
+          "gp": 15,
           "source": {
             "label": "NHL API",
             "url": "https://api-web.nhle.com/v1/player/8484785/landing"
@@ -681,7 +681,7 @@ window.NYR_PLAYER_STATS = {
           "goals": 0,
           "assists": 0,
           "points": 0,
-          "pim": 2
+          "pim": 6
         }
       ],
       "nhlApiPlayerId": 8484785,
@@ -699,14 +699,14 @@ window.NYR_PLAYER_STATS = {
       "currentSeasonStats": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-15T19:03:05.633Z",
+        "updatedAt": "2026-12-01T18:56:28.000Z",
         "rows": [
           {
             "season": "2026-27",
             "type": "Regular",
             "team": "Hartford Wolf Pack",
             "league": "AHL",
-            "gp": 9,
+            "gp": 15,
             "source": {
               "label": "NHL API",
               "url": "https://api-web.nhle.com/v1/player/8484785/landing"
@@ -714,7 +714,7 @@ window.NYR_PLAYER_STATS = {
             "goals": 0,
             "assists": 0,
             "points": 0,
-            "pim": 2
+            "pim": 6
           }
         ],
         "note": "Latest available season totals from the NHL API feed."
