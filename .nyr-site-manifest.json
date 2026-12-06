@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "site-publish",
-  "contentSha256": "30e03a5186a31edd87276c0cb5d90e834c8c5247f8c234ab1c4e60582f4ae926",
+  "contentSha256": "35075530b724e7f78e64c459ebcdce31804d355a4b71504ac79e239ecc7a65f8",
   "files": {
     ".gitignore": "be3281f709f79e33f6dc9edb1a2c8afe7c57db4dcd93d099760b34be3ca56796",
     ".nojekyll": "985295c927fd5203dd8d00add3840733b01e1268a9e85d25424e96fa0407c1dc",
@@ -34,7 +34,7 @@
     "data/prospect-registry-2026-06-20.csv": "3dcab2f8a1e514f37493dcb54a5611c0f3f9ac0fc2f73c033d5a833452ba6721",
     "data/prospect-registry-starter.md": "d79b19d3f34cace901a047d9e85526e0c1f7a3745858396fa9beb878480a7865",
     "graduated.html": "59f1dad59796959efe27020e19c8963209da1c48c150690cb204394008f664ed",
-    "index.html": "ac1279963d024f2fa79d91ea3b8c6297a31dc61cebe763219786e80c76b9ac06",
+    "index.html": "d19283983bb199b9961112d55e322d8bae25d56b7686f4adc71ec380cc116607",
     "instagram-videos.html": "38ed78ef8e54c45a6e5644950757750280af0fbbe90a8aea7dd0c5758d0714ca",
     "launch/com.nyrprospectshq.draftwatch.plist": "bcbe8696a362958583ce0bb61f3d33ddbdbc3f11767fe5b802d6e491ba15fe32",
     "launch/com.nyrprospectshq.tradewatch.plist": "27ebe7712a27e1c6018ea506dfbb0ddab5dffcee7fd1b9d1f067ad46bbc2f290",
@@ -106,7 +106,7 @@
     "README.md": "e2672f34f4a4ce791ebcda1c6d53e202bd4baa075d02aaaca045aa34107a16e0",
     "robots.txt": "7e3fb2114e52248eee173729f274dcbb154aa4d5db488533f4b9c234223c10bb",
     "scripts.js": "7909b5bb8ed46e9f67691a9588f7a6b401157eadbf6b76c2bff5f6330b383748",
-    "sitemap.xml": "afadbf37630355a5b290f9b8020e738d8d93ec401a134720e625cb0e67ae421e",
+    "sitemap.xml": "c30e1951f0abadf45896dde7488fcb122fc48165e6c02357758cdbedde5a2b4a",
     "styles.css": "e521b77a18f1f89164702cc88100183a91a9d9799c589c87b57680006b0145d3",
     "tools/build-story-review.js": "8b4f80aa66bdfa37b8f0c50c6584e892fb830c2401d6c588bc8ae8fa878175e1",
     "tools/generate-x-posts.js": "23f6920a599a66a7892ac7dfe567eb67b8641493bd991d8e32392e960bf71afd",
@@ -174,6 +174,7 @@
     "watch-list-2026-10-15.html": "be53d0380a6c072ddb570e652db9c86d5150f3ca1cf720e1981a426c4988dd46",
     "watch-list-2026-12-03.html": "cc111ec51a8a62b1180dcc331643fd3be7e7f928d6bffe5ac35ae5172dfd7af5",
     "watch-list-2026-12-04.html": "edd6dfc327e48a0910886250b2881ecb87c9e470556a26b3af533f2f126b9528",
-    "watch-list-2026-12-05.html": "cd25e44de482600e75341e140a33753cfcd2edb39157f5a3228138b36c9bbc70"
+    "watch-list-2026-12-05.html": "cd25e44de482600e75341e140a33753cfcd2edb39157f5a3228138b36c9bbc70",
+    "watch-list-2026-12-06.html": "5e0ee688d6a8c5a5a9a903acedba0178e2c0b1484b440b37ab83b5869f04a40c"
   }
 }
