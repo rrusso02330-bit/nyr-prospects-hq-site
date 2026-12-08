@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "site-publish",
-  "contentSha256": "cc752aa4cbe697b5009393396700c4c41972bc61e5fe44c9adbd6105b82ce3bf",
+  "contentSha256": "b28ae94f52e352c31d068ef59ca3874901d8932801c6266553f248cd92a21d12",
   "files": {
     ".gitignore": "be3281f709f79e33f6dc9edb1a2c8afe7c57db4dcd93d099760b34be3ca56796",
     ".nojekyll": "985295c927fd5203dd8d00add3840733b01e1268a9e85d25424e96fa0407c1dc",
@@ -34,7 +34,7 @@
     "data/prospect-registry-2026-06-20.csv": "3dcab2f8a1e514f37493dcb54a5611c0f3f9ac0fc2f73c033d5a833452ba6721",
     "data/prospect-registry-starter.md": "d79b19d3f34cace901a047d9e85526e0c1f7a3745858396fa9beb878480a7865",
     "graduated.html": "59f1dad59796959efe27020e19c8963209da1c48c150690cb204394008f664ed",
-    "index.html": "87dc6a0b02f95322a92dafe44a065f94b64d7c20a808b3e2834fdb8ff93385ff",
+    "index.html": "67aa7153cbe1a772c95aa98e7920d60b7953af6946ff35ac43a0267ca34c6841",
     "instagram-videos.html": "38ed78ef8e54c45a6e5644950757750280af0fbbe90a8aea7dd0c5758d0714ca",
     "launch/com.nyrprospectshq.draftwatch.plist": "bcbe8696a362958583ce0bb61f3d33ddbdbc3f11767fe5b802d6e491ba15fe32",
     "launch/com.nyrprospectshq.tradewatch.plist": "27ebe7712a27e1c6018ea506dfbb0ddab5dffcee7fd1b9d1f067ad46bbc2f290",
@@ -177,6 +177,7 @@
     "watch-list-2026-12-04.html": "edd6dfc327e48a0910886250b2881ecb87c9e470556a26b3af533f2f126b9528",
     "watch-list-2026-12-05.html": "cd25e44de482600e75341e140a33753cfcd2edb39157f5a3228138b36c9bbc70",
     "watch-list-2026-12-06.html": "5e0ee688d6a8c5a5a9a903acedba0178e2c0b1484b440b37ab83b5869f04a40c",
-    "watch-list-2026-12-07.html": "e3c37a10c504b20cb2eb4460e0223b2265f80ea2a5bc3cb54b563cbd447d200b"
+    "watch-list-2026-12-07.html": "e3c37a10c504b20cb2eb4460e0223b2265f80ea2a5bc3cb54b563cbd447d200b",
+    "watch-list-2026-12-08.html": "ee74637fb349816367eb6d128a7d4d744bcd6381ec5f34c2dd3c75dda4279a42"
   }
 }
