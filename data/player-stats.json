@@ -17,7 +17,8 @@
     "highlightLinks": 9,
     "playersWithNextFiveGames": 20,
     "nextFiveGameRows": 100,
-    "playersWithLatestUpdateNews": 1
+    "playersWithLatestUpdateNews": 1,
+    "updatedAt": "2026-12-16T09:14:47.718Z"
   },
   "players": {
     "nathan-aspinall": {
@@ -4864,18 +4865,31 @@
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-29T19:07:01.422Z",
+        "updatedAt": "2026-12-16T09:14:47.718Z",
         "sourceLinks": [
           {
-            "label": "NHL API game log",
-            "url": "https://api-web.nhle.com/v1/player/8482877/game-log/20262027/2"
-          },
-          {
-            "label": "NHL API game log",
-            "url": "https://api-web.nhle.com/v1/player/8482877/game-log/20262027/3"
+            "label": "Official NHL final box score",
+            "url": "https://api-web.nhle.com/v1/gamecenter/2026020539/boxscore"
           }
         ],
         "games": [
+          {
+            "gameId": 2026020539,
+            "date": "2026-12-15",
+            "type": "Regular",
+            "team": "NYR",
+            "opponent": "NJD",
+            "opponentName": "Devils",
+            "homeAway": "@",
+            "toi": "15:05",
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 0,
+            "pim": 0,
+            "highlightLinks": []
+          },
           {
             "gameId": 2026020419,
             "date": "2026-11-28",
@@ -4943,26 +4957,9 @@
             "shots": 0,
             "pim": 0,
             "highlightLinks": []
-          },
-          {
-            "gameId": 2026020331,
-            "date": "2026-11-16",
-            "type": "Regular",
-            "team": "NYR",
-            "opponent": "MTL",
-            "opponentName": "Canadiens",
-            "homeAway": "vs",
-            "toi": "8:36",
-            "role": "skater",
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "shots": 1,
-            "pim": 0,
-            "highlightLinks": []
           }
         ],
-        "note": "NHL game-log rows are imported for the latest available season. Player-specific NHL scoring-play clips are attached when available.",
+        "note": "Latest verified NHL game-log entries.",
         "league": "NHL",
         "team": "New York Rangers"
       },
@@ -9159,18 +9156,31 @@
       "lastFiveGames": {
         "status": "verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-29T19:07:01.422Z",
+        "updatedAt": "2026-12-16T09:14:47.718Z",
         "sourceLinks": [
           {
-            "label": "NHL API game log",
-            "url": "https://api-web.nhle.com/v1/player/8482666/game-log/20262027/2"
-          },
-          {
-            "label": "NHL API game log",
-            "url": "https://api-web.nhle.com/v1/player/8482666/game-log/20262027/3"
+            "label": "Official NHL final box score",
+            "url": "https://api-web.nhle.com/v1/gamecenter/2026020539/boxscore"
           }
         ],
         "games": [
+          {
+            "gameId": 2026020539,
+            "date": "2026-12-15",
+            "type": "Regular",
+            "team": "NYR",
+            "opponent": "NJD",
+            "opponentName": "Devils",
+            "homeAway": "@",
+            "toi": "13:40",
+            "role": "skater",
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "shots": 2,
+            "pim": 0,
+            "highlightLinks": []
+          },
           {
             "gameId": 2026020419,
             "date": "2026-11-28",
@@ -9238,40 +9248,9 @@
             "shots": 0,
             "pim": 2,
             "highlightLinks": []
-          },
-          {
-            "gameId": 2026020331,
-            "date": "2026-11-16",
-            "type": "Regular",
-            "team": "NYR",
-            "opponent": "MTL",
-            "opponentName": "Canadiens",
-            "homeAway": "vs",
-            "toi": "13:30",
-            "role": "skater",
-            "goals": 1,
-            "assists": 0,
-            "points": 1,
-            "shots": 3,
-            "pim": 0,
-            "highlightLinks": [
-              {
-                "type": "goal",
-                "label": "Goal P3 06:44",
-                "url": "https://nhl.com/video/mtl-nyr-morrow-scores-goal-against-jacob-fowler-6408476057112",
-                "gameId": 2026020331,
-                "eventId": 973,
-                "period": 3,
-                "timeInPeriod": "06:44",
-                "source": {
-                  "label": "NHL Gamecenter",
-                  "url": "https://api-web.nhle.com/v1/gamecenter/2026020331/landing"
-                }
-              }
-            ]
           }
         ],
-        "note": "NHL game-log rows are imported for the latest available season. Player-specific NHL scoring-play clips are attached when available.",
+        "note": "Latest verified NHL game-log entries.",
         "league": "NHL",
         "team": "New York Rangers"
       },
