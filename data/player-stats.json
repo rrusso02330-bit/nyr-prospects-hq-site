@@ -1103,10 +1103,14 @@
       "lastFiveGames": {
         "status": "manual_verified",
         "season": "2026-27",
-        "updatedAt": "2026-11-29T19:07:01.422Z",
+        "updatedAt": "2026-12-26T09:16:00.000Z",
         "league": "NCAA",
         "team": "Lake Superior State",
         "sourceLinks": [
+          {
+            "label": "Official LSSU final box score",
+            "url": "https://lssulakers.com/sports/mens-ice-hockey/stats/2026-27/ferris-state-university/boxscore/4722"
+          },
           {
             "label": "NCAA hockey stats",
             "url": "https://www.ncaa.com/stats/icehockey-men/d1"
@@ -1121,6 +1125,39 @@
           }
         ],
         "games": [
+          {
+            "gameId": "lssu-4722-raoul-boilard",
+            "date": "2026-12-05",
+            "type": "Regular",
+            "season": "2026-27",
+            "team": "Lake Superior State",
+            "opponent": "Ferris State",
+            "opponentName": "Ferris State",
+            "homeAway": "vs",
+            "league": "NCAA",
+            "role": "skater",
+            "goals": 0,
+            "assists": 2,
+            "points": 2,
+            "shots": 0,
+            "plusMinus": 0,
+            "pim": 0,
+            "faceoffs": "6-11",
+            "blocks": 0,
+            "toi": null,
+            "result": "W 3-2",
+            "highlightLinks": [],
+            "source": {
+              "label": "Official LSSU final box score",
+              "url": "https://lssulakers.com/sports/mens-ice-hockey/stats/2026-27/ferris-state-university/boxscore/4722"
+            },
+            "sourceLinks": [
+              {
+                "label": "Official LSSU final box score",
+                "url": "https://lssulakers.com/sports/mens-ice-hockey/stats/2026-27/ferris-state-university/boxscore/4722"
+              }
+            ]
+          },
           {
             "gameId": "oua-31738-raoul-boilard",
             "date": "2026-10-03",
@@ -1184,7 +1221,7 @@
             ]
           }
         ],
-        "note": "NCAA game-by-game connector is not connected yet for Lake Superior State. Season totals still update from the NHL API landing feed where available. Manual game entries are preserved for verified showcase or international games outside the connected league feeds."
+        "note": "Manual official NCAA final-box-score entries supplement connected sources."
       },
       "draftInfo": {
         "status": "drafted",
@@ -1222,6 +1259,39 @@
         "note": "NCAA schedule connector is not connected yet for Lake Superior State."
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "lssu-4722-raoul-boilard",
+          "date": "2026-12-05",
+          "type": "Regular",
+          "season": "2026-27",
+          "team": "Lake Superior State",
+          "opponent": "Ferris State",
+          "opponentName": "Ferris State",
+          "homeAway": "vs",
+          "league": "NCAA",
+          "role": "skater",
+          "goals": 0,
+          "assists": 2,
+          "points": 2,
+          "shots": 0,
+          "plusMinus": 0,
+          "pim": 0,
+          "faceoffs": "6-11",
+          "blocks": 0,
+          "toi": null,
+          "result": "W 3-2",
+          "highlightLinks": [],
+          "source": {
+            "label": "Official LSSU final box score",
+            "url": "https://lssulakers.com/sports/mens-ice-hockey/stats/2026-27/ferris-state-university/boxscore/4722"
+          },
+          "sourceLinks": [
+            {
+              "label": "Official LSSU final box score",
+              "url": "https://lssulakers.com/sports/mens-ice-hockey/stats/2026-27/ferris-state-university/boxscore/4722"
+            }
+          ]
+        },
         {
           "gameId": "oua-31738-raoul-boilard",
           "date": "2026-10-03",
@@ -1286,6 +1356,15 @@
         }
       ],
       "newsNotes": [
+        {
+          "date": "2026-12-05",
+          "title": "December 5 final stats recovered",
+          "body": "#21 Raoul Boilard recorded 0 G, 2 A, 2 PTS, even, 0 SOG, 6-11 on faceoffs, no penalties and 0 blocks in Lake Superior State’s 3-2 win over Ferris State. The official box score credits both assists in the third period.",
+          "source": {
+            "label": "Official LSSU final box score",
+            "url": "https://lssulakers.com/sports/mens-ice-hockey/stats/2026-27/ferris-state-university/boxscore/4722"
+          }
+        },
         {
           "date": "2026-10-02",
           "title": "October 2 final stats recovered",

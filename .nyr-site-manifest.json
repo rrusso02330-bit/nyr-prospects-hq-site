@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "site-publish",
-  "contentSha256": "eec134212f1f59a1a47f97bf152fbb10c9711406423457c449f8a7d82aa7e95c",
+  "contentSha256": "7f708df22072244cf6253e19acc44eb71a2c1c46166059d27698e5133833cea1",
   "files": {
     ".gitignore": "be3281f709f79e33f6dc9edb1a2c8afe7c57db4dcd93d099760b34be3ca56796",
     ".nojekyll": "985295c927fd5203dd8d00add3840733b01e1268a9e85d25424e96fa0407c1dc",
@@ -30,7 +30,7 @@
     "daily-profile-c2-2026-11-30-nathan-aspinall.html": "f806dce026bc1eb3a67101eeef42873d7213df5a364825dad562360d3bc89997",
     "daily-profile-c2-2026-12-01-jacob-battaglia.html": "ff11c9f8d2d0eca8f5a36d368708bea9ec9f4e375064e9094facfd0f923cec1a",
     "data/player-stats.js": "002c513a57cbea32c20502782c166288a2fd7286432d1a9bc7a86478e6dc5db1",
-    "data/player-stats.json": "e587204e0443289b828eed3b8c5d0726f9ef9f1c1b4a7fb772aa37b1ead45961",
+    "data/player-stats.json": "bfc2f2e93c878777405cd32f9dae655c75a87486b261b39c2583a22672aec4f1",
     "data/prospect-registry-2026-06-20.csv": "3dcab2f8a1e514f37493dcb54a5611c0f3f9ac0fc2f73c033d5a833452ba6721",
     "data/prospect-registry-starter.md": "d79b19d3f34cace901a047d9e85526e0c1f7a3745858396fa9beb878480a7865",
     "graduated.html": "59f1dad59796959efe27020e19c8963209da1c48c150690cb204394008f664ed",
@@ -98,7 +98,7 @@
     "overnight-recap-2026-11-30.html": "9991c924455e93f136e6d6b6c1f1dff2a2c7a77f4fc8ecaa3ba4fa586386ed7b",
     "overnight-recap-2026-12-03.html": "29dab610ecf442d215b745cf5b61d53f92773a8bd62b86a3dd42d9be382443fb",
     "overnight-recap-2026-12-04.html": "9d5d6f8bce5ed1971b7f146973533db7bfe7c510f1225bab40f9056a3e8ceee2",
-    "overnight-recap-2026-12-05.html": "9fb27330fab6d5b8f548f7a90cef8fe20dbdd827a85928fbfa36b89e895af5d3",
+    "overnight-recap-2026-12-05.html": "096bddbd93cf03d011586dc2f8e9cfbcd3024fb32840f16ce36b7805986e05bf",
     "overnight-recap-2026-12-07.html": "74f262d50b609a6ea4a1d3fab6a121836eba5bfe2784b62929435e293e67bb38",
     "overnight-recap-2026-12-08.html": "773a5417e48e9b26fd1ce8f4bf2b23046bae461c495610dd2d75feca430c649c",
     "overnight-recap-2026-12-09.html": "ccd542ed97232ddbbd1bb80595cf236be120495f80443aecb4cfcac79848be2c",
