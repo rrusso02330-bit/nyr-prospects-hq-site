@@ -588,6 +588,27 @@
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-28-19-9",
+          "date": "2026-12-28",
+          "team": "United States U20",
+          "opponent": "Slovakia U20",
+          "league": "IIHF World Junior Championship",
+          "result": "USA 4–3 Slovakia",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://stats.iihf.com/Hydra/781/IHM781A09_74_4_0.pdf"
+          },
+          "role": "skater",
+          "note": "Set up the first U.S. goal to tie it at 9:31 of the first period.",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 0,
+          "plusMinus": 1,
+          "pim": 2
+        },
+        {
           "gameId": "wjss-2026-5731-sean-barnhill",
           "date": "2026-07-26",
           "type": "Summer Showcase",
@@ -3256,7 +3277,30 @@
           }
         ],
         "note": "Upcoming OHL games come from the official OHL schedule page."
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-19-29-29333",
+          "date": "2026-12-19",
+          "team": "Sudbury Wolves",
+          "opponent": "Owen Sound Attack",
+          "league": "OHL",
+          "result": "Sudbury 6–2 Owen Sound",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29333&lang_code=en&fmt=json&tab=gamesummary&lang_id=1"
+          },
+          "role": "skater",
+          "note": "Recorded a shot from left defense.",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "plusMinus": 0,
+          "pim": 2
+        }
+      ]
     },
     "ty-henricks": {
       "name": "Ty Henricks",
@@ -3594,6 +3638,18 @@
       ],
       "newsNotes": [
         {
+          "date": "2026-12-17",
+          "title": "#35 Samuel Jung: Did not dress",
+          "body": "Official Liiga final dressed-player feed confirms Jung did not dress in Kärpät’s 3–2 overtime loss to K-Espoo.",
+          "source": "https://liiga.fi/en/game/2027/2701547"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "#35 Samuel Jung: Did not dress",
+          "body": "Official Liiga final dressed-player feed confirms Jung did not dress in Kärpät’s 3–2 overtime loss to K-Espoo.",
+          "source": "https://liiga.fi/en/game/2027/2701547"
+        },
+        {
           "date": "2026-10-02",
           "title": "October 2 watch-list resolution: did not dress",
           "body": "#37 Samuel Jung did not dress for KalPa in its 4-3 win over SaiPa. Official final lineup corrects the overnight team attribution. No individual statistics or appearance recorded.",
@@ -3891,6 +3947,27 @@
         "note": "HockeyEttan schedule connector is not connected yet for Hudik Hockey."
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-28-32-1112760",
+          "date": "2026-12-28",
+          "team": "Hudiksvalls HC",
+          "opponent": "IF Sundsvall Hockey",
+          "league": "Hockeyettan",
+          "result": "Sundsvall 3–2 Hudiksvall",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://stats.swehockey.se/Game/Reports/PlayerSummary/1112760"
+          },
+          "role": "skater",
+          "note": "Put three shots on net from right defense.",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 3,
+          "plusMinus": -1,
+          "pim": 0
+        },
         {
           "gameId": "swehockey-1112890-rasmus-larsson",
           "date": "2026-10-02",
@@ -4559,6 +4636,27 @@
         "note": "Upcoming OHL games come from the official OHL schedule page."
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-19-36-29330",
+          "date": "2026-12-19",
+          "team": "Guelph Storm",
+          "opponent": "Kitchener Rangers",
+          "league": "OHL",
+          "result": "Guelph 4–1 Kitchener",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29330&lang_code=en&fmt=json&tab=gamesummary&lang_id=1"
+          },
+          "role": "skater",
+          "note": "Played right defense for Guelph.",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "plusMinus": 2,
+          "pim": 0
+        },
         {
           "gameId": "ohl-preseason-2026-09-05-evan-passmore-barrie-owen-sound",
           "date": "2026-09-05",
@@ -11573,6 +11671,27 @@
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-28-42-1110122",
+          "date": "2026-12-28",
+          "team": "Växjö Lakers HC",
+          "opponent": "Brynäs IF",
+          "league": "SHL",
+          "result": "Brynäs 3–2 Växjö",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://stats.swehockey.se/Game/Reports/PlayerSummary/1110122"
+          },
+          "role": "skater",
+          "note": "Won four of eight draws.",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "plusMinus": 0,
+          "pim": 0
+        },
+        {
           "gameId": "chl-2026-09-11-karl-henriksson-vaxjo-tappara",
           "date": "2026-09-11",
           "type": "Champions Hockey League",
@@ -12116,6 +12235,27 @@
         "note": "SHL schedule connector is not connected yet for Malmo Redhawks."
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-28-43-1110118",
+          "date": "2026-12-28",
+          "team": "IF Malmö Redhawks",
+          "opponent": "IF Björklöven",
+          "league": "SHL",
+          "result": "Malmö 5–3 Björklöven",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://stats.swehockey.se/Game/Reports/PlayerSummary/1110118"
+          },
+          "role": "skater",
+          "note": "Played right wing in the road win.",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "plusMinus": -1,
+          "pim": 0
+        },
         {
           "gameId": "swedish-preseason-2026-09-05-lauri-pajuniemi-malmo-redhawks-hv-71",
           "date": "2026-09-05",
@@ -13858,7 +13998,29 @@
         ],
         "games": [],
         "note": "QMJHL schedule connector is not fully connected yet for Gatineau Olympiques."
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-28-26-32860",
+          "date": "2026-12-28",
+          "team": "Gatineau Olympiques",
+          "opponent": "Rouyn-Noranda Huskies",
+          "league": "QMJHL",
+          "result": "Gatineau 6–1 Rouyn-Noranda",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=lhjmq&game_id=32860&lang_code=en&fmt=json&tab=gamesummary&lang_id=1"
+          },
+          "role": "goalie",
+          "note": "Played all 60 minutes and earned the win.",
+          "season": "2026-27",
+          "saves": 26,
+          "shotsAgainst": 27,
+          "goalsAgainst": 1,
+          "toi": "60:00",
+          "savePercentage": 0.963
+        }
+      ]
     },
     "charlie-morrison": {
       "name": "Charlie Morrison",
@@ -14292,6 +14454,27 @@
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-28-9-9",
+          "date": "2026-12-28",
+          "team": "Slovakia U20",
+          "opponent": "United States U20",
+          "league": "IIHF World Junior Championship",
+          "result": "USA 4–3 Slovakia",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://stats.iihf.com/Hydra/781/IHM781A09_74_4_0.pdf"
+          },
+          "role": "skater",
+          "note": "Scored unassisted 38 seconds into the second period to put Slovakia ahead 2–1.",
+          "season": "2026-27",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "shots": 5,
+          "plusMinus": 1,
+          "pim": 0
+        },
+        {
           "gameId": "chl-2026-09-04-tomas-chrenko-hk-nitra-skelleftea-aik",
           "date": "2026-09-04",
           "type": "Champions Hockey League",
@@ -14569,7 +14752,30 @@
         ],
         "games": [],
         "note": "OHL schedule connector is not fully connected yet for Ottawa 67's."
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-19-28-29332",
+          "date": "2026-12-19",
+          "team": "Ottawa 67's",
+          "opponent": "Oshawa Generals",
+          "league": "OHL",
+          "result": "Peterborough 4–3 Ottawa (SO)",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29332&lang_code=en&fmt=json&tab=gamesummary&lang_id=1"
+          },
+          "role": "skater",
+          "note": "Scored on the power play.",
+          "season": "2026-27",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "shots": 2,
+          "plusMinus": 0,
+          "pim": 0
+        }
+      ]
     },
     "andre-mondoux": {
       "name": "Andre Mondoux",
@@ -14767,6 +14973,48 @@
         "note": "OHL schedule connector is not fully connected yet for Kingston Frontenacs."
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-28-20-29339",
+          "date": "2026-12-28",
+          "team": "Kingston Frontenacs",
+          "opponent": "Oshawa Generals",
+          "league": "OHL",
+          "result": "Oshawa 4–3 Kingston (OT)",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29339&lang_code=en&fmt=json&tab=gamesummary&lang_id=1"
+          },
+          "role": "skater",
+          "note": "Scored on his only shot on goal.",
+          "season": "2026-27",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "shots": 1,
+          "plusMinus": 1,
+          "pim": 7
+        },
+        {
+          "gameId": "2026-12-19-20-29331",
+          "date": "2026-12-19",
+          "team": "Kingston Frontenacs",
+          "opponent": "Niagara IceDogs",
+          "league": "OHL",
+          "result": "Kingston 6–2 Niagara",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29331&lang_code=en&fmt=json&tab=gamesummary&lang_id=1"
+          },
+          "role": "skater",
+          "note": "Won his only draw.",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "plusMinus": 2,
+          "pim": 0
+        },
         {
           "gameId": "ohl-preseason-2026-09-04-andre-mondoux-kingston-ottawa",
           "date": "2026-09-04",
@@ -15000,7 +15248,30 @@
         ],
         "games": [],
         "note": "OHL assignment corrected from the official Sept. 26 final; next-game connector pending for Flint."
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-28-37-29338",
+          "date": "2026-12-28",
+          "team": "Flint Firebirds",
+          "opponent": "Saginaw Spirit",
+          "league": "OHL",
+          "result": "Flint 6–2 Saginaw",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29338&lang_code=en&fmt=json&tab=gamesummary&lang_id=1"
+          },
+          "role": "skater",
+          "note": "Started at right wing and assisted on half of Flint’s goals.",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 3,
+          "points": 3,
+          "shots": 2,
+          "plusMinus": 1,
+          "pim": 0
+        }
+      ]
     },
     "ivan-patrikhayev": {
       "name": "Ivan Patrikhayev",
