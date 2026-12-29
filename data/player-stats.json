@@ -656,7 +656,29 @@
           },
           "performanceNote": "Confirmed: USA Hockey reported USA White fell behind 4-0 before Brent Solomon scored in the second period, and Xavier Wendt/Ryder Fetterolf combined for 25 saves. Barnhill was not individually mentioned; Hockey Canada lists him with 1 GP, 0 G, 0 A, 0 PTS and 0 PIM. No official Barnhill-specific highlight clip was available yet."
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Sean Barnhill",
+        "rank": 19,
+        "team": "United States U20",
+        "opponent": "Finland U20",
+        "league": "IIHF World Juniors",
+        "homeAway": "away",
+        "venue": "Marchant Crane Centrium, Red Deer",
+        "originalTimezone": "ABT (UTC−6)",
+        "originalStart": "2026-12-29 2:30 PM ABT (UTC−6)",
+        "scheduledStart": "2026-12-29T20:30:00Z",
+        "denverDate": "2026-12-29",
+        "mountainTime": "1:30 PM MST",
+        "easternTime": "3:30 PM EST",
+        "assignmentType": "international",
+        "officialScheduleUrl": "https://stats.iihf.com/Hydra/781/index.html",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "NHL Network (US), TSN / RDS (Canada)",
+        "watchUrl": "",
+        "page": "watch-list-2026-12-29.html",
+        "rankLabel": "#19 Sean Barnhill"
+      }
     },
     "jacob-battaglia": {
       "name": "Jacob Battaglia",
@@ -1896,7 +1918,29 @@
           },
           "performanceNote": "Swehockey event 1113903 lists Mikkel Eriksen (#23) on Färjestad's fourth line and credits him with a 35:55 second-period slashing minor in Färjestad's 0-2 preseason loss to Frölunda HC. Official individual shots, plus-minus, and TOI were not published."
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Mikkel Eriksen",
+        "rank": 17,
+        "team": "Norway U20",
+        "opponent": "Canada U20",
+        "league": "IIHF World Juniors",
+        "homeAway": "home",
+        "venue": "Rogers Place, Edmonton",
+        "originalTimezone": "ABT (UTC−6)",
+        "originalStart": "2026-12-29 5:00 PM ABT (UTC−6)",
+        "scheduledStart": "2026-12-29T23:00:00Z",
+        "denverDate": "2026-12-29",
+        "mountainTime": "4:00 PM MST",
+        "easternTime": "6:00 PM EST",
+        "assignmentType": "international",
+        "officialScheduleUrl": "https://stats.iihf.com/Hydra/781/index.html",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "NHL Network (US), TSN / RDS (Canada)",
+        "watchUrl": "",
+        "page": "watch-list-2026-12-29.html",
+        "rankLabel": "#17 Mikkel Eriksen"
+      }
     },
     "felix-farhammar": {
       "name": "Felix Farhammar",
@@ -2069,6 +2113,28 @@
         "sourceLinks": [],
         "games": [],
         "note": "USHL schedule connector is not connected yet for Muskegon Lumberjacks."
+      },
+      "latestWatchList": {
+        "player": "Felix Farhammar",
+        "rank": 34,
+        "team": "Muskegon Lumberjacks",
+        "opponent": "Youngstown Phantoms",
+        "league": "USHL",
+        "homeAway": "home",
+        "venue": "Trinity Health Arena, Muskegon",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-29 7:10 PM EST",
+        "scheduledStart": "2026-12-30T00:10:00Z",
+        "denverDate": "2026-12-29",
+        "mountainTime": "5:10 PM MST",
+        "easternTime": "7:10 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://ushl.com/ht/",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "USHL schedule • game 13704",
+        "watchUrl": "",
+        "page": "watch-list-2026-12-29.html",
+        "rankLabel": "#34 Felix Farhammar"
       }
     },
     "rico-gredig": {
@@ -3514,6 +3580,28 @@
         ],
         "games": [],
         "note": "NCAA schedule connector is not connected yet for Western Michigan."
+      },
+      "latestWatchList": {
+        "player": "Ty Henricks",
+        "rank": 39,
+        "team": "Western Michigan",
+        "opponent": "Michigan Tech",
+        "league": "NCAA • GLI",
+        "homeAway": "away",
+        "venue": "Van Andel Arena, Grand Rapids",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-29 3:30 PM EST",
+        "scheduledStart": "2026-12-29T20:30:00Z",
+        "denverDate": "2026-12-29",
+        "mountainTime": "1:30 PM MST",
+        "easternTime": "3:30 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://wmubroncos.com/sports/mens-ice-hockey/schedule/2026-27",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "TV6 / FOX-UP • GLI semifinal",
+        "watchUrl": "https://www.uppermichiganssource.com/livestream/",
+        "page": "watch-list-2026-12-29.html",
+        "rankLabel": "#39 Ty Henricks"
       }
     },
     "samuel-jung": {
@@ -4293,6 +4381,28 @@
         ],
         "games": [],
         "note": "WHL schedule connector is not connected yet for Red Deer Rebels."
+      },
+      "latestWatchList": {
+        "player": "Zeb Lindgren",
+        "rank": 33,
+        "team": "Red Deer Rebels",
+        "opponent": "Moose Jaw Warriors",
+        "league": "WHL",
+        "homeAway": "away",
+        "venue": "Temple Gardens Centre, Moose Jaw",
+        "originalTimezone": "CST",
+        "originalStart": "2026-12-29 7:00 PM CST",
+        "scheduledStart": "2026-12-30T01:00:00Z",
+        "denverDate": "2026-12-29",
+        "mountainTime": "6:00 PM MST",
+        "easternTime": "8:00 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://chl.ca/whl/scores/",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "WHL on YouTube",
+        "watchUrl": "https://www.youtube.com/@WHL",
+        "page": "watch-list-2026-12-29.html",
+        "rankLabel": "#33 Zeb Lindgren"
       }
     },
     "evan-passmore": {
@@ -4769,7 +4879,29 @@
           ],
           "performanceNote": "The official OHL gamecentre lists #88 Evan Passmore in Barrie's lineup and credits him with 0 G, 0 A, 0 P, 0 shots, even plus-minus, and 2 PIM in Barrie's 4-3 preseason win over Brantford. TOI was not published."
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Evan Passmore",
+        "rank": 36,
+        "team": "Guelph Storm",
+        "opponent": "Kitchener Rangers",
+        "league": "OHL",
+        "homeAway": "away",
+        "venue": "Kitchener Memorial Auditorium",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-29 7:00 PM EST",
+        "scheduledStart": "2026-12-30T00:00:00Z",
+        "denverDate": "2026-12-29",
+        "mountainTime": "5:00 PM MST",
+        "easternTime": "7:00 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://chl.ca/ohl/schedule/",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "FloHockey",
+        "watchUrl": "https://flohockey.tv/events/16027370",
+        "page": "watch-list-2026-12-29.html",
+        "rankLabel": "#36 Evan Passmore"
+      }
     },
     "malcolm-spence": {
       "name": "Malcolm Spence",
@@ -5313,7 +5445,29 @@
             "url": "https://www.nhl.com/rangers/video/nyi-at-nyr-recap-6405460856112"
           }
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Jaroslav Chmelar",
+        "rank": 16,
+        "team": "New York Rangers",
+        "opponent": "Detroit Red Wings",
+        "league": "NHL",
+        "homeAway": "home",
+        "venue": "Madison Square Garden, New York",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-29 7:00 PM EST",
+        "scheduledStart": "2026-12-30T00:00:00Z",
+        "denverDate": "2026-12-29",
+        "mountainTime": "5:00 PM MST",
+        "easternTime": "7:00 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://www.nhl.com/gamecenter/det-vs-nyr/2026/12/29/2026020629",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "MSG / DSN",
+        "watchUrl": "",
+        "page": "watch-list-2026-12-29.html",
+        "rankLabel": "#16 Jaroslav Chmelar"
+      }
     },
     "drew-fortescue": {
       "name": "Drew Fortescue",
@@ -7369,7 +7523,29 @@
             "url": "https://www.nhl.com/rangers/news/ny-rangers-agree-to-terms-with-dylan-garand"
           }
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Dylan Garand",
+        "rank": 11,
+        "team": "New York Rangers",
+        "opponent": "Detroit Red Wings",
+        "league": "NHL",
+        "homeAway": "home",
+        "venue": "Madison Square Garden, New York",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-29 7:00 PM EST",
+        "scheduledStart": "2026-12-30T00:00:00Z",
+        "denverDate": "2026-12-29",
+        "mountainTime": "5:00 PM MST",
+        "easternTime": "7:00 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://www.nhl.com/gamecenter/det-vs-nyr/2026/12/29/2026020629",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "MSG / DSN",
+        "watchUrl": "",
+        "page": "watch-list-2026-12-29.html",
+        "rankLabel": "#11 Dylan Garand"
+      }
     },
     "brett-berard": {
       "name": "Brett Berard",
@@ -9638,6 +9814,28 @@
           }
         ],
         "note": "Upcoming NHL games come from the NHL club schedule feed."
+      },
+      "latestWatchList": {
+        "player": "Scott Morrow",
+        "rank": 5,
+        "team": "New York Rangers",
+        "opponent": "Detroit Red Wings",
+        "league": "NHL",
+        "homeAway": "home",
+        "venue": "Madison Square Garden, New York",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-29 7:00 PM EST",
+        "scheduledStart": "2026-12-30T00:00:00Z",
+        "denverDate": "2026-12-29",
+        "mountainTime": "5:00 PM MST",
+        "easternTime": "7:00 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://www.nhl.com/gamecenter/det-vs-nyr/2026/12/29/2026020629",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "MSG / DSN",
+        "watchUrl": "",
+        "page": "watch-list-2026-12-29.html",
+        "rankLabel": "#5 Scott Morrow"
       }
     },
     "hugo-ollas": {
@@ -13755,7 +13953,29 @@
         "games": [],
         "note": "No upcoming-game projection is supplied while Smits is listed week to week with an upper-body injury."
       },
-      "nhlApiPlayerId": 8485957
+      "nhlApiPlayerId": 8485957,
+      "latestWatchList": {
+        "player": "Alberts Smits",
+        "rank": 1,
+        "team": "New York Rangers",
+        "opponent": "Detroit Red Wings",
+        "league": "NHL",
+        "homeAway": "home",
+        "venue": "Madison Square Garden, New York",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-29 7:00 PM EST",
+        "scheduledStart": "2026-12-30T00:00:00Z",
+        "denverDate": "2026-12-29",
+        "mountainTime": "5:00 PM MST",
+        "easternTime": "7:00 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://www.nhl.com/gamecenter/det-vs-nyr/2026/12/29/2026020629",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "MSG / DSN",
+        "watchUrl": "",
+        "page": "watch-list-2026-12-29.html",
+        "rankLabel": "#1 Alberts Smits"
+      }
     },
     "benjamin-macbeath": {
       "name": "Benjamin MacBeath",
@@ -15571,6 +15791,28 @@
         ],
         "games": [],
         "note": "KHL schedule connector is not fully connected yet for CSKA Moskva."
+      },
+      "latestWatchList": {
+        "player": "Ivan Patrikhayev",
+        "rank": 38,
+        "team": "CSKA Moscow",
+        "opponent": "Spartak Moscow",
+        "league": "KHL",
+        "homeAway": "home",
+        "venue": "CSKA Arena, Moscow",
+        "originalTimezone": "MSK",
+        "originalStart": "2026-12-29 7:30 PM MSK",
+        "scheduledStart": "2026-12-29T16:30:00Z",
+        "denverDate": "2026-12-29",
+        "mountainTime": "9:30 AM MST",
+        "easternTime": "11:30 AM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://en.khl.ru/news/2026/12/29/576558.html",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "Match TV (Russia)",
+        "watchUrl": "",
+        "page": "watch-list-2026-12-29.html",
+        "rankLabel": "#38 Ivan Patrikhayev"
       }
     },
     "massimo-rizzo": {
