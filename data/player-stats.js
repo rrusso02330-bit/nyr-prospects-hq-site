@@ -403,7 +403,30 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "note": "Upcoming AHL games come from the official AHL schedule feed."
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-19-12-1029540",
+          "date": "2026-12-19",
+          "team": "Hartford Wolf Pack",
+          "opponent": "Providence Bruins",
+          "league": "AHL",
+          "result": "Hartford 1–0 Providence",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029540"
+          },
+          "role": "skater",
+          "note": "Helped Hartford shut out Providence.",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "plusMinus": 0,
+          "pim": 0
+        }
+      ]
     },
     "sean-barnhill": {
       "name": "Sean Barnhill",
@@ -987,7 +1010,30 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "note": "Upcoming AHL games come from the official AHL schedule feed."
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-19-13-1029540",
+          "date": "2026-12-19",
+          "team": "Hartford Wolf Pack",
+          "opponent": "Providence Bruins",
+          "league": "AHL",
+          "result": "Hartford 1–0 Providence",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029540"
+          },
+          "role": "skater",
+          "note": "Assisted on the winner 43 seconds in and earned third star.",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 0,
+          "plusMinus": 1,
+          "pim": 0
+        }
+      ]
     },
     "raoul-boilard": {
       "name": "Raoul Boilard",
@@ -5674,6 +5720,29 @@ window.NYR_PLAYER_STATS = {
             "url": "https://nypost.com/2026/07/22/sports/rangers-drew-fortescue-understands-how-important-this-summer/"
           }
         }
+      ],
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-19-6-1029540",
+          "date": "2026-12-19",
+          "team": "Hartford Wolf Pack",
+          "opponent": "Providence Bruins",
+          "league": "AHL",
+          "result": "Hartford 1–0 Providence",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029540"
+          },
+          "role": "skater",
+          "note": "On the ice for the only goal.",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "plusMinus": 1,
+          "pim": 0
+        }
       ]
     },
     "gabe-perreault": {
@@ -6412,6 +6481,29 @@ window.NYR_PLAYER_STATS = {
             "label": "Official roster / assignment confirmation",
             "url": "https://www.nhl.com/news/nhl-announces-rosters-to-start-2026-2027-season"
           }
+        }
+      ],
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-19-8-1029540",
+          "date": "2026-12-19",
+          "team": "Hartford Wolf Pack",
+          "opponent": "Providence Bruins",
+          "league": "AHL",
+          "result": "Hartford 1–0 Providence",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029540"
+          },
+          "role": "skater",
+          "note": "Helped Hartford shut out Providence.",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "plusMinus": 0,
+          "pim": 0
         }
       ]
     },
@@ -10545,7 +10637,30 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "note": "Upcoming AHL games come from the official AHL schedule feed."
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-19-24-1029540",
+          "date": "2026-12-19",
+          "team": "Hartford Wolf Pack",
+          "opponent": "Providence Bruins",
+          "league": "AHL",
+          "result": "Hartford 1–0 Providence",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029540"
+          },
+          "role": "skater",
+          "note": "Helped Hartford shut out Providence.",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "plusMinus": 0,
+          "pim": 0
+        }
+      ]
     },
     "callum-tung": {
       "name": "Callum Tung",
@@ -12769,7 +12884,30 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "note": "Upcoming AHL games come from the official AHL schedule feed."
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-19-41-1029540",
+          "date": "2026-12-19",
+          "team": "Hartford Wolf Pack",
+          "opponent": "Providence Bruins",
+          "league": "AHL",
+          "result": "Hartford 1–0 Providence",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029540"
+          },
+          "role": "skater",
+          "note": "Scored the only goal at 0:43 of the first period and earned second star.",
+          "season": "2026-27",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "shots": 2,
+          "plusMinus": 1,
+          "pim": 0
+        }
+      ]
     },
     "aidan-thompson": {
       "name": "Aidan Thompson",
