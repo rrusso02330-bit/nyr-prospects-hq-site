@@ -595,19 +595,29 @@
         "group": "Current prospect"
       },
       "nextFiveGames": {
-        "status": "league_connector_pending",
+        "status": "scheduled",
+        "team": "United States U20",
+        "league": "IIHF World Juniors",
         "season": "2026-27",
-        "updatedAt": "2026-11-29T19:07:01.422Z",
-        "league": "NCAA",
-        "team": "Michigan State",
+        "updatedAt": "2026-12-29T15:08:57.389477Z",
         "sourceLinks": [
           {
-            "label": "NCAA hockey stats",
-            "url": "https://www.ncaa.com/stats/icehockey-men/d1"
+            "label": "Official schedule",
+            "url": "https://stats.iihf.com/Hydra/781/index.html"
           }
         ],
-        "games": [],
-        "note": "NCAA schedule connector is not connected yet for Michigan State."
+        "games": [
+          {
+            "team": "United States U20",
+            "date": "2026-12-29",
+            "league": "IIHF World Juniors",
+            "opponent": "Finland U20",
+            "homeAway": "at",
+            "type": "Tournament",
+            "status": "3:30 PM EST · Lineup unconfirmed",
+            "scheduledStart": "2026-12-29T20:30:00Z"
+          }
+        ]
       },
       "manualLastFiveGames": [
         {
@@ -1877,19 +1887,29 @@
         "group": "Current prospect"
       },
       "nextFiveGames": {
-        "status": "league_connector_pending",
+        "status": "scheduled",
+        "team": "Norway U20",
+        "league": "IIHF World Juniors",
         "season": "2026-27",
-        "updatedAt": "2026-11-29T19:07:01.422Z",
-        "league": "Sweden Jr.",
-        "team": "Farjestad BK U20",
+        "updatedAt": "2026-12-29T15:08:57.389584Z",
         "sourceLinks": [
           {
-            "label": "Swedish hockey stats",
-            "url": "https://stats.swehockey.se/"
+            "label": "Official schedule",
+            "url": "https://stats.iihf.com/Hydra/781/index.html"
           }
         ],
-        "games": [],
-        "note": "Sweden Jr. schedule connector is not connected yet for Farjestad BK U20."
+        "games": [
+          {
+            "team": "Norway U20",
+            "date": "2026-12-29",
+            "league": "IIHF World Juniors",
+            "opponent": "Canada U20",
+            "homeAway": "vs",
+            "type": "Tournament",
+            "status": "6:00 PM EST · Lineup unconfirmed",
+            "scheduledStart": "2026-12-29T23:00:00Z"
+          }
+        ]
       },
       "manualLastFiveGames": [
         {
@@ -2105,14 +2125,29 @@
         "group": "Current prospect"
       },
       "nextFiveGames": {
-        "status": "league_connector_pending",
-        "season": "2026-27",
-        "updatedAt": "2026-11-29T19:07:01.422Z",
-        "league": "USHL",
+        "status": "scheduled",
         "team": "Muskegon Lumberjacks",
-        "sourceLinks": [],
-        "games": [],
-        "note": "USHL schedule connector is not connected yet for Muskegon Lumberjacks."
+        "league": "USHL",
+        "season": "2026-27",
+        "updatedAt": "2026-12-29T15:08:57.389588Z",
+        "sourceLinks": [
+          {
+            "label": "Official schedule",
+            "url": "https://ushl.com/ht/"
+          }
+        ],
+        "games": [
+          {
+            "team": "Muskegon Lumberjacks",
+            "date": "2026-12-29",
+            "league": "USHL",
+            "opponent": "Youngstown Phantoms",
+            "homeAway": "vs",
+            "type": "Regular",
+            "status": "7:10 PM EST · Lineup unconfirmed",
+            "scheduledStart": "2026-12-30T00:10:00Z"
+          }
+        ]
       },
       "latestWatchList": {
         "player": "Felix Farhammar",
@@ -3567,19 +3602,29 @@
         "group": "Current prospect"
       },
       "nextFiveGames": {
-        "status": "league_connector_pending",
-        "season": "2026-27",
-        "updatedAt": "2026-11-29T19:07:01.422Z",
-        "league": "NCAA",
+        "status": "scheduled",
         "team": "Western Michigan",
+        "league": "NCAA • GLI",
+        "season": "2026-27",
+        "updatedAt": "2026-12-29T15:08:57.389591Z",
         "sourceLinks": [
           {
-            "label": "NCAA hockey stats",
-            "url": "https://www.ncaa.com/stats/icehockey-men/d1"
+            "label": "Official schedule",
+            "url": "https://wmubroncos.com/sports/mens-ice-hockey/schedule/2026-27"
           }
         ],
-        "games": [],
-        "note": "NCAA schedule connector is not connected yet for Western Michigan."
+        "games": [
+          {
+            "team": "Western Michigan",
+            "date": "2026-12-29",
+            "league": "NCAA • GLI",
+            "opponent": "Michigan Tech",
+            "homeAway": "vs",
+            "type": "Tournament",
+            "status": "3:30 PM EST · Lineup unconfirmed",
+            "scheduledStart": "2026-12-29T20:30:00Z"
+          }
+        ]
       },
       "latestWatchList": {
         "player": "Ty Henricks",
@@ -4368,19 +4413,29 @@
         "group": "Current prospect"
       },
       "nextFiveGames": {
-        "status": "league_connector_pending",
-        "season": "2026-27",
-        "updatedAt": "2026-11-29T19:07:01.422Z",
-        "league": "WHL",
+        "status": "scheduled",
         "team": "Red Deer Rebels",
+        "league": "WHL",
+        "season": "2026-27",
+        "updatedAt": "2026-12-29T15:08:57.389593Z",
         "sourceLinks": [
           {
-            "label": "WHL stats",
-            "url": "https://chl.ca/whl/stats/players/"
+            "label": "Official schedule",
+            "url": "https://chl.ca/whl/scores/"
           }
         ],
-        "games": [],
-        "note": "WHL schedule connector is not connected yet for Red Deer Rebels."
+        "games": [
+          {
+            "team": "Red Deer Rebels",
+            "date": "2026-12-29",
+            "league": "WHL",
+            "opponent": "Moose Jaw Warriors",
+            "homeAway": "at",
+            "type": "Regular",
+            "status": "8:00 PM EST · Lineup unconfirmed",
+            "scheduledStart": "2026-12-30T01:00:00Z"
+          }
+        ]
       },
       "latestWatchList": {
         "player": "Zeb Lindgren",
@@ -4691,105 +4746,29 @@
         "group": "Current prospect"
       },
       "nextFiveGames": {
-        "status": "verified",
-        "season": "2026-27",
-        "updatedAt": "2026-11-29T19:07:01.422Z",
+        "status": "scheduled",
+        "team": "Guelph Storm",
         "league": "OHL",
-        "team": "Barrie Colts",
+        "season": "2026-27",
+        "updatedAt": "2026-12-29T15:08:57.389596Z",
         "sourceLinks": [
           {
-            "label": "OHL schedule",
-            "url": "https://chl.ca/ohl/schedule/0/88/"
+            "label": "Official schedule",
+            "url": "https://chl.ca/ohl/schedule/"
           }
         ],
         "games": [
           {
-            "gameId": "29262",
-            "date": "2026-12-03",
-            "time": "2026-12-03T19:00:00-05:00",
-            "team": "BAR",
-            "opponent": "Sault Ste. Marie",
-            "opponentName": "Sault Ste. Marie",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
+            "team": "Guelph Storm",
+            "date": "2026-12-29",
             "league": "OHL",
-            "status": "Scheduled",
-            "source": {
-              "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29262"
-            }
-          },
-          {
-            "gameId": "29275",
-            "date": "2026-12-05",
-            "time": "2026-12-05T15:00:00-05:00",
-            "team": "BAR",
-            "opponent": "Ottawa",
-            "opponentName": "Ottawa",
-            "homeAway": "@",
+            "opponent": "Kitchener Rangers",
+            "homeAway": "at",
             "type": "Regular",
-            "season": "2026-27",
-            "league": "OHL",
-            "status": "Scheduled",
-            "source": {
-              "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29275"
-            }
-          },
-          {
-            "gameId": "29279",
-            "date": "2026-12-06",
-            "time": "2026-12-06T14:05:00-05:00",
-            "team": "BAR",
-            "opponent": "Kingston",
-            "opponentName": "Kingston",
-            "homeAway": "@",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "OHL",
-            "status": "Scheduled",
-            "source": {
-              "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29279"
-            }
-          },
-          {
-            "gameId": "29290",
-            "date": "2026-12-10",
-            "time": "2026-12-10T19:00:00-05:00",
-            "team": "BAR",
-            "opponent": "Owen Sound",
-            "opponentName": "Owen Sound",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "OHL",
-            "status": "Scheduled",
-            "source": {
-              "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29290"
-            }
-          },
-          {
-            "gameId": "29303",
-            "date": "2026-12-12",
-            "time": "2026-12-12T19:30:00-05:00",
-            "team": "BAR",
-            "opponent": "Windsor",
-            "opponentName": "Windsor",
-            "homeAway": "vs",
-            "type": "Regular",
-            "season": "2026-27",
-            "league": "OHL",
-            "status": "Scheduled",
-            "source": {
-              "label": "OHL gamecentre",
-              "url": "https://chl.ca/ohl/gamecentre/29303"
-            }
+            "status": "7:00 PM EST · Lineup unconfirmed",
+            "scheduledStart": "2026-12-30T00:00:00Z"
           }
-        ],
-        "note": "Upcoming OHL games come from the official OHL schedule page."
+        ]
       },
       "manualLastFiveGames": [
         {
@@ -5319,100 +5298,29 @@
         "team": "New York Rangers"
       },
       "nextFiveGames": {
-        "status": "verified",
-        "season": "2026-27",
-        "updatedAt": "2026-11-29T19:07:01.422Z",
+        "status": "scheduled",
+        "team": "New York Rangers",
         "league": "NHL",
-        "team": "NYR",
+        "season": "2026-27",
+        "updatedAt": "2026-12-29T15:08:57.389600Z",
         "sourceLinks": [
           {
-            "label": "NHL API schedule",
-            "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            "label": "Official schedule",
+            "url": "https://www.nhl.com/gamecenter/det-vs-nyr/2026/12/29/2026020629"
           }
         ],
         "games": [
           {
-            "gameId": 2026020431,
-            "date": "2026-11-30",
-            "time": "2026-12-01T00:00:00Z",
-            "team": "NYR",
-            "opponent": "CAR",
-            "opponentName": "Carolina",
+            "team": "New York Rangers",
+            "date": "2026-12-29",
+            "league": "NHL",
+            "opponent": "Detroit Red Wings",
             "homeAway": "vs",
             "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020451,
-            "date": "2026-12-03",
-            "time": "2026-12-04T00:00:00Z",
-            "team": "NYR",
-            "opponent": "SJS",
-            "opponentName": "San Jose",
-            "homeAway": "vs",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020470,
-            "date": "2026-12-05",
-            "time": "2026-12-06T00:00:00Z",
-            "team": "NYR",
-            "opponent": "COL",
-            "opponentName": "Colorado",
-            "homeAway": "vs",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020484,
-            "date": "2026-12-07",
-            "time": "2026-12-08T00:00:00Z",
-            "team": "NYR",
-            "opponent": "NJD",
-            "opponentName": "New Jersey",
-            "homeAway": "vs",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020490,
-            "date": "2026-12-08",
-            "time": "2026-12-09T00:00:00Z",
-            "team": "NYR",
-            "opponent": "CAR",
-            "opponentName": "Carolina",
-            "homeAway": "@",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
+            "status": "7:00 PM EST · Lineup unconfirmed",
+            "scheduledStart": "2026-12-30T00:00:00Z"
           }
-        ],
-        "note": "Upcoming NHL games come from the NHL club schedule feed."
+        ]
       },
       "nhlApiPlayerId": 8482877,
       "currentAssignment": {
@@ -7409,100 +7317,29 @@
         "group": "Graduation watch"
       },
       "nextFiveGames": {
-        "status": "verified",
-        "season": "2026-27",
-        "updatedAt": "2026-11-29T19:07:01.422Z",
+        "status": "scheduled",
+        "team": "New York Rangers",
         "league": "NHL",
-        "team": "NYR",
+        "season": "2026-27",
+        "updatedAt": "2026-12-29T15:08:57.389603Z",
         "sourceLinks": [
           {
-            "label": "NHL API schedule",
-            "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            "label": "Official schedule",
+            "url": "https://www.nhl.com/gamecenter/det-vs-nyr/2026/12/29/2026020629"
           }
         ],
         "games": [
           {
-            "gameId": 2026020431,
-            "date": "2026-11-30",
-            "time": "2026-12-01T00:00:00Z",
-            "team": "NYR",
-            "opponent": "CAR",
-            "opponentName": "Carolina",
+            "team": "New York Rangers",
+            "date": "2026-12-29",
+            "league": "NHL",
+            "opponent": "Detroit Red Wings",
             "homeAway": "vs",
             "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020451,
-            "date": "2026-12-03",
-            "time": "2026-12-04T00:00:00Z",
-            "team": "NYR",
-            "opponent": "SJS",
-            "opponentName": "San Jose",
-            "homeAway": "vs",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020470,
-            "date": "2026-12-05",
-            "time": "2026-12-06T00:00:00Z",
-            "team": "NYR",
-            "opponent": "COL",
-            "opponentName": "Colorado",
-            "homeAway": "vs",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020484,
-            "date": "2026-12-07",
-            "time": "2026-12-08T00:00:00Z",
-            "team": "NYR",
-            "opponent": "NJD",
-            "opponentName": "New Jersey",
-            "homeAway": "vs",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020490,
-            "date": "2026-12-08",
-            "time": "2026-12-09T00:00:00Z",
-            "team": "NYR",
-            "opponent": "CAR",
-            "opponentName": "Carolina",
-            "homeAway": "@",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
+            "status": "7:00 PM EST · Lineup unconfirmed",
+            "scheduledStart": "2026-12-30T00:00:00Z"
           }
-        ],
-        "note": "Upcoming NHL games come from the NHL club schedule feed."
+        ]
       },
       "newsNotes": [
         {
@@ -9720,100 +9557,29 @@
         "group": "In-system prospect"
       },
       "nextFiveGames": {
-        "status": "verified",
-        "season": "2026-27",
-        "updatedAt": "2026-11-29T19:07:01.422Z",
+        "status": "scheduled",
+        "team": "New York Rangers",
         "league": "NHL",
-        "team": "NYR",
+        "season": "2026-27",
+        "updatedAt": "2026-12-29T15:08:57.389607Z",
         "sourceLinks": [
           {
-            "label": "NHL API schedule",
-            "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+            "label": "Official schedule",
+            "url": "https://www.nhl.com/gamecenter/det-vs-nyr/2026/12/29/2026020629"
           }
         ],
         "games": [
           {
-            "gameId": 2026020431,
-            "date": "2026-11-30",
-            "time": "2026-12-01T00:00:00Z",
-            "team": "NYR",
-            "opponent": "CAR",
-            "opponentName": "Carolina",
+            "team": "New York Rangers",
+            "date": "2026-12-29",
+            "league": "NHL",
+            "opponent": "Detroit Red Wings",
             "homeAway": "vs",
             "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020451,
-            "date": "2026-12-03",
-            "time": "2026-12-04T00:00:00Z",
-            "team": "NYR",
-            "opponent": "SJS",
-            "opponentName": "San Jose",
-            "homeAway": "vs",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020470,
-            "date": "2026-12-05",
-            "time": "2026-12-06T00:00:00Z",
-            "team": "NYR",
-            "opponent": "COL",
-            "opponentName": "Colorado",
-            "homeAway": "vs",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020484,
-            "date": "2026-12-07",
-            "time": "2026-12-08T00:00:00Z",
-            "team": "NYR",
-            "opponent": "NJD",
-            "opponentName": "New Jersey",
-            "homeAway": "vs",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
-          },
-          {
-            "gameId": 2026020490,
-            "date": "2026-12-08",
-            "time": "2026-12-09T00:00:00Z",
-            "team": "NYR",
-            "opponent": "CAR",
-            "opponentName": "Carolina",
-            "homeAway": "@",
-            "type": "Regular",
-            "league": "NHL",
-            "status": "FUT",
-            "source": {
-              "label": "NHL API schedule",
-              "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
-            }
+            "status": "7:00 PM EST · Lineup unconfirmed",
+            "scheduledStart": "2026-12-30T00:00:00Z"
           }
-        ],
-        "note": "Upcoming NHL games come from the NHL club schedule feed."
+        ]
       },
       "latestWatchList": {
         "player": "Scott Morrow",
@@ -13939,19 +13705,29 @@
         "note": "Recent game-log detail is not included in the official landing feed saved for this refresh; NHL.com reported Nov. 10 that Smits is week to week with an upper-body injury."
       },
       "nextFiveGames": {
-        "status": "unavailable_injury",
-        "season": "2026-27",
-        "updatedAt": "2026-11-29T19:07:01.422Z",
-        "league": "NHL",
+        "status": "scheduled",
         "team": "New York Rangers",
+        "league": "NHL",
+        "season": "2026-27",
+        "updatedAt": "2026-12-29T15:08:57.389612Z",
         "sourceLinks": [
           {
-            "label": "Rangers ELC release",
-            "url": "https://www.nhl.com/rangers/news/rangers-agree-to-terms-with-alberts-smits"
+            "label": "Official schedule",
+            "url": "https://www.nhl.com/gamecenter/det-vs-nyr/2026/12/29/2026020629"
           }
         ],
-        "games": [],
-        "note": "No upcoming-game projection is supplied while Smits is listed week to week with an upper-body injury."
+        "games": [
+          {
+            "team": "New York Rangers",
+            "date": "2026-12-29",
+            "league": "NHL",
+            "opponent": "Detroit Red Wings",
+            "homeAway": "vs",
+            "type": "Regular",
+            "status": "7:00 PM EST · Lineup unconfirmed",
+            "scheduledStart": "2026-12-30T00:00:00Z"
+          }
+        ]
       },
       "nhlApiPlayerId": 8485957,
       "latestWatchList": {
@@ -15778,19 +15554,29 @@
         "note": "No post-selection Rangers-control game logs exist yet. Last-five game logs will populate after this player plays games following the 2026 NHL Draft."
       },
       "nextFiveGames": {
-        "status": "league_connector_pending",
-        "season": "2026-27",
-        "updatedAt": "2026-11-29T19:07:01.422Z",
+        "status": "scheduled",
+        "team": "CSKA Moscow",
         "league": "KHL",
-        "team": "CSKA Moskva",
+        "season": "2026-27",
+        "updatedAt": "2026-12-29T15:08:57.389614Z",
         "sourceLinks": [
           {
-            "label": "KHL stats",
-            "url": "https://en.khl.ru/stat/"
+            "label": "Official schedule",
+            "url": "https://en.khl.ru/news/2026/12/29/576558.html"
           }
         ],
-        "games": [],
-        "note": "KHL schedule connector is not fully connected yet for CSKA Moskva."
+        "games": [
+          {
+            "team": "CSKA Moscow",
+            "date": "2026-12-29",
+            "league": "KHL",
+            "opponent": "Spartak Moscow",
+            "homeAway": "vs",
+            "type": "Regular",
+            "status": "11:30 AM EST · Lineup unconfirmed",
+            "scheduledStart": "2026-12-29T16:30:00Z"
+          }
+        ]
       },
       "latestWatchList": {
         "player": "Ivan Patrikhayev",
