@@ -621,6 +621,28 @@ window.NYR_PLAYER_STATS = {
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-29-19-2026-12-29T20:30:00Z",
+          "date": "2026-12-29",
+          "team": "United States U20",
+          "opponent": "Finland U20",
+          "league": "IIHF World Juniors",
+          "result": "USA 2–1 Finland (OT)",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://stats.iihf.com/Hydra/781/IHM781A12_74_4_0.pdf"
+          },
+          "role": "skater",
+          "note": "Recorded his shot in the first period and took 25 shifts.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 1 SOG · even · 0 PIM · 17:28",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "pim": 0,
+          "plusMinus": 0
+        },
+        {
           "gameId": "2026-12-28-19-9",
           "date": "2026-12-28",
           "team": "United States U20",
@@ -1913,6 +1935,28 @@ window.NYR_PLAYER_STATS = {
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-29-17-2026-12-29T23:00:00Z",
+          "date": "2026-12-29",
+          "team": "Norway U20",
+          "opponent": "Canada U20",
+          "league": "IIHF World Juniors",
+          "result": "Norway 1–7 Canada",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://stats.iihf.com/Hydra/781/IHM781B13_74_3_0.pdf"
+          },
+          "role": "skater",
+          "note": "Took 20 shifts, including 7:47 of ice time in the second period.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 0 SOG · even · 4 PIM · 16:12",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "pim": 4,
+          "plusMinus": 0
+        },
+        {
           "gameId": "sweden-preseason-2026-08-22-mikkel-eriksen-farjestad-frolunda",
           "date": "2026-08-22",
           "type": "Preseason",
@@ -2170,7 +2214,53 @@ window.NYR_PLAYER_STATS = {
         "watchUrl": "",
         "page": "watch-list-2026-12-29.html",
         "rankLabel": "#34 Felix Farhammar"
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-29-34-2026-12-30T00:10:00Z",
+          "date": "2026-12-29",
+          "team": "Muskegon Lumberjacks",
+          "opponent": "Youngstown Phantoms",
+          "league": "USHL",
+          "result": "Muskegon 4–5 Youngstown (SO)",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=e828f89b243dc43f&client_code=ushl&game_id=13704&lang=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "note": "Tied it 4–4 with four seconds left in regulation.",
+          "season": "2026-27",
+          "statLine": "1 G, 0 A, 1 P · 2 SOG · +1 · 0 PIM",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "shots": 2,
+          "pim": 0,
+          "plusMinus": 1
+        },
+        {
+          "gameId": "2026-12-28-34-13699",
+          "date": "2026-12-28",
+          "team": "Muskegon Lumberjacks",
+          "opponent": "Youngstown Phantoms",
+          "league": "USHL",
+          "result": "Muskegon 5–2 Youngstown",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=e828f89b243dc43f&client_code=ushl&game_id=13699&lang=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "note": "Scored on the power play at 5:07 of the second and assisted at 5:07 of the third.",
+          "season": "2026-27",
+          "statLine": "1 G, 1 A, 2 P · 4 SOG · even · 0 PIM",
+          "goals": 1,
+          "assists": 1,
+          "points": 2,
+          "shots": 4,
+          "pim": 0,
+          "plusMinus": 0
+        }
+      ]
     },
     "rico-gredig": {
       "name": "Rico Gredig",
@@ -3647,7 +3737,31 @@ window.NYR_PLAYER_STATS = {
         "watchUrl": "https://www.uppermichiganssource.com/livestream/",
         "page": "watch-list-2026-12-29.html",
         "rankLabel": "#39 Ty Henricks"
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-29-39-2026-12-29T20:30:00Z",
+          "date": "2026-12-29",
+          "team": "Western Michigan",
+          "opponent": "Michigan Tech",
+          "league": "NCAA • GLI",
+          "result": "Western Michigan 3–2 Michigan Tech (OT)",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://wmubroncos.com/sports/mens-ice-hockey/stats/2026-27/-15-15-michigan-tech/boxscore/16911"
+          },
+          "role": "skater",
+          "note": "On the ice for the opening power-play goal. Three first-period shots and two in each remaining regulation period. No blocks.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 7 SOG · even · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 7,
+          "pim": 0,
+          "plusMinus": 0
+        }
+      ]
     },
     "samuel-jung": {
       "name": "Samuel Jung",
@@ -4458,7 +4572,31 @@ window.NYR_PLAYER_STATS = {
         "watchUrl": "https://www.youtube.com/@WHL",
         "page": "watch-list-2026-12-29.html",
         "rankLabel": "#33 Zeb Lindgren"
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-29-33-2026-12-30T01:00:00Z",
+          "date": "2026-12-29",
+          "team": "Red Deer Rebels",
+          "opponent": "Moose Jaw Warriors",
+          "league": "WHL",
+          "result": "Red Deer 2–3 Moose Jaw",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=whl&game_id=1023466&lang=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "note": "Started at right defense and put both attempts on net.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 2 SOG · −2 · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "pim": 0,
+          "plusMinus": -2
+        }
+      ]
     },
     "evan-passmore": {
       "name": "Evan Passmore",
@@ -4771,6 +4909,28 @@ window.NYR_PLAYER_STATS = {
         ]
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-29-36-2026-12-30T00:00:00Z",
+          "date": "2026-12-29",
+          "team": "Guelph Storm",
+          "opponent": "Kitchener Rangers",
+          "league": "OHL",
+          "result": "Guelph 5–0 Kitchener",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29342&lang=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "note": "Put one of two attempts on net in the shutout.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 1 SOG · even · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "pim": 0,
+          "plusMinus": 0
+        },
         {
           "gameId": "2026-12-19-36-29330",
           "date": "2026-12-19",
@@ -5375,7 +5535,31 @@ window.NYR_PLAYER_STATS = {
         "watchUrl": "",
         "page": "watch-list-2026-12-29.html",
         "rankLabel": "#16 Jaroslav Chmelar"
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-29-16-2026-12-30T00:00:00Z",
+          "date": "2026-12-29",
+          "team": "New York Rangers",
+          "opponent": "Detroit Red Wings",
+          "league": "NHL",
+          "result": "Rangers 5–4 Detroit",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://api-web.nhle.com/v1/gamecenter/2026020629/boxscore"
+          },
+          "role": "skater",
+          "note": "Blocked one shot in 10 shifts. No hits, giveaways or takeaways.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 2 SOG · −2 · 0 PIM · 6:40",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "pim": 0,
+          "plusMinus": -2
+        }
+      ]
     },
     "drew-fortescue": {
       "name": "Drew Fortescue",
@@ -7382,7 +7566,31 @@ window.NYR_PLAYER_STATS = {
         "watchUrl": "",
         "page": "watch-list-2026-12-29.html",
         "rankLabel": "#11 Dylan Garand"
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-29-11-2026-12-30T00:00:00Z",
+          "date": "2026-12-29",
+          "team": "New York Rangers",
+          "opponent": "Detroit Red Wings",
+          "league": "NHL",
+          "result": "Rangers 5–4 Detroit",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://api-web.nhle.com/v1/gamecenter/2026020629/boxscore"
+          },
+          "role": "goalie",
+          "note": "Stopped both Detroit power-play shots and 20 of 24 at even strength. No penalties.",
+          "season": "2026-27",
+          "statLine": "W · 22/26 saves · .846 SV% · 4 GA · 60:00",
+          "saves": 22,
+          "shotsAgainst": 26,
+          "goalsAgainst": 4,
+          "savePct": 0.846,
+          "decision": "W",
+          "toi": "60:00"
+        }
+      ]
     },
     "brett-berard": {
       "name": "Brett Berard",
@@ -9602,7 +9810,31 @@ window.NYR_PLAYER_STATS = {
         "watchUrl": "",
         "page": "watch-list-2026-12-29.html",
         "rankLabel": "#5 Scott Morrow"
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-29-5-2026-12-30T00:00:00Z",
+          "date": "2026-12-29",
+          "team": "New York Rangers",
+          "opponent": "Detroit Red Wings",
+          "league": "NHL",
+          "result": "Rangers 5–4 Detroit",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://api-web.nhle.com/v1/gamecenter/2026020629/boxscore"
+          },
+          "role": "skater",
+          "note": "Played 18 shifts with three giveaways, no hits, blocks or takeaways.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 0 SOG · −2 · 0 PIM · 14:54",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "pim": 0,
+          "plusMinus": -2
+        }
+      ]
     },
     "hugo-ollas": {
       "name": "Hugo Ollas",
