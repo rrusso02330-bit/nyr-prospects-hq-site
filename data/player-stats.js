@@ -3536,6 +3536,46 @@ window.NYR_PLAYER_STATS = {
           "shots": 1,
           "plusMinus": 0,
           "pim": 2
+        },
+        {
+          "gameId": "2026-12-11-29-archive",
+          "date": "2026-12-11",
+          "team": "Sudbury Wolves",
+          "opponent": "Owen Sound Attack",
+          "league": "OHL",
+          "result": "Sudbury Wolves 2–3 Owen Sound Attack OT",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29302&lang_code=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "plusMinus": 2,
+          "pim": 0
+        },
+        {
+          "gameId": "2026-11-15-29-archive",
+          "date": "2026-11-15",
+          "team": "Sudbury Wolves",
+          "opponent": "North Bay Battalion",
+          "league": "OHL",
+          "result": "Sudbury Wolves 2–4 North Bay Battalion",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29203&lang_code=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "plusMinus": -1,
+          "pim": 0
         }
       ]
     },
@@ -4595,6 +4635,26 @@ window.NYR_PLAYER_STATS = {
           "shots": 2,
           "pim": 0,
           "plusMinus": -2
+        },
+        {
+          "gameId": "2026-12-11-33-archive",
+          "date": "2026-12-11",
+          "team": "Red Deer Rebels",
+          "opponent": "Prince Albert Raiders",
+          "league": "WHL",
+          "result": "Red Deer Rebels 2–5 Prince Albert Raiders",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=whl&game_id=1023408&lang_code=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "plusMinus": 0,
+          "pim": 0
         }
       ]
     },
@@ -8745,7 +8805,29 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "note": "Upcoming AHL games come from the official AHL schedule feed."
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-06-27-archive",
+          "date": "2026-12-06",
+          "team": "Hartford Wolf Pack",
+          "opponent": "Providence Bruins",
+          "league": "AHL",
+          "result": "Hartford 3–7 Providence",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029456"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "plusMinus": 0,
+          "pim": 0
+        }
+      ]
     },
     "brody-lamb": {
       "name": "Brody Lamb",
@@ -9554,7 +9636,29 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "note": "Upcoming AHL games come from the official AHL schedule feed."
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-06-15-archive",
+          "date": "2026-12-06",
+          "team": "Hartford Wolf Pack",
+          "opponent": "Providence Bruins",
+          "league": "AHL",
+          "result": "Hartford 3–7 Providence",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029456"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "shots": 1,
+          "plusMinus": 0,
+          "pim": 0
+        }
+      ]
     },
     "scott-morrow": {
       "name": "Scott Morrow",
@@ -10498,7 +10602,29 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "note": "Upcoming AHL games come from the official AHL schedule feed."
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-06-23-archive",
+          "date": "2026-12-06",
+          "team": "Hartford Wolf Pack",
+          "opponent": "Providence Bruins",
+          "league": "AHL",
+          "result": "Hartford 3–7 Providence",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029456"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "plusMinus": 0,
+          "pim": 0
+        }
+      ]
     },
     "carey-terrance": {
       "name": "Carey Terrance",
@@ -10855,6 +10981,26 @@ window.NYR_PLAYER_STATS = {
           "shots": 1,
           "plusMinus": 0,
           "pim": 0
+        },
+        {
+          "gameId": "2026-12-06-24-archive",
+          "date": "2026-12-06",
+          "team": "Hartford Wolf Pack",
+          "opponent": "Providence Bruins",
+          "league": "AHL",
+          "result": "Hartford 3–7 Providence",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029456"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "plusMinus": -3,
+          "pim": 2
         }
       ]
     },
@@ -15140,6 +15286,66 @@ window.NYR_PLAYER_STATS = {
           "shots": 2,
           "plusMinus": 0,
           "pim": 0
+        },
+        {
+          "gameId": "2026-12-11-28-archive",
+          "date": "2026-12-11",
+          "team": "Ottawa 67's",
+          "opponent": "London Knights",
+          "league": "OHL",
+          "result": "Ottawa 67's 0–6 London Knights",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29299&lang_code=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 4,
+          "plusMinus": -1,
+          "pim": 4
+        },
+        {
+          "gameId": "2026-12-06-28-archive",
+          "date": "2026-12-06",
+          "team": "Ottawa 67's",
+          "opponent": "Flint Firebirds",
+          "league": "OHL",
+          "result": "Ottawa 67's 2–3 Flint Firebirds OT",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29283&lang_code=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 1,
+          "plusMinus": 1,
+          "pim": 0
+        },
+        {
+          "gameId": "2026-11-15-28-archive",
+          "date": "2026-11-15",
+          "team": "Ottawa 67's",
+          "opponent": "Kitchener Rangers",
+          "league": "OHL",
+          "result": "Ottawa 67's 0–6 Kitchener Rangers",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29201&lang_code=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "plusMinus": -3,
+          "pim": 2
         }
       ]
     },
@@ -15380,6 +15586,26 @@ window.NYR_PLAYER_STATS = {
           "shots": 0,
           "plusMinus": 2,
           "pim": 0
+        },
+        {
+          "gameId": "2026-11-15-20-archive",
+          "date": "2026-11-15",
+          "team": "Kingston Frontenacs",
+          "opponent": "Oshawa Generals",
+          "league": "OHL",
+          "result": "Kingston Frontenacs 3–4 Oshawa Generals SO",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29204&lang_code=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "plusMinus": -2,
+          "pim": 2
         },
         {
           "gameId": "ohl-preseason-2026-09-04-andre-mondoux-kingston-ottawa",
@@ -15635,6 +15861,26 @@ window.NYR_PLAYER_STATS = {
           "points": 3,
           "shots": 2,
           "plusMinus": 1,
+          "pim": 0
+        },
+        {
+          "gameId": "2026-12-06-37-archive",
+          "date": "2026-12-06",
+          "team": "Flint Firebirds",
+          "opponent": "Ottawa 67's",
+          "league": "OHL",
+          "result": "Flint Firebirds 3–2 Ottawa 67's OT",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29283&lang_code=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 4,
+          "plusMinus": 0,
           "pim": 0
         }
       ]
