@@ -1456,6 +1456,28 @@ window.NYR_PLAYER_STATS = {
           ]
         },
         {
+          "gameId": "2026-12-04|Raoul Boilard|Lake Superior State|Ferris State|2026-12-05T00:07:00Z",
+          "date": "2026-12-04",
+          "team": "Lake Superior State",
+          "opponent": "Ferris State",
+          "league": "NCAA",
+          "result": "Lake Superior State 2–4 Ferris State",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lssulakers.com/sports/mens-ice-hockey/stats/2026-27/ferris-state-university/boxscore/4721"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "note": "8/14 faceoffs, no blocks.",
+          "statLine": "0 G, 0 A, 0 P, 1 SOG, -1, 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "plusMinus": -1,
+          "pim": 0
+        },
+        {
           "gameId": "oua-31738-raoul-boilard",
           "date": "2026-10-03",
           "type": "Exhibition",
@@ -1697,6 +1719,50 @@ window.NYR_PLAYER_STATS = {
           "plusMinus": 0,
           "pim": 0,
           "note": "One block. North Dakota won the shootout."
+        },
+        {
+          "gameId": "2026-12-05|EJ Emery|Univ. of North Dakota|University of Denver|2026-12-06T01:00:00Z",
+          "date": "2026-12-05",
+          "team": "Univ. of North Dakota",
+          "opponent": "University of Denver",
+          "league": "NCAA",
+          "result": "North Dakota 1–2 Denver (OT)",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://fightinghawks.com/sports/mens-ice-hockey/stats/2026-27/denver/boxscore/14592"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "note": "Three blocked shots.",
+          "statLine": "0 G, 0 A, 0 P, 0 SOG, even, 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "plusMinus": 0,
+          "pim": 0
+        },
+        {
+          "gameId": "2026-12-04|EJ Emery|Univ. of North Dakota|University of Denver|2026-12-05T02:00:00Z",
+          "date": "2026-12-04",
+          "team": "Univ. of North Dakota",
+          "opponent": "University of Denver",
+          "league": "NCAA",
+          "result": "North Dakota 3–2 Denver (OT)",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://fightinghawks.com/sports/mens-ice-hockey/stats/2026-27/denver/boxscore/14591"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "note": "0/1 faceoffs, interference minor, no blocks.",
+          "statLine": "0 G, 0 A, 0 P, 0 SOG, even, 2 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "plusMinus": 0,
+          "pim": 2
         }
       ]
     },
@@ -3865,6 +3931,28 @@ window.NYR_PLAYER_STATS = {
           "shots": 7,
           "pim": 0,
           "plusMinus": 0
+        },
+        {
+          "gameId": "2026-12-05|Ty Henricks|Western Michigan|Miami (OH)|2026-12-05T23:00:00Z",
+          "date": "2026-12-05",
+          "team": "Western Michigan",
+          "opponent": "Miami (OH)",
+          "league": "NCAA",
+          "result": "Western Michigan 3–1 Miami (OH)",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://wmubroncos.com/sports/mens-ice-hockey/stats/2026-27/-13-12-miami-university-oh-/boxscore/16908"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "note": "Sent an attempt wide. No blocks.",
+          "statLine": "0 G, 0 A, 0 P, 0 SOG, even, 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "plusMinus": 0,
+          "pim": 0
         }
       ]
     },
@@ -4364,6 +4452,28 @@ window.NYR_PLAYER_STATS = {
           "points": 0,
           "shots": 3,
           "plusMinus": -1,
+          "pim": 0
+        },
+        {
+          "gameId": "2026-12-05|Rasmus Larsson|Hudik Hockey|Lindlövens IF|2026-12-05T15:00:00Z",
+          "date": "2026-12-05",
+          "team": "Hudik Hockey",
+          "opponent": "Lindlövens IF",
+          "league": "Hockeyettan",
+          "result": "Hudiksvall 4–3 Lindlövens (SO)",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://stats.swehockey.se/Game/Reports/PlayerSummary/1112843"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "note": "Played right defense.",
+          "statLine": "0 G, 0 A, 0 P, 1 SOG, even, 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "plusMinus": 0,
           "pim": 0
         },
         {
@@ -5288,7 +5398,31 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [],
         "note": "NCAA schedule connector is not connected yet for Univ. of Michigan."
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-05|Malcolm Spence|Univ. of Michigan|Wisconsin|2026-12-06T00:00:00Z",
+          "date": "2026-12-05",
+          "team": "Univ. of Michigan",
+          "opponent": "Wisconsin",
+          "league": "NCAA",
+          "result": "Michigan 4–5 Wisconsin (OT)",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://mgoblue.com/sports/mens-ice-hockey/stats/2026-27/wisconsin/boxscore/30614"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "note": "On the ice for Michigan scoring action. No blocks.",
+          "statLine": "0 G, 0 A, 0 P, 0 SOG, even, 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "plusMinus": 0,
+          "pim": 0
+        }
+      ]
     },
     "jaroslav-chmelar": {
       "name": "Jaroslav Chmelar",
@@ -12779,6 +12913,38 @@ window.NYR_PLAYER_STATS = {
           "pim": 0
         },
         {
+          "gameId": "2026-12-05|Lauri Pajuniemi|Malmö Redhawks|Örebro HK|2026-12-05T14:15:00Z",
+          "date": "2026-12-05",
+          "team": "Malmö Redhawks",
+          "opponent": "Örebro HK",
+          "league": "SHL",
+          "result": "Malmö 2–1 Örebro (SO)",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://stats.swehockey.se/Game/Events/1110091"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "note": "Full individual line unavailable.",
+          "statLine": "Two-minute holding minor at 59:16."
+        },
+        {
+          "gameId": "2026-12-03-43-archive",
+          "date": "2026-12-03",
+          "team": "Malmo Redhawks",
+          "opponent": "Brynäs IF",
+          "league": "SHL",
+          "result": "Malmö 1–2 Brynäs (SO)",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://stats.swehockey.se/Game/Events/1110084"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "note": "Full individual line unavailable.",
+          "statLine": "Missed a shootout attempt."
+        },
+        {
           "gameId": "swedish-preseason-2026-09-05-lauri-pajuniemi-malmo-redhawks-hv-71",
           "date": "2026-09-05",
           "type": "Preseason",
@@ -14373,6 +14539,28 @@ window.NYR_PLAYER_STATS = {
           "plusMinus": 0,
           "pim": 0,
           "note": "Denver won the shootout. No blocks."
+        },
+        {
+          "gameId": "2026-12-04|Benjamin MacBeath|University of Denver|North Dakota|2026-12-05T02:00:00Z",
+          "date": "2026-12-04",
+          "team": "University of Denver",
+          "opponent": "North Dakota",
+          "league": "NCAA",
+          "result": "Denver 2–3 North Dakota (OT)",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://fightinghawks.com/sports/mens-ice-hockey/stats/2026-27/denver/boxscore/14591"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "note": "One shot in the first and one in overtime. No blocks.",
+          "statLine": "0 G, 0 A, 0 P, 2 SOG, -1, 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "plusMinus": -1,
+          "pim": 0
         }
       ]
     },
