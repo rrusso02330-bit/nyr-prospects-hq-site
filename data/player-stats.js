@@ -426,7 +426,29 @@ window.NYR_PLAYER_STATS = {
           "plusMinus": 0,
           "pim": 0
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Nathan Aspinall",
+        "rank": 12,
+        "team": "Hartford Wolf Pack",
+        "opponent": "Springfield Thunderbirds",
+        "league": "AHL",
+        "homeAway": "away",
+        "venue": "MassMutual Center, Springfield",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 7:05 PM EST",
+        "scheduledStart": "2026-12-31T00:05:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "5:05 PM MST",
+        "easternTime": "7:05 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://www.hartfordwolfpack.com/schedule",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "AHL TV",
+        "watchUrl": "https://flosports.link/hartfordwolfpack",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#12 Nathan Aspinall"
+      }
     },
     "sean-barnhill": {
       "name": "Sean Barnhill",
@@ -1108,7 +1130,29 @@ window.NYR_PLAYER_STATS = {
           "plusMinus": 1,
           "pim": 0
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Jacob Battaglia",
+        "rank": 13,
+        "team": "Hartford Wolf Pack",
+        "opponent": "Springfield Thunderbirds",
+        "league": "AHL",
+        "homeAway": "away",
+        "venue": "MassMutual Center, Springfield",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 7:05 PM EST",
+        "scheduledStart": "2026-12-31T00:05:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "5:05 PM MST",
+        "easternTime": "7:05 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://www.hartfordwolfpack.com/schedule",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "AHL TV",
+        "watchUrl": "https://flosports.link/hartfordwolfpack",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#13 Jacob Battaglia"
+      }
     },
     "raoul-boilard": {
       "name": "Raoul Boilard",
@@ -2118,22 +2162,22 @@ window.NYR_PLAYER_STATS = {
         "player": "Mikkel Eriksen",
         "rank": 17,
         "team": "Norway U20",
-        "opponent": "Canada U20",
+        "opponent": "Latvia U20",
         "league": "IIHF World Juniors",
         "homeAway": "home",
         "venue": "Rogers Place, Edmonton",
         "originalTimezone": "ABT (UTC−6)",
-        "originalStart": "2026-12-29 5:00 PM ABT (UTC−6)",
-        "scheduledStart": "2026-12-29T23:00:00Z",
-        "denverDate": "2026-12-29",
-        "mountainTime": "4:00 PM MST",
-        "easternTime": "6:00 PM EST",
+        "originalStart": "2026-12-30 1:00 PM ABT (UTC−6)",
+        "scheduledStart": "2026-12-30T19:00:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "12:00 PM MST",
+        "easternTime": "2:00 PM EST",
         "assignmentType": "international",
-        "officialScheduleUrl": "https://stats.iihf.com/Hydra/781/index.html",
+        "officialScheduleUrl": "https://www.nhl.com/news/topic/world-junior-championship/on-tap-world-junior-championship-news-and-notes-december-30-2026",
         "lineupStatus": "Lineup not yet confirmed",
         "viewingStatus": "NHL Network (US), TSN / RDS (Canada)",
         "watchUrl": "",
-        "page": "watch-list-2026-12-29.html",
+        "page": "watch-list-2026-12-30.html",
         "rankLabel": "#17 Mikkel Eriksen"
       }
     },
@@ -3296,6 +3340,28 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "note": "Upcoming AHL games come from the official AHL schedule feed."
+      },
+      "latestWatchList": {
+        "player": "Liam Greentree",
+        "rank": 2,
+        "team": "Hartford Wolf Pack",
+        "opponent": "Springfield Thunderbirds",
+        "league": "AHL",
+        "homeAway": "away",
+        "venue": "MassMutual Center, Springfield",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 7:05 PM EST",
+        "scheduledStart": "2026-12-31T00:05:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "5:05 PM MST",
+        "easternTime": "7:05 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://www.hartfordwolfpack.com/schedule",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "AHL TV",
+        "watchUrl": "https://flosports.link/hartfordwolfpack",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#2 Liam Greentree"
       }
     },
     "artem-gonchar": {
@@ -3708,7 +3774,29 @@ window.NYR_PLAYER_STATS = {
           "plusMinus": -1,
           "pim": 0
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Artem Gonchar",
+        "rank": 29,
+        "team": "Sudbury Wolves",
+        "opponent": "Brampton Steelheads",
+        "league": "OHL",
+        "homeAway": "home",
+        "venue": "Sudbury Community Arena",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 7:05 PM EST",
+        "scheduledStart": "2026-12-31T00:05:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "5:05 PM MST",
+        "easternTime": "7:05 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://chl.ca/ohl/schedule/",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "FloHockey",
+        "watchUrl": "https://flohockey.tv/events/16027143",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#29 Artem Gonchar"
+      }
     },
     "ty-henricks": {
       "name": "Ty Henricks",
@@ -3891,22 +3979,22 @@ window.NYR_PLAYER_STATS = {
         "player": "Ty Henricks",
         "rank": 39,
         "team": "Western Michigan",
-        "opponent": "Michigan Tech",
+        "opponent": "Michigan State",
         "league": "NCAA • GLI",
-        "homeAway": "away",
+        "homeAway": "neutral",
         "venue": "Van Andel Arena, Grand Rapids",
         "originalTimezone": "EST",
-        "originalStart": "2026-12-29 3:30 PM EST",
-        "scheduledStart": "2026-12-29T20:30:00Z",
-        "denverDate": "2026-12-29",
-        "mountainTime": "1:30 PM MST",
-        "easternTime": "3:30 PM EST",
+        "originalStart": "2026-12-30 7:00 PM EST",
+        "scheduledStart": "2026-12-31T00:00:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "5:00 PM MST",
+        "easternTime": "7:00 PM EST",
         "assignmentType": "club",
         "officialScheduleUrl": "https://wmubroncos.com/sports/mens-ice-hockey/schedule/2026-27",
         "lineupStatus": "Lineup not yet confirmed",
-        "viewingStatus": "TV6 / FOX-UP • GLI semifinal",
-        "watchUrl": "https://www.uppermichiganssource.com/livestream/",
-        "page": "watch-list-2026-12-29.html",
+        "viewingStatus": "B1G+ • GLI final",
+        "watchUrl": "",
+        "page": "watch-list-2026-12-30.html",
         "rankLabel": "#39 Ty Henricks"
       },
       "manualLastFiveGames": [
@@ -4602,7 +4690,29 @@ window.NYR_PLAYER_STATS = {
             "url": "https://stats.swehockey.se/Game/Reports/PlayerSummary/1113123"
           }
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Rasmus Larsson",
+        "rank": 32,
+        "team": "Hudiksvalls HC",
+        "opponent": "IF Sundsvall Hockey",
+        "league": "Hockeyettan",
+        "homeAway": "home",
+        "venue": "Holmen Center",
+        "originalTimezone": "CET",
+        "originalStart": "2026-12-30 7:00 PM CET",
+        "scheduledStart": "2026-12-30T18:00:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "11:00 AM MST",
+        "easternTime": "1:00 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://stats.swehockey.se/GamesByDate/2026-12-30/ByTime/90",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "Swedish federation tracker",
+        "watchUrl": "",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#32 Rasmus Larsson"
+      }
     },
     "zeb-lindgren": {
       "name": "Zeb Lindgren",
@@ -4770,14 +4880,14 @@ window.NYR_PLAYER_STATS = {
         "player": "Zeb Lindgren",
         "rank": 33,
         "team": "Red Deer Rebels",
-        "opponent": "Moose Jaw Warriors",
+        "opponent": "Swift Current Broncos",
         "league": "WHL",
         "homeAway": "away",
-        "venue": "Temple Gardens Centre, Moose Jaw",
+        "venue": "InnovationPlex - Swift Current, SK",
         "originalTimezone": "CST",
-        "originalStart": "2026-12-29 7:00 PM CST",
-        "scheduledStart": "2026-12-30T01:00:00Z",
-        "denverDate": "2026-12-29",
+        "originalStart": "2026-12-30 7:00 PM CST",
+        "scheduledStart": "2026-12-31T01:00:00Z",
+        "denverDate": "2026-12-30",
         "mountainTime": "6:00 PM MST",
         "easternTime": "8:00 PM EST",
         "assignmentType": "club",
@@ -4785,7 +4895,7 @@ window.NYR_PLAYER_STATS = {
         "lineupStatus": "Lineup not yet confirmed",
         "viewingStatus": "WHL on YouTube",
         "watchUrl": "https://www.youtube.com/@WHL",
-        "page": "watch-list-2026-12-29.html",
+        "page": "watch-list-2026-12-30.html",
         "rankLabel": "#33 Zeb Lindgren"
       },
       "manualLastFiveGames": [
@@ -6248,7 +6358,29 @@ window.NYR_PLAYER_STATS = {
           "plusMinus": 1,
           "pim": 0
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Drew Fortescue",
+        "rank": 6,
+        "team": "Hartford Wolf Pack",
+        "opponent": "Springfield Thunderbirds",
+        "league": "AHL",
+        "homeAway": "away",
+        "venue": "MassMutual Center, Springfield",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 7:05 PM EST",
+        "scheduledStart": "2026-12-31T00:05:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "5:05 PM MST",
+        "easternTime": "7:05 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://www.hartfordwolfpack.com/schedule",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "AHL TV",
+        "watchUrl": "https://flosports.link/hartfordwolfpack",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#6 Drew Fortescue"
+      }
     },
     "gabe-perreault": {
       "name": "Gabe Perreault",
@@ -7010,7 +7142,29 @@ window.NYR_PLAYER_STATS = {
           "plusMinus": 0,
           "pim": 0
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Adam Sykora",
+        "rank": 8,
+        "team": "Hartford Wolf Pack",
+        "opponent": "Springfield Thunderbirds",
+        "league": "AHL",
+        "homeAway": "away",
+        "venue": "MassMutual Center, Springfield",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 7:05 PM EST",
+        "scheduledStart": "2026-12-31T00:05:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "5:05 PM MST",
+        "easternTime": "7:05 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://www.hartfordwolfpack.com/schedule",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "AHL TV",
+        "watchUrl": "https://flosports.link/hartfordwolfpack",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#8 Adam Sykora"
+      }
     },
     "noah-laba": {
       "name": "Noah Laba",
@@ -9026,7 +9180,29 @@ window.NYR_PLAYER_STATS = {
           "plusMinus": 0,
           "pim": 0
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Jackson Dorrington",
+        "rank": 27,
+        "team": "Hartford Wolf Pack",
+        "opponent": "Springfield Thunderbirds",
+        "league": "AHL",
+        "homeAway": "away",
+        "venue": "MassMutual Center, Springfield",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 7:05 PM EST",
+        "scheduledStart": "2026-12-31T00:05:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "5:05 PM MST",
+        "easternTime": "7:05 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://www.hartfordwolfpack.com/schedule",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "AHL TV",
+        "watchUrl": "https://flosports.link/hartfordwolfpack",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#27 Jackson Dorrington"
+      }
     },
     "brody-lamb": {
       "name": "Brody Lamb",
@@ -9436,7 +9612,29 @@ window.NYR_PLAYER_STATS = {
             "url": "https://www.nhl.com/rangers/news/rangers-agree-to-terms-with-brody-lamb"
           }
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Brody Lamb",
+        "rank": 22,
+        "team": "Hartford Wolf Pack",
+        "opponent": "Springfield Thunderbirds",
+        "league": "AHL",
+        "homeAway": "away",
+        "venue": "MassMutual Center, Springfield",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 7:05 PM EST",
+        "scheduledStart": "2026-12-31T00:05:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "5:05 PM MST",
+        "easternTime": "7:05 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://www.hartfordwolfpack.com/schedule",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "AHL TV",
+        "watchUrl": "https://flosports.link/hartfordwolfpack",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#22 Brody Lamb"
+      }
     },
     "bryce-mcconnell-barker": {
       "name": "Bryce McConnell-Barker",
@@ -9857,7 +10055,29 @@ window.NYR_PLAYER_STATS = {
           "plusMinus": 0,
           "pim": 0
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Bryce McConnell-Barker",
+        "rank": 15,
+        "team": "Hartford Wolf Pack",
+        "opponent": "Springfield Thunderbirds",
+        "league": "AHL",
+        "homeAway": "away",
+        "venue": "MassMutual Center, Springfield",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 7:05 PM EST",
+        "scheduledStart": "2026-12-31T00:05:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "5:05 PM MST",
+        "easternTime": "7:05 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://www.hartfordwolfpack.com/schedule",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "AHL TV",
+        "watchUrl": "https://flosports.link/hartfordwolfpack",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#15 Bryce McConnell-Barker"
+      }
     },
     "scott-morrow": {
       "name": "Scott Morrow",
@@ -11201,7 +11421,29 @@ window.NYR_PLAYER_STATS = {
           "plusMinus": -3,
           "pim": 2
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Carey Terrance",
+        "rank": 24,
+        "team": "Hartford Wolf Pack",
+        "opponent": "Springfield Thunderbirds",
+        "league": "AHL",
+        "homeAway": "away",
+        "venue": "MassMutual Center, Springfield",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 7:05 PM EST",
+        "scheduledStart": "2026-12-31T00:05:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "5:05 PM MST",
+        "easternTime": "7:05 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://www.hartfordwolfpack.com/schedule",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "AHL TV",
+        "watchUrl": "https://flosports.link/hartfordwolfpack",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#24 Carey Terrance"
+      }
     },
     "callum-tung": {
       "name": "Callum Tung",
@@ -11597,6 +11839,28 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "note": "Upcoming AHL games come from the official AHL schedule feed."
+      },
+      "latestWatchList": {
+        "player": "Callum Tung",
+        "rank": 30,
+        "team": "Hartford Wolf Pack",
+        "opponent": "Springfield Thunderbirds",
+        "league": "AHL",
+        "homeAway": "away",
+        "venue": "MassMutual Center, Springfield",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 7:05 PM EST",
+        "scheduledStart": "2026-12-31T00:05:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "5:05 PM MST",
+        "easternTime": "7:05 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://www.hartfordwolfpack.com/schedule",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "AHL TV",
+        "watchUrl": "https://flosports.link/hartfordwolfpack",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#30 Callum Tung"
       }
     },
     "kalle-vaisanen": {
@@ -12455,7 +12719,29 @@ window.NYR_PLAYER_STATS = {
             "url": "https://www.chl.hockey/en/matches/f888e7e0d5a34a770a4a0298/vaxjo-lakers-vs-tappara-tampere"
           }
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Karl Henriksson",
+        "rank": 42,
+        "team": "Växjö Lakers HC",
+        "opponent": "IF Malmö Redhawks",
+        "league": "SHL",
+        "homeAway": "away",
+        "venue": "Malmö Arena",
+        "originalTimezone": "CET",
+        "originalStart": "2026-12-30 7:00 PM CET",
+        "scheduledStart": "2026-12-30T18:00:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "11:00 AM MST",
+        "easternTime": "1:00 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://stats.swehockey.se/GamesByDate/2026-12-30/ByTime/90",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "Swedish federation tracker",
+        "watchUrl": "",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#42 Karl Henriksson"
+      }
     },
     "lauri-pajuniemi": {
       "name": "Lauri Pajuniemi",
@@ -13073,7 +13359,29 @@ window.NYR_PLAYER_STATS = {
             "url": "https://www.malmoredhawks.com/article/jnvatkf-33nad/view"
           }
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Lauri Pajuniemi",
+        "rank": 43,
+        "team": "IF Malmö Redhawks",
+        "opponent": "Växjö Lakers HC",
+        "league": "SHL",
+        "homeAway": "home",
+        "venue": "Malmö Arena",
+        "originalTimezone": "CET",
+        "originalStart": "2026-12-30 7:00 PM CET",
+        "scheduledStart": "2026-12-30T18:00:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "11:00 AM MST",
+        "easternTime": "1:00 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://stats.swehockey.se/GamesByDate/2026-12-30/ByTime/90",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "Swedish federation tracker",
+        "watchUrl": "",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#43 Lauri Pajuniemi"
+      }
     },
     "juuso-parssinen": {
       "name": "Juuso Parssinen",
@@ -13480,7 +13788,29 @@ window.NYR_PLAYER_STATS = {
           "plusMinus": 1,
           "pim": 0
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Juuso Parssinen",
+        "rank": 41,
+        "team": "Hartford Wolf Pack",
+        "opponent": "Springfield Thunderbirds",
+        "league": "AHL",
+        "homeAway": "away",
+        "venue": "MassMutual Center, Springfield",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 7:05 PM EST",
+        "scheduledStart": "2026-12-31T00:05:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "5:05 PM MST",
+        "easternTime": "7:05 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://www.hartfordwolfpack.com/schedule",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "AHL TV",
+        "watchUrl": "https://flosports.link/hartfordwolfpack",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#41 Juuso Parssinen"
+      }
     },
     "aidan-thompson": {
       "name": "Aidan Thompson",
@@ -13703,6 +14033,28 @@ window.NYR_PLAYER_STATS = {
           }
         ],
         "note": "Upcoming AHL games come from the official AHL schedule feed."
+      },
+      "latestWatchList": {
+        "player": "Aidan Thompson",
+        "rank": 18,
+        "team": "Hartford Wolf Pack",
+        "opponent": "Springfield Thunderbirds",
+        "league": "AHL",
+        "homeAway": "away",
+        "venue": "MassMutual Center, Springfield",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 7:05 PM EST",
+        "scheduledStart": "2026-12-31T00:05:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "5:05 PM MST",
+        "easternTime": "7:05 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://www.hartfordwolfpack.com/schedule",
+        "lineupStatus": "Last assigned to Hartford, absent from roster. Lineup not yet confirmed",
+        "viewingStatus": "AHL TV",
+        "watchUrl": "https://flosports.link/hartfordwolfpack",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#18 Aidan Thompson"
       }
     },
     "vincent-iorio": {
@@ -14808,7 +15160,29 @@ window.NYR_PLAYER_STATS = {
           "toi": "60:00",
           "savePercentage": 0.963
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Danai Shaiikov",
+        "rank": 26,
+        "team": "Gatineau Olympiques",
+        "opponent": "Drummondville Voltigeurs",
+        "league": "QMJHL",
+        "homeAway": "away",
+        "venue": "Centre Marcel Dionne",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 7:00 PM EST",
+        "scheduledStart": "2026-12-31T00:00:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "5:00 PM MST",
+        "easternTime": "7:00 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://chl.ca/lhjmq/scores/",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "FloHockey",
+        "watchUrl": "https://flohockey.tv/events/16025458",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#26 Danai Shaiikov"
+      }
     },
     "charlie-morrison": {
       "name": "Charlie Morrison",
@@ -15320,7 +15694,29 @@ window.NYR_PLAYER_STATS = {
           },
           "performanceNote": "HK Nitra's official Aug. 21 preseason recap lists Tomas Chrenko on the Turansky-Chrenko-Molnar line and credits him with two of Nitra's goals in a 6-2 home win over Ferencvarosi TC. Assists, shots, PIM, plus-minus, and TOI were not published."
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Tomas Chrenko",
+        "rank": 9,
+        "team": "Slovakia U20",
+        "opponent": "Germany U20",
+        "league": "IIHF World Juniors",
+        "homeAway": "away",
+        "venue": "Marchant Crane Centrium, Red Deer",
+        "originalTimezone": "ABT (UTC−6)",
+        "originalStart": "2026-12-30 4:30 PM ABT (UTC−6)",
+        "scheduledStart": "2026-12-30T22:30:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "3:30 PM MST",
+        "easternTime": "5:30 PM EST",
+        "assignmentType": "international",
+        "officialScheduleUrl": "https://www.nhl.com/news/topic/world-junior-championship/on-tap-world-junior-championship-news-and-notes-december-30-2026",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "NHL Network (US), TSN / RDS (Canada)",
+        "watchUrl": "",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#9 Tomas Chrenko"
+      }
     },
     "spencer-bowes": {
       "name": "Spencer Bowes",
@@ -15623,7 +16019,29 @@ window.NYR_PLAYER_STATS = {
           "plusMinus": -3,
           "pim": 2
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Spencer Bowes",
+        "rank": 28,
+        "team": "Ottawa 67's",
+        "opponent": "Kingston Frontenacs",
+        "league": "OHL",
+        "homeAway": "home",
+        "venue": "TD Place",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 3:00 PM EST",
+        "scheduledStart": "2026-12-30T20:00:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "1:00 PM MST",
+        "easternTime": "3:00 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://chl.ca/ohl/schedule/",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "FloHockey",
+        "watchUrl": "https://flohockey.tv/events/16027914",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#28 Spencer Bowes"
+      }
     },
     "andre-mondoux": {
       "name": "Andre Mondoux",
@@ -15916,7 +16334,29 @@ window.NYR_PLAYER_STATS = {
           ],
           "performanceNote": "Official OHL gamecentre 29699 lists Andre Mondoux in Kingston's lineup and credits him with 0 G, 1 A, 1 P, 1 shot, -1, and 2 PIM in Kingston's 4-3 preseason win at Ottawa. He had the secondary assist on Alex McLean's goal at 6:32 of the second period and a roughing minor at 11:26 of the second. TOI was not published."
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Andre Mondoux",
+        "rank": 20,
+        "team": "Kingston Frontenacs",
+        "opponent": "Ottawa 67's",
+        "league": "OHL",
+        "homeAway": "away",
+        "venue": "TD Place",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 3:00 PM EST",
+        "scheduledStart": "2026-12-30T20:00:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "1:00 PM MST",
+        "easternTime": "3:00 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://chl.ca/ohl/schedule/",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "FloHockey",
+        "watchUrl": "https://flohockey.tv/events/16027914",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#20 Andre Mondoux"
+      }
     },
     "darian-anderson": {
       "name": "Darian Anderson",
@@ -16159,7 +16599,29 @@ window.NYR_PLAYER_STATS = {
           "plusMinus": 0,
           "pim": 0
         }
-      ]
+      ],
+      "latestWatchList": {
+        "player": "Darian Anderson",
+        "rank": 37,
+        "team": "Flint Firebirds",
+        "opponent": "Soo Greyhounds",
+        "league": "OHL",
+        "homeAway": "away",
+        "venue": "GFL Memorial Gardens",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 7:07 PM EST",
+        "scheduledStart": "2026-12-31T00:07:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "5:07 PM MST",
+        "easternTime": "7:07 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://chl.ca/ohl/schedule/",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "FloHockey",
+        "watchUrl": "https://flohockey.tv/events/16027278",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#37 Darian Anderson"
+      }
     },
     "ivan-patrikhayev": {
       "name": "Ivan Patrikhayev",
@@ -16646,6 +17108,28 @@ window.NYR_PLAYER_STATS = {
         ],
         "games": [],
         "note": "Upcoming games will update once the schedule is available."
+      },
+      "latestWatchList": {
+        "player": "Cole Beaudoin",
+        "rank": 3,
+        "team": "Hartford Wolf Pack",
+        "opponent": "Springfield Thunderbirds",
+        "league": "AHL",
+        "homeAway": "away",
+        "venue": "MassMutual Center, Springfield",
+        "originalTimezone": "EST",
+        "originalStart": "2026-12-30 7:05 PM EST",
+        "scheduledStart": "2026-12-31T00:05:00Z",
+        "denverDate": "2026-12-30",
+        "mountainTime": "5:05 PM MST",
+        "easternTime": "7:05 PM EST",
+        "assignmentType": "club",
+        "officialScheduleUrl": "https://www.hartfordwolfpack.com/schedule",
+        "lineupStatus": "Lineup not yet confirmed",
+        "viewingStatus": "AHL TV",
+        "watchUrl": "https://flosports.link/hartfordwolfpack",
+        "page": "watch-list-2026-12-30.html",
+        "rankLabel": "#3 Cole Beaudoin"
       }
     }
   }
