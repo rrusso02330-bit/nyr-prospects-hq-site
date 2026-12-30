@@ -664,6 +664,27 @@
           "pim": 2
         },
         {
+          "gameId": "2026-12-11-19-archive",
+          "date": "2026-12-11",
+          "team": "Michigan State",
+          "opponent": "Minnesota",
+          "league": "NCAA",
+          "result": "Michigan State 3–2 Minnesota (OT)",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://msuspartans.com/sports/mens-ice-hockey/stats/2026-27/minnesota/boxscore/20645"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "plusMinus": 0,
+          "pim": 2,
+          "note": "One block and a second-period slashing minor."
+        },
+        {
           "gameId": "wjss-2026-5731-sean-barnhill",
           "date": "2026-07-26",
           "type": "Summer Showcase",
@@ -1381,6 +1402,27 @@
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-11-21-archive",
+          "date": "2026-12-11",
+          "team": "Lake Superior State",
+          "opponent": "Minnesota State",
+          "league": "NCAA",
+          "result": "Lake Superior State 1–5 Minnesota State",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lssulakers.com/sports/mens-ice-hockey/stats/2026-27/minnesota-state/boxscore/4723"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "plusMinus": -2,
+          "pim": 0,
+          "note": "Two blocks and eight wins on 15 faceoffs."
+        },
+        {
           "gameId": "lssu-4722-raoul-boilard",
           "date": "2026-12-05",
           "type": "Regular",
@@ -1633,7 +1675,30 @@
         ],
         "games": [],
         "note": "NCAA schedule connector is not connected yet for Univ. of North Dakota."
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-11-7-archive",
+          "date": "2026-12-11",
+          "team": "University of North Dakota",
+          "opponent": "Minnesota Duluth",
+          "league": "NCAA",
+          "result": "North Dakota 4–4 Minnesota Duluth",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://fightinghawks.com/sports/mens-ice-hockey/stats/2026-27/minnesota-duluth/boxscore/14593"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "plusMinus": 0,
+          "pim": 0,
+          "note": "One block. North Dakota won the shootout."
+        }
+      ]
     },
     "mikkel-eriksen": {
       "name": "Mikkel Eriksen",
@@ -14286,7 +14351,30 @@
           "team/league assignment"
         ],
         "note": "News this cycle: team/league assignment."
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-11-10-archive",
+          "date": "2026-12-11",
+          "team": "University of Denver",
+          "opponent": "St. Cloud State",
+          "league": "NCAA",
+          "result": "Denver 3–3 St. Cloud State",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://denverpioneers.com/sports/mens-ice-hockey/stats/2026-27/st-cloud-state/boxscore/15991"
+          },
+          "role": "skater",
+          "season": "2026-27",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "plusMinus": 0,
+          "pim": 0,
+          "note": "Denver won the shootout. No blocks."
+        }
+      ]
     },
     "danai-shaiikov": {
       "name": "Danai Shaiikov",
