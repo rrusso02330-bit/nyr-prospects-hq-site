@@ -406,6 +406,28 @@
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-30-12-2026-12-31T00:05:00Z",
+          "date": "2026-12-30",
+          "team": "Hartford Wolf Pack",
+          "opponent": "Springfield Thunderbirds",
+          "league": "AHL",
+          "result": "Hartford 2–4 Springfield",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029581"
+          },
+          "role": "skater",
+          "note": "Was on the ice when Springfield made it 2–0.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 2 SOG · -1 · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": -1,
+          "shots": 2
+        },
+        {
           "gameId": "2026-12-19-12-1029540",
           "date": "2026-12-19",
           "team": "Hartford Wolf Pack",
@@ -1109,6 +1131,28 @@
         "note": "Upcoming AHL games come from the official AHL schedule feed."
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-30-13-2026-12-31T00:05:00Z",
+          "date": "2026-12-30",
+          "team": "Hartford Wolf Pack",
+          "opponent": "Springfield Thunderbirds",
+          "league": "AHL",
+          "result": "Hartford 2–4 Springfield",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029581"
+          },
+          "role": "skater",
+          "note": "Registered one of Hartford’s 38 shots.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 1 SOG · even · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": 0,
+          "shots": 1
+        },
         {
           "gameId": "2026-12-19-13-1029540",
           "date": "2026-12-19",
@@ -2109,6 +2153,29 @@
         ]
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-30-17-2026-12-30T19:00:00Z",
+          "date": "2026-12-30",
+          "team": "Norway U20",
+          "opponent": "Latvia U20",
+          "league": "IIHF World Juniors",
+          "result": "Norway 2–3 Latvia",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://stats.iihf.com/Hydra/781/IHM781B15_74_3_0.pdf"
+          },
+          "role": "skater",
+          "note": "Assisted on the tying goal at 11:35 of the third. Won two of eight draws in 25 shifts.",
+          "season": "2026-27",
+          "statLine": "0 G, 1 A, 1 P · 2 SOG · -1 · 0 PIM · 21:50",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "pim": 0,
+          "plusMinus": -1,
+          "shots": 2,
+          "toi": "21:50"
+        },
         {
           "gameId": "2026-12-29-17-2026-12-29T23:00:00Z",
           "date": "2026-12-29",
@@ -3714,6 +3781,28 @@
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-30-29-2026-12-31T00:05:00Z",
+          "date": "2026-12-30",
+          "team": "Sudbury Wolves",
+          "opponent": "Brampton Steelheads",
+          "league": "OHL",
+          "result": "Sudbury 5–1 Brampton",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29347&lang=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "note": "Secondary assist at 5:16 of the second. One shot attempt.",
+          "season": "2026-27",
+          "statLine": "0 G, 1 A, 1 P · 0 SOG · even · 0 PIM",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "pim": 0,
+          "plusMinus": 0,
+          "shots": 0
+        },
+        {
           "gameId": "2026-12-19-29-29333",
           "date": "2026-12-19",
           "team": "Sudbury Wolves",
@@ -3998,6 +4087,28 @@
         "rankLabel": "#39 Ty Henricks"
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-30-39-2026-12-31T00:00:00Z",
+          "date": "2026-12-30",
+          "team": "Western Michigan",
+          "opponent": "Michigan State",
+          "league": "NCAA • GLI",
+          "result": "Western Michigan 2–3 Michigan State (OT)",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://wmubroncos.com/sports/mens-ice-hockey/stats/2026-27/-11-11-michigan-state-university/boxscore/16912"
+          },
+          "role": "skater",
+          "note": "One shot each in the second and third periods of the GLI final. No blocks.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 2 SOG · even · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": 0,
+          "shots": 2
+        },
         {
           "gameId": "2026-12-29-39-2026-12-29T20:30:00Z",
           "date": "2026-12-29",
@@ -4522,6 +4633,28 @@
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-30-32-2026-12-30T18:00:00Z",
+          "date": "2026-12-30",
+          "team": "Hudiksvalls HC",
+          "opponent": "IF Sundsvall Hockey",
+          "league": "Hockeyettan",
+          "result": "Hudiksvall 3–5 Sundsvall",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://stats.swehockey.se/Game/Reports/PlayerSummary/1112950"
+          },
+          "role": "skater",
+          "note": "Played right defense in the home loss.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 0 SOG · -1 · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": -1,
+          "shots": 0
+        },
+        {
           "gameId": "2026-12-28-32-1112760",
           "date": "2026-12-28",
           "team": "Hudiksvalls HC",
@@ -4899,6 +5032,28 @@
         "rankLabel": "#33 Zeb Lindgren"
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-30-33-2026-12-31T01:00:00Z",
+          "date": "2026-12-30",
+          "team": "Red Deer Rebels",
+          "opponent": "Swift Current Broncos",
+          "league": "WHL",
+          "result": "Red Deer 4–1 Swift Current",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=whl&game_id=1023476&lang=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "note": "Primary assist at 17:53 of the second. All six attempts reached the net.",
+          "season": "2026-27",
+          "statLine": "0 G, 1 A, 1 P · 6 SOG · +3 · 0 PIM",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "pim": 0,
+          "plusMinus": 3,
+          "shots": 6
+        },
         {
           "gameId": "2026-12-29-33-2026-12-30T01:00:00Z",
           "date": "2026-12-29",
@@ -6338,6 +6493,28 @@
       ],
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-30-6-2026-12-31T00:05:00Z",
+          "date": "2026-12-30",
+          "team": "Hartford Wolf Pack",
+          "opponent": "Springfield Thunderbirds",
+          "league": "AHL",
+          "result": "Hartford 2–4 Springfield",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029581"
+          },
+          "role": "skater",
+          "note": "Took a holding minor in the second period.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 5 SOG · even · 2 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 2,
+          "plusMinus": 0,
+          "shots": 5
+        },
+        {
           "gameId": "2026-12-19-6-1029540",
           "date": "2026-12-19",
           "team": "Hartford Wolf Pack",
@@ -7121,6 +7298,28 @@
         }
       ],
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-30-8-2026-12-31T00:05:00Z",
+          "date": "2026-12-30",
+          "team": "Hartford Wolf Pack",
+          "opponent": "Springfield Thunderbirds",
+          "league": "AHL",
+          "result": "Hartford 2–4 Springfield",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029581"
+          },
+          "role": "skater",
+          "note": "Killed penalties and was on the ice for Springfield’s power-play opener.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 1 SOG · even · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": 0,
+          "shots": 1
+        },
         {
           "gameId": "2026-12-19-8-1029540",
           "date": "2026-12-19",
@@ -11024,6 +11223,28 @@
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-30-23-1029580",
+          "date": "2026-12-30",
+          "team": "San Diego Gulls",
+          "opponent": "San Jose Barracuda",
+          "league": "AHL",
+          "result": "San Diego 3–2 San Jose (OT)",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029580"
+          },
+          "role": "skater",
+          "note": "Put three shots on net in the overtime win.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 3 SOG · even · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": 0,
+          "shots": 3
+        },
+        {
           "gameId": "2026-12-06-23-archive",
           "date": "2026-12-06",
           "team": "Hartford Wolf Pack",
@@ -11380,6 +11601,28 @@
         "note": "Upcoming AHL games come from the official AHL schedule feed."
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-30-24-2026-12-31T00:05:00Z",
+          "date": "2026-12-30",
+          "team": "Hartford Wolf Pack",
+          "opponent": "Springfield Thunderbirds",
+          "league": "AHL",
+          "result": "Hartford 2–4 Springfield",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029581"
+          },
+          "role": "skater",
+          "note": "Was on the ice for Springfield’s second goal.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 0 SOG · -1 · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": -1,
+          "shots": 0
+        },
         {
           "gameId": "2026-12-19-24-1029540",
           "date": "2026-12-19",
@@ -11861,7 +12104,31 @@
         "watchUrl": "https://flosports.link/hartfordwolfpack",
         "page": "watch-list-2026-12-30.html",
         "rankLabel": "#30 Callum Tung"
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-30-30-2026-12-31T00:05:00Z",
+          "date": "2026-12-30",
+          "team": "Hartford Wolf Pack",
+          "opponent": "Springfield Thunderbirds",
+          "league": "AHL",
+          "result": "Hartford 2–4 Springfield",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029581"
+          },
+          "role": "goalie",
+          "note": "Stopped all 12 first-period shots. Springfield’s fourth goal went into an empty net. No penalties.",
+          "season": "2026-27",
+          "statLine": "L · 29/32 saves · .906 SV% · 3 GA · 58:05",
+          "saves": 29,
+          "shotsAgainst": 32,
+          "goalsAgainst": 3,
+          "savePct": 0.906,
+          "decision": "L",
+          "toi": "58:05"
+        }
+      ]
     },
     "kalle-vaisanen": {
       "name": "Kalle Vaisanen",
@@ -12591,6 +12858,27 @@
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-30-42-2026-12-30T18:00:00Z",
+          "date": "2026-12-30",
+          "team": "Växjö Lakers HC",
+          "opponent": "IF Malmö Redhawks",
+          "league": "SHL",
+          "result": "Växjö 2–6 Malmö",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://stats.swehockey.se/Game/Events/1110129"
+          },
+          "role": "skater",
+          "note": "Called for holding the stick at 10:10 of the second. On the ice for two third-period goals against. Shots and ice time unavailable.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · -2 · 2 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 2,
+          "plusMinus": -2
+        },
+        {
           "gameId": "2026-12-28-42-1110122",
           "date": "2026-12-28",
           "team": "Växjö Lakers HC",
@@ -12610,6 +12898,27 @@
           "shots": 0,
           "plusMinus": 0,
           "pim": 0
+        },
+        {
+          "gameId": "2026-12-05|Karl Henriksson|Växjö Lakers HC|Linköping HC|2026-12-05T17:00:00Z",
+          "date": "2026-12-05",
+          "team": "Växjö Lakers HC",
+          "opponent": "Linköping HC",
+          "league": "SHL",
+          "result": "Växjö 4–3 Linköping (OT)",
+          "source": {
+            "label": "Official events",
+            "url": "https://stats.swehockey.se/Game/Events/1110094"
+          },
+          "role": "skater",
+          "note": "On the ice for the go-ahead goal at 17:47 of the second period. Shots and ice time unavailable.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · +1 · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": 1
         },
         {
           "gameId": "chl-2026-09-11-karl-henriksson-vaxjo-tappara",
@@ -13177,6 +13486,27 @@
         "note": "SHL schedule connector is not connected yet for Malmo Redhawks."
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-30-43-2026-12-30T18:00:00Z",
+          "date": "2026-12-30",
+          "team": "IF Malmö Redhawks",
+          "opponent": "Växjö Lakers HC",
+          "league": "SHL",
+          "result": "Malmö 6–2 Växjö",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://stats.swehockey.se/Game/Events/1110129"
+          },
+          "role": "skater",
+          "note": "Tied it 2–2 at 2:21 of the second with his fourth goal. Shots and ice time unavailable.",
+          "season": "2026-27",
+          "statLine": "1 G, 0 A, 1 P · +1 · 0 PIM",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "pim": 0,
+          "plusMinus": 1
+        },
         {
           "gameId": "2026-12-28-43-1110118",
           "date": "2026-12-28",
@@ -13767,6 +14097,28 @@
         "note": "Upcoming AHL games come from the official AHL schedule feed."
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-30-41-2026-12-31T00:05:00Z",
+          "date": "2026-12-30",
+          "team": "Hartford Wolf Pack",
+          "opponent": "Springfield Thunderbirds",
+          "league": "AHL",
+          "result": "Hartford 2–4 Springfield",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029581"
+          },
+          "role": "skater",
+          "note": "Scored from the slot with 2:57 left to cut the lead to one. His ninth goal this season.",
+          "season": "2026-27",
+          "statLine": "1 G, 0 A, 1 P · 2 SOG · even · 0 PIM",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "pim": 0,
+          "plusMinus": 0,
+          "shots": 2
+        },
         {
           "gameId": "2026-12-19-41-1029540",
           "date": "2026-12-19",
@@ -14422,7 +14774,31 @@
         "sourceLinks": [],
         "games": [],
         "note": "Assignment TBD schedule connector is not connected yet for Rangers organization (signed one-year; assignment TBD)."
-      }
+      },
+      "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-30-14-1029579",
+          "date": "2026-12-30",
+          "team": "Milwaukee Admirals",
+          "opponent": "Chicago Wolves",
+          "league": "AHL",
+          "result": "Milwaukee 5–4 Chicago",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/game_reports/official-game-report.php?lang_id=1&client_code=ahl&game_id=1029579"
+          },
+          "role": "skater",
+          "note": "Put three shots on net in a one-goal win.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 3 SOG · -1 · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": -1,
+          "shots": 3
+        }
+      ]
     },
     "alberts-smits": {
       "name": "Alberts Smits",
@@ -15616,6 +15992,29 @@
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-30-9-2026-12-30T22:30:00Z",
+          "date": "2026-12-30",
+          "team": "Slovakia U20",
+          "opponent": "Germany U20",
+          "league": "IIHF World Juniors",
+          "result": "Slovakia 3–2 Germany (OT)",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://stats.iihf.com/Hydra/781/IHM781A16_74_3_0.pdf"
+          },
+          "role": "skater",
+          "note": "Set up the power-play winner at 3:29 of overtime. Won 16 of 25 draws in 26 shifts.",
+          "season": "2026-27",
+          "statLine": "0 G, 1 A, 1 P · 4 SOG · even · 0 PIM · 22:16",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "pim": 0,
+          "plusMinus": 0,
+          "shots": 4,
+          "toi": "22:16"
+        },
+        {
           "gameId": "2026-12-28-9-9",
           "date": "2026-12-28",
           "team": "Slovakia U20",
@@ -15939,6 +16338,28 @@
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-30-28-2026-12-30T20:00:00Z",
+          "date": "2026-12-30",
+          "team": "Ottawa 67's",
+          "opponent": "Kingston Frontenacs",
+          "league": "OHL",
+          "result": "Ottawa 3–1 Kingston",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29344&lang=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "note": "Primary assist at 17:20 of the second. Won one of five draws and put two of three attempts on net.",
+          "season": "2026-27",
+          "statLine": "0 G, 1 A, 1 P · 2 SOG · +1 · 0 PIM",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "pim": 0,
+          "plusMinus": 1,
+          "shots": 2
+        },
+        {
           "gameId": "2026-12-19-28-29332",
           "date": "2026-12-19",
           "team": "Ottawa 67's",
@@ -16239,6 +16660,28 @@
         "note": "OHL schedule connector is not fully connected yet for Kingston Frontenacs."
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-30-20-2026-12-30T20:00:00Z",
+          "date": "2026-12-30",
+          "team": "Kingston Frontenacs",
+          "opponent": "Ottawa 67's",
+          "league": "OHL",
+          "result": "Kingston 1–3 Ottawa",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29344&lang=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "note": "His lone attempt missed the net or was blocked.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 0 SOG · even · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": 0,
+          "shots": 0
+        },
         {
           "gameId": "2026-12-28-20-29339",
           "date": "2026-12-28",
@@ -16558,6 +17001,28 @@
         "note": "OHL assignment corrected from the official Sept. 26 final; next-game connector pending for Flint."
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-30-37-2026-12-31T00:07:00Z",
+          "date": "2026-12-30",
+          "team": "Flint Firebirds",
+          "opponent": "Soo Greyhounds",
+          "league": "OHL",
+          "result": "Flint 5–2 Soo",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29346&lang=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "note": "Scored at 8:45 of the first and set up a goal at 8:20 of the third, both on the power play. Five attempts.",
+          "season": "2026-27",
+          "statLine": "1 G, 1 A, 2 P · 1 SOG · +2 · 0 PIM",
+          "goals": 1,
+          "assists": 1,
+          "points": 2,
+          "pim": 0,
+          "plusMinus": 2,
+          "shots": 1
+        },
         {
           "gameId": "2026-12-28-37-29338",
           "date": "2026-12-28",
