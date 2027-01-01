@@ -665,6 +665,29 @@ window.NYR_PLAYER_STATS = {
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-31-19-2027-01-01T01:30:00Z",
+          "date": "2026-12-31",
+          "team": "United States U20",
+          "opponent": "Sweden U20",
+          "league": "IIHF World Juniors",
+          "result": "USA 6–2 Sweden",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://stats.iihf.com/Hydra/781/IHM781A20_74_3_0.pdf"
+          },
+          "role": "skater",
+          "note": "Played 8:10 in the second period as the U.S. scored four straight. Took 20 shifts overall.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 0 SOG · +1 · 0 PIM · 17:38",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": 1,
+          "shots": 0,
+          "toi": "17:38"
+        },
+        {
           "gameId": "2026-12-29-19-2026-12-29T20:30:00Z",
           "date": "2026-12-29",
           "team": "United States U20",
@@ -2458,6 +2481,28 @@ window.NYR_PLAYER_STATS = {
         "rankLabel": "#34 Felix Farhammar"
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-31-34-2027-01-01T00:00:00Z",
+          "date": "2026-12-31",
+          "team": "Muskegon Lumberjacks",
+          "opponent": "Chicago Steel",
+          "league": "USHL",
+          "result": "Muskegon 3–6 Chicago",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=e828f89b243dc43f&client_code=ushl&game_id=13708&lang=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "note": "Had one of Muskegon’s 28 shots.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 1 SOG · -1 · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": -1,
+          "shots": 1
+        },
         {
           "gameId": "2026-12-29-34-2026-12-30T00:10:00Z",
           "date": "2026-12-29",
@@ -5410,6 +5455,28 @@ window.NYR_PLAYER_STATS = {
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-31-36-2026-12-31T23:00:00Z",
+          "date": "2026-12-31",
+          "team": "Guelph Storm",
+          "opponent": "Niagara IceDogs",
+          "league": "OHL",
+          "result": "Guelph 3–1 Niagara",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29352&lang=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "note": "Scored the third-period winner on his only shot on goal in four attempts.",
+          "season": "2026-27",
+          "statLine": "1 G, 0 A, 1 P · 1 SOG · +1 · 0 PIM",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "pim": 0,
+          "plusMinus": 1,
+          "shots": 1
+        },
+        {
           "gameId": "2026-12-29-36-2026-12-30T00:00:00Z",
           "date": "2026-12-29",
           "team": "Guelph Storm",
@@ -6061,6 +6128,29 @@ window.NYR_PLAYER_STATS = {
         "rankLabel": "#16 Jaroslav Chmelar"
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-31-16-2027-01-01T02:00:00Z",
+          "date": "2026-12-31",
+          "team": "New York Rangers",
+          "opponent": "Dallas Stars",
+          "league": "NHL",
+          "result": "Rangers 5–4 Dallas",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore"
+          },
+          "role": "skater",
+          "note": "Recorded one hit in 17 shifts with no giveaways or takeaways.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 1 SOG · even · 0 PIM · 10:12",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": 0,
+          "shots": 1,
+          "toi": "10:12"
+        },
         {
           "gameId": "2026-12-29-16-2026-12-30T00:00:00Z",
           "date": "2026-12-29",
@@ -10534,6 +10624,29 @@ window.NYR_PLAYER_STATS = {
         "rankLabel": "#5 Scott Morrow"
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-31-5-2027-01-01T02:00:00Z",
+          "date": "2026-12-31",
+          "team": "New York Rangers",
+          "opponent": "Dallas Stars",
+          "league": "NHL",
+          "result": "Rangers 5–4 Dallas",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore"
+          },
+          "role": "skater",
+          "note": "Assisted on Tye Kartye’s rebound goal at 9:15 of the first. Four hits, one block and one giveaway in 20 shifts.",
+          "season": "2026-27",
+          "statLine": "0 G, 1 A, 1 P · 3 SOG · +2 · 0 PIM · 17:30",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "pim": 0,
+          "plusMinus": 2,
+          "shots": 3,
+          "toi": "17:30"
+        },
         {
           "gameId": "2026-12-29-5-2026-12-30T00:00:00Z",
           "date": "2026-12-29",
@@ -15517,6 +15630,28 @@ window.NYR_PLAYER_STATS = {
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-31-26-2026-12-31T19:00:00Z",
+          "date": "2026-12-31",
+          "team": "Gatineau Olympiques",
+          "opponent": "Sherbrooke Phœnix",
+          "league": "QMJHL",
+          "result": "Gatineau 1–2 Sherbrooke",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=lhjmq&game_id=33152&lang=en&fmt=json&tab=gamesummary"
+          },
+          "role": "goalie",
+          "note": "Started and kept Sherbrooke off the board in the third. No penalty minutes.",
+          "season": "2026-27",
+          "statLine": "L · 27/29 saves · .931 SV% · 2 GA · 57:13",
+          "saves": 27,
+          "shotsAgainst": 29,
+          "goalsAgainst": 2,
+          "savePct": 0.931,
+          "decision": "L",
+          "toi": "57:13"
+        },
+        {
           "gameId": "2026-12-28-26-32860",
           "date": "2026-12-28",
           "team": "Gatineau Olympiques",
@@ -15992,6 +16127,29 @@ window.NYR_PLAYER_STATS = {
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-31-9-2026-12-31T20:30:00Z",
+          "date": "2026-12-31",
+          "team": "Slovakia U20",
+          "opponent": "Finland U20",
+          "league": "IIHF World Juniors",
+          "result": "Slovakia 2–6 Finland",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://stats.iihf.com/Hydra/781/IHM781A18_74_4_0.pdf"
+          },
+          "role": "skater",
+          "note": "Won one of five draws and took eight shifts, all in the first period.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 0 SOG · even · 0 PIM · 6:37",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": 0,
+          "shots": 0,
+          "toi": "6:37"
+        },
+        {
           "gameId": "2026-12-30-9-2026-12-30T22:30:00Z",
           "date": "2026-12-30",
           "team": "Slovakia U20",
@@ -16338,6 +16496,28 @@ window.NYR_PLAYER_STATS = {
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2026-12-31-28-2026-12-31T20:05:00Z",
+          "date": "2026-12-31",
+          "team": "Ottawa 67's",
+          "opponent": "Kingston Frontenacs",
+          "league": "OHL",
+          "result": "Ottawa 2–4 Kingston",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29350&lang=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "note": "Scored on one of two shots and won two of three draws.",
+          "season": "2026-27",
+          "statLine": "1 G, 0 A, 1 P · 2 SOG · +1 · 6 PIM",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "pim": 6,
+          "plusMinus": 1,
+          "shots": 2
+        },
+        {
           "gameId": "2026-12-30-28-2026-12-30T20:00:00Z",
           "date": "2026-12-30",
           "team": "Ottawa 67's",
@@ -16660,6 +16840,28 @@ window.NYR_PLAYER_STATS = {
         "note": "OHL schedule connector is not fully connected yet for Kingston Frontenacs."
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2026-12-31-20-2026-12-31T20:05:00Z",
+          "date": "2026-12-31",
+          "team": "Kingston Frontenacs",
+          "opponent": "Ottawa 67's",
+          "league": "OHL",
+          "result": "Kingston 4–2 Ottawa",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29350&lang=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "note": "Finished even on the second defensive pair as Kingston scored in every period.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 0 SOG · even · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": 0,
+          "shots": 0
+        },
         {
           "gameId": "2026-12-30-20-2026-12-30T20:00:00Z",
           "date": "2026-12-30",
