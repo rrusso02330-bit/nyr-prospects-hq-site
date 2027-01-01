@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "site-publish",
-  "contentSha256": "8d54952108dc8a14db98b6210ada9f42fbe906e04166c403156fac04d77b6862",
+  "contentSha256": "d3ae93ab84d8d581d839ba168c6705c2261fd8c3775b9c643d981da65c04a5ee",
   "files": {
     ".gitignore": "be3281f709f79e33f6dc9edb1a2c8afe7c57db4dcd93d099760b34be3ca56796",
     ".nojekyll": "985295c927fd5203dd8d00add3840733b01e1268a9e85d25424e96fa0407c1dc",
@@ -29,12 +29,12 @@
     "daily-profile-c2-2026-11-29-dylan-garand.html": "da2925ad5a15bfc28f35725e3dd058c100a17809e036c02180884d9cf9e5125b",
     "daily-profile-c2-2026-11-30-nathan-aspinall.html": "f806dce026bc1eb3a67101eeef42873d7213df5a364825dad562360d3bc89997",
     "daily-profile-c2-2026-12-01-jacob-battaglia.html": "ff11c9f8d2d0eca8f5a36d368708bea9ec9f4e375064e9094facfd0f923cec1a",
-    "data/player-stats.js": "474ebc8f7087a7313b2d97b064fb53b07376a335a482a58e7c29a248523b8113",
-    "data/player-stats.json": "751674deb3a43e0503ccd3b25d6db3c2dcd2c33467fac18b0a0b3c6aec081e8e",
+    "data/player-stats.js": "ebfa3d110ca28e19e2de4c772b42d45a7501437eb1a78073d19c83249ad4bff1",
+    "data/player-stats.json": "58435b2cc5fe2d0a483a097916d6552c586d38b7c8478b458f69eb07e1800497",
     "data/prospect-registry-2026-06-20.csv": "3dcab2f8a1e514f37493dcb54a5611c0f3f9ac0fc2f73c033d5a833452ba6721",
     "data/prospect-registry-starter.md": "d79b19d3f34cace901a047d9e85526e0c1f7a3745858396fa9beb878480a7865",
     "graduated.html": "59f1dad59796959efe27020e19c8963209da1c48c150690cb204394008f664ed",
-    "index.html": "635c4778107eb5ec0ee1be75172738f43c0ab298a3ab9d9a7eaeacad4d676d01",
+    "index.html": "5799c76937244ee97836f735da50e1db4605926d43979c14970b3ddaa6aff371",
     "instagram-videos.html": "38ed78ef8e54c45a6e5644950757750280af0fbbe90a8aea7dd0c5758d0714ca",
     "launch/com.nyrprospectshq.draftwatch.plist": "bcbe8696a362958583ce0bb61f3d33ddbdbc3f11767fe5b802d6e491ba15fe32",
     "launch/com.nyrprospectshq.tradewatch.plist": "27ebe7712a27e1c6018ea506dfbb0ddab5dffcee7fd1b9d1f067ad46bbc2f290",
@@ -127,7 +127,7 @@
     "README.md": "e2672f34f4a4ce791ebcda1c6d53e202bd4baa075d02aaaca045aa34107a16e0",
     "robots.txt": "7e3fb2114e52248eee173729f274dcbb154aa4d5db488533f4b9c234223c10bb",
     "scripts.js": "7909b5bb8ed46e9f67691a9588f7a6b401157eadbf6b76c2bff5f6330b383748",
-    "sitemap.xml": "7b14deae99d3b855abafdab995224d1b82dc5c9dc4aeda9af185b5bdd47b92e8",
+    "sitemap.xml": "c6bebf6e31e6ce340fe4bd6ca25caa7eaae0814cd7d1026eaeb5aac5d41c4aa6",
     "styles.css": "e521b77a18f1f89164702cc88100183a91a9d9799c589c87b57680006b0145d3",
     "tools/build-story-review.js": "8b4f80aa66bdfa37b8f0c50c6584e892fb830c2401d6c588bc8ae8fa878175e1",
     "tools/generate-x-posts.js": "23f6920a599a66a7892ac7dfe567eb67b8641493bd991d8e32392e960bf71afd",
@@ -221,6 +221,7 @@
     "watch-list-2026-12-28.html": "1404c04e54ce831b390e87b6cbaa816fa3b2c6e2fd3a7a82ef4b14ffdc9d14df",
     "watch-list-2026-12-29.html": "bc22fb49b6ddaf1924fe9266abab2be59518db7f83f2faec6fd99a15892b3385",
     "watch-list-2026-12-30.html": "a34fa27ced19d3de69ba100d680fb3cee961887ccc39af049f3d2bef540916bf",
-    "watch-list-2026-12-31.html": "e02029d64af52496df6ab8681e6aa7495b0c824e6fb51ef4a5d5c719bb0f1b83"
+    "watch-list-2026-12-31.html": "e02029d64af52496df6ab8681e6aa7495b0c824e6fb51ef4a5d5c719bb0f1b83",
+    "watch-list-2027-01-01.html": "c66bfd6ded90327e9ad73826c74b45ba0fba0bf2f20ec03533aee6aa5f721668"
   }
 }
