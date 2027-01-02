@@ -1811,6 +1811,28 @@ window.NYR_PLAYER_STATS = {
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2027-01-01-7-2027-01-02T01:07:00Z",
+          "date": "2027-01-01",
+          "team": "North Dakota",
+          "opponent": "Clarkson",
+          "league": "NCAA",
+          "result": "North Dakota 4–0 Clarkson",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://fightinghawks.com/sports/mens-ice-hockey/stats/2026-27/clarkson/boxscore/14595"
+          },
+          "role": "skater",
+          "note": "Blocked two shots in the shutout, one each from Justin Cote and Tate Taylor.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 0 SOG · even · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": 0,
+          "shots": 0
+        },
+        {
           "gameId": "2026-12-11-7-archive",
           "date": "2026-12-11",
           "team": "University of North Dakota",
@@ -5100,6 +5122,28 @@ window.NYR_PLAYER_STATS = {
       },
       "manualLastFiveGames": [
         {
+          "gameId": "2027-01-01-33-2027-01-01T19:00:00Z",
+          "date": "2027-01-01",
+          "team": "Red Deer Rebels",
+          "opponent": "Calgary Hitmen",
+          "league": "WHL",
+          "result": "Red Deer 6–2 Calgary",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=whl&game_id=1023481&lang=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "note": "Both of his attempts reached the net.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 2 SOG · +1 · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": 1,
+          "shots": 2
+        },
+        {
           "gameId": "2026-12-30-33-2026-12-31T01:00:00Z",
           "date": "2026-12-30",
           "team": "Red Deer Rebels",
@@ -5476,6 +5520,28 @@ window.NYR_PLAYER_STATS = {
         ]
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2027-01-01-36-2027-01-02T00:07:00Z",
+          "date": "2027-01-01",
+          "team": "Guelph Storm",
+          "opponent": "Peterborough Petes",
+          "league": "OHL",
+          "result": "Guelph 1–5 Peterborough",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://lscluster.hockeytech.com/feed/index.php?feed=gc&key=f1aa699db3d81487&client_code=ohl&game_id=29356&lang=en&fmt=json&tab=gamesummary"
+          },
+          "role": "skater",
+          "note": "Started on defense. His one attempt did not reach the net.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 0 SOG · -2 · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": -2,
+          "shots": 0
+        },
         {
           "gameId": "2026-12-31-36-2026-12-31T23:00:00Z",
           "date": "2026-12-31",
@@ -15382,6 +15448,28 @@ window.NYR_PLAYER_STATS = {
         "note": "News this cycle: team/league assignment."
       },
       "manualLastFiveGames": [
+        {
+          "gameId": "2027-01-01-10-2027-01-02T00:07:00Z",
+          "date": "2027-01-01",
+          "team": "Denver",
+          "opponent": "Bowling Green",
+          "league": "NCAA",
+          "result": "Denver 3–1 Bowling Green",
+          "source": {
+            "label": "Official game sheet",
+            "url": "https://denverpioneers.com/sports/mens-ice-hockey/stats/2026-27/bowling-green/boxscore/15993"
+          },
+          "role": "skater",
+          "note": "Blocked one shot and put a second-period attempt on net.",
+          "season": "2026-27",
+          "statLine": "0 G, 0 A, 0 P · 1 SOG · +2 · 0 PIM",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "pim": 0,
+          "plusMinus": 2,
+          "shots": 1
+        },
         {
           "gameId": "2026-12-11-10-archive",
           "date": "2026-12-11",
